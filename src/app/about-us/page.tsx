@@ -3,10 +3,9 @@
 import Image from "next/image";
 import Link from "next/link";
 import { useEffect, useState } from "react";
+import AdwogiIcon from "../components/AdwogiIcon";
 
-const Icon = ({ children, className = "" }: { children: string; className?: string }) => (
-  <span className={`material-symbols-outlined ${className}`} aria-hidden="true">{children}</span>
-);
+const Icon = AdwogiIcon;
 
 const principles = [
   {
@@ -41,7 +40,6 @@ const team = [
 
 export default function AboutUs() {
   const [mobileOpen, setMobileOpen] = useState(false);
-  const [servicesOpen, setServicesOpen] = useState(false);
 
   useEffect(() => {
     document.title = "AdWogi — About Us | Digital Marketing Agency in Dubai";
@@ -54,7 +52,6 @@ export default function AboutUs() {
     const closeOnEscape = (event: KeyboardEvent) => {
       if (event.key === "Escape") {
         setMobileOpen(false);
-        setServicesOpen(false);
       }
     };
     document.addEventListener("keydown", closeOnEscape);
@@ -68,54 +65,6 @@ export default function AboutUs() {
     <>
       <a href="#main" className="sr-only focus:not-sr-only focus:fixed focus:top-4 focus:left-4 focus:z-50 focus:px-gutter-md focus:py-gutter-sm focus:rounded-full focus:bg-accent focus:text-on-accent font-label text-label-lg">Skip to content</a>
       <div className="internal-page min-h-[1024px] flex flex-col">
-        <header className="sticky top-0 z-40 bg-surface-container-lowest border-b border-outline-variant">
-          <div className="max-w-7xl mx-auto px-gutter-lg md:px-gutter-xl h-20 flex items-center justify-between gap-gutter-lg">
-            <Link href="/" className="inline-flex items-center shrink-0" aria-label="AdWogi home">
-              <Image src="/images/logo-1.png" alt="AdWogi" width={180} height={56} className="h-7 w-auto" />
-            </Link>
-            <button type="button" aria-label={mobileOpen ? "Close navigation menu" : "Open navigation menu"} aria-expanded={mobileOpen} aria-controls="mobile-nav" onClick={() => setMobileOpen(v => !v)} className="hamburger-button lg:hidden inline-flex items-center justify-center w-11 h-11 rounded-full border border-outline-variant text-on-surface hover:border-primary">
-              <span className="hamburger-icon" aria-hidden="true" />
-            </button>
-            <nav aria-label="Main navigation" className="hidden lg:flex items-center gap-gutter-xl flex-1 justify-end">
-              <Link href="/" className="font-label text-label-lg text-on-surface-variant hover:text-on-surface transition-colors duration-150">Home</Link>
-              <Link href="/about-us" aria-current="page" className="font-label text-label-lg text-on-surface border-b-2 border-accent pb-1">About Us</Link>
-              <Link href="/#services" className="font-label text-label-lg text-on-surface-variant hover:text-on-surface transition-colors duration-150">Services</Link>
-              <Link href="/#work" className="font-label text-label-lg text-on-surface-variant hover:text-on-surface transition-colors duration-150">Our Work</Link>
-              <Link href="/#blog" className="font-label text-label-lg text-on-surface-variant hover:text-on-surface transition-colors duration-150">Insights</Link>
-              <Link href="/#contact" className="inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-gutter-sm rounded-full bg-accent text-on-accent font-label text-label-lg hover:bg-navy hover:text-on-navy transition-colors duration-150 whitespace-nowrap">
-                <span>Book a Strategy Call</span>
-                <Icon className="text-title-md">arrow_outward</Icon>
-              </Link>
-            </nav>
-          </div>
-          {mobileOpen && (
-            <div id="mobile-nav" className="lg:hidden border-t border-outline-variant bg-surface-container-lowest px-gutter-lg py-gutter-lg">
-              <div className="flex flex-col gap-gutter-md">
-                <Link onClick={() => setMobileOpen(false)} href="/" className="font-label text-label-lg text-on-surface-variant py-gutter-xs border-b border-outline-variant">Home</Link>
-                <Link onClick={() => setMobileOpen(false)} href="/about-us" className="font-label text-label-lg text-on-surface py-gutter-xs border-b border-outline-variant">About Us</Link>
-                <div className="border-b border-outline-variant pb-gutter-xs">
-                  <button type="button" aria-expanded={servicesOpen} aria-controls="mobile-services" onClick={() => setServicesOpen(v => !v)} className="w-full flex items-center justify-between font-label text-label-lg text-on-surface py-gutter-xs">
-                    <span>Services</span><Icon className={`text-title-md transition-transform ${servicesOpen ? "rotate-180" : ""}`}>expand_more</Icon>
-                  </button>
-                  {servicesOpen && <div id="mobile-services" className="flex flex-col gap-gutter-xs pb-gutter-sm">
-                    {[
-                      ["Performance Marketing", "/services/performance-marketing"],
-                      ["Social Media Marketing", "/services/social-media-marketing"],
-                      ["Branding & Identity", "/services/branding-identity"],
-                      ["Video & Motion Graphics", "/services/video-motion-graphics"],
-                    ].map(([title, href]) => (
-                      <Link key={title} onClick={() => { setServicesOpen(false); setMobileOpen(false); }} href={href} className="pl-gutter-md font-body text-body-md text-on-surface-variant py-gutter-xs">{title}</Link>
-                    ))}
-                  </div>}
-                </div>
-                <Link onClick={() => setMobileOpen(false)} href="/#work" className="font-label text-label-lg text-on-surface-variant py-gutter-xs border-b border-outline-variant">Our Work</Link>
-                <Link onClick={() => setMobileOpen(false)} href="/#blog" className="font-label text-label-lg text-on-surface-variant py-gutter-xs border-b border-outline-variant">Insights</Link>
-                <Link onClick={() => setMobileOpen(false)} href="/#contact" className="font-label text-label-lg text-on-surface-variant py-gutter-xs border-b border-outline-variant">Contact</Link>
-              </div>
-            </div>
-          )}
-        </header>
-
         <main id="main" className="flex-1">
           <section className="relative overflow-hidden bg-surface hero-dot-grid border-b border-outline-variant py-section-sm lg:py-section-lg">
             <div aria-hidden="true" className="pointer-events-none absolute inset-0 z-0 overflow-hidden">

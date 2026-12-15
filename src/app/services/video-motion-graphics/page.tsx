@@ -3,10 +3,9 @@
 import Image from "next/image";
 import Link from "next/link";
 import { useEffect, useState } from "react";
+import AdwogiIcon from "../../components/AdwogiIcon";
 
-const Icon = ({ children, className = "" }: { children: string; className?: string }) => (
-  <span className={`material-symbols-outlined ${className}`} aria-hidden="true">{children}</span>
-);
+const Icon = AdwogiIcon;
 
 const services = [
   ["Performance Marketing", "/services/performance-marketing"],
@@ -52,7 +51,6 @@ export default function VideoMotionGraphics() {
               <div className="relative">
                 <button type="button" aria-expanded={servicesOpen} aria-haspopup="true" aria-controls="services-dropdown-menu" onClick={() => setServicesOpen(v => !v)} className="inline-flex items-center gap-1 font-label text-label-lg text-on-surface border-b-2 border-accent pb-1 transition-colors duration-state-change">
                   <span>Services</span>
-                  <Icon className="text-body-md">expand_more</Icon>
                 </button>
                 {servicesOpen && (
                   <div id="services-dropdown-menu" className="absolute left-0 top-full mt-gutter-sm w-64 bg-surface-container-lowest border border-outline-variant rounded-md p-gutter-sm z-50">
@@ -78,7 +76,7 @@ export default function VideoMotionGraphics() {
                 <Link onClick={() => setMobileOpen(false)} href="/about-us" className="font-label text-label-lg text-on-surface-variant py-gutter-xs border-b border-outline-variant">About Us</Link>
                 <div className="border-b border-outline-variant pb-gutter-xs">
                   <button type="button" aria-expanded={servicesOpen} aria-controls="mobile-services" onClick={() => setServicesOpen(v => !v)} className="w-full flex items-center justify-between font-label text-label-lg text-on-surface py-gutter-xs">
-                    <span>Services</span><Icon className={`text-title-md transition-transform ${servicesOpen ? "rotate-180" : ""}`}>expand_more</Icon>
+                    <span>Services</span>
                   </button>
                   {servicesOpen && <div id="mobile-services" className="flex flex-col gap-gutter-xs pb-gutter-sm">
                     {services.map(([title, href]) => (

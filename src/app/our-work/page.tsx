@@ -3,10 +3,9 @@
 import Image from "next/image";
 import Link from "next/link";
 import { useEffect, useRef, useState } from "react";
+import AdwogiIcon from "../components/AdwogiIcon";
 
-const Icon = ({ children, className = "" }: { children: string; className?: string }) => (
-  <span className={`material-symbols-outlined ${className}`} aria-hidden="true">{children}</span>
-);
+const Icon = AdwogiIcon;
 
 const ProjectMedia = ({
   media,
@@ -133,7 +132,7 @@ export default function OurWork() {
                 <Link onClick={() => setMobileOpen(false)} href="/about-us" className="font-label text-label-lg text-on-surface-variant py-gutter-xs border-b border-outline-variant">About Us</Link>
                 <div className="border-b border-outline-variant pb-gutter-xs">
                   <button type="button" aria-expanded={servicesOpen} aria-controls="mobile-services" onClick={() => setServicesOpen(v => !v)} className="w-full flex items-center justify-between font-label text-label-lg text-on-surface py-gutter-xs">
-                    <span>Services</span><Icon className={`text-title-md transition-transform ${servicesOpen ? "rotate-180" : ""}`}>expand_more</Icon>
+                    <span>Services</span>
                   </button>
                   {servicesOpen && <div id="mobile-services" className="flex flex-col gap-gutter-xs pb-gutter-sm">
                     {[

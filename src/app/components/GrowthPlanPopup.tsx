@@ -1,6 +1,7 @@
 "use client";
 
 import { FormEvent, useCallback, useEffect, useRef, useState } from "react";
+import AdwogiIcon from "./AdwogiIcon";
 
 const STORAGE_KEYS = {
   count: "adwogi-growth-popup-auto-count",
@@ -8,9 +9,7 @@ const STORAGE_KEYS = {
   submitted: "adwogi-growth-popup-submitted",
 };
 
-const Icon = ({ children, className = "" }: { children: string; className?: string }) => (
-  <span className={`material-symbols-outlined ${className}`} aria-hidden="true">{children}</span>
-);
+const Icon = AdwogiIcon;
 
 const readCount = () => {
   try {

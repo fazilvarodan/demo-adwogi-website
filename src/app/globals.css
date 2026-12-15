@@ -1,4 +1,3 @@
-@import url("https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=block");
 @import "tailwindcss";
 
 :root {
@@ -79,20 +78,6 @@ body {
   text-rendering: optimizeLegibility;
 }
 
-.material-symbols-outlined,
-.material-symbols-rounded,
-.material-symbols-sharp,
-.material-icons {
-  display: inline-block;
-  width: 1em;
-  height: 1em;
-  line-height: 1 !important;
-  box-sizing: content-box;
-  overflow: hidden;
-  white-space: nowrap;
-  direction: ltr;
-  vertical-align: middle;
-}
 
 .no-scrollbar::-webkit-scrollbar { display: none; }
 .no-scrollbar { -ms-overflow-style: none; scrollbar-width: none; }
@@ -186,6 +171,30 @@ body {
 /* Shared responsive behavior for page headers, CTAs, media and floating actions. */
 header {
   position: sticky;
+}
+
+.site-header-inner {
+  padding-left: 16px;
+  padding-right: 16px;
+}
+
+/* Legacy page headers are kept out of the layout while routes migrate to the shared Header. */
+.internal-page > header {
+  display: none;
+}
+
+@media (min-width: 768px) {
+  .site-header-inner {
+    padding-left: 24px;
+    padding-right: 24px;
+  }
+}
+
+@media (min-width: 1280px) {
+  .site-header-inner {
+    padding-left: 40px;
+    padding-right: 40px;
+  }
 }
 
 /* Consistent page-container width and edge spacing across all routes.
