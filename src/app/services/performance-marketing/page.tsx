@@ -101,16 +101,16 @@ export default function PerformanceMarketing() {
               <div className="lg:col-span-7 flex flex-col items-start gap-gutter-lg">
                 <div className="inline-flex items-center gap-gutter-sm px-gutter-md py-gutter-xs rounded-full border border-outline-variant bg-surface-container-lowest">
                   <span className="w-2 h-2 rounded-full bg-accent" aria-hidden="true" />
-                  <span className="font-mono text-mono-sm uppercase text-on-surface tabular-nums">01 • Service / Performance Marketing</span>
+                  <span className="type-eyebrow uppercase text-on-surface tabular-nums">01 • Service / Performance Marketing</span>
                 </div>
-                <h1 className="font-display text-display-xl-mobile md:text-display-xl text-on-surface text-balance">Paid acquisition engineered for measurable ROI.</h1>
-                <p className="font-body text-body-lg text-on-surface-variant max-w-prose text-pretty">We build full-funnel Google, Meta, TikTok, and LinkedIn acquisition systems in Dubai—pairing unit-economics discipline with rapid creative testing so every dirham compounds into qualified pipeline and revenue.</p>
+                <h1 className="text-on-surface type-display-xl text-balance">Paid acquisition engineered for measurable ROI.</h1>
+                <p className="type-body-lg text-on-surface-variant max-w-prose text-pretty">We build full-funnel Google, Meta, TikTok, and LinkedIn acquisition systems in Dubai—pairing unit-economics discipline with rapid creative testing so every dirham compounds into qualified pipeline and revenue.</p>
                 <div className="cta-row flex flex-wrap items-center gap-gutter-md pt-gutter-xs">
-                  <a href="#enquiry" className="inline-flex items-center justify-center gap-gutter-sm px-gutter-xl py-gutter-md rounded-full bg-accent text-on-accent font-label text-label-lg hover:bg-navy hover:text-on-navy transition-colors duration-state-change">
+                  <a href="#enquiry" className="inline-flex items-center justify-center gap-gutter-sm px-gutter-xl py-gutter-md rounded-full bg-accent text-on-accent type-label-lg hover:bg-navy hover:text-on-navy transition-colors duration-state-change">
                     <span>Request a Media Audit</span>
                     <Icon className="text-title-md">arrow_outward</Icon>
                   </a>
-                  <Link href="/our-work" className="inline-flex items-center justify-center gap-gutter-lg px-gutter-lg py-gutter-md rounded-full border border-outline-variant bg-surface-container-lowest text-on-surface font-label text-label-lg hover:border-primary transition-colors duration-state-change">
+                  <Link href="/our-work" className="inline-flex items-center justify-center gap-gutter-lg px-gutter-lg py-gutter-md rounded-full border border-outline-variant bg-surface-container-lowest text-on-surface type-label-lg hover:border-primary transition-colors duration-state-change">
                     View Campaign Proof
                   </Link>
                 </div>
@@ -119,20 +119,20 @@ export default function PerformanceMarketing() {
               <aside className="lg:col-span-5 bg-navy text-on-navy rounded-md border border-navy-container p-gutter-lg md:p-gutter-xl flex flex-col gap-gutter-lg">
                 <header className="flex items-center justify-between gap-gutter-sm border-b border-on-navy/15 pb-gutter-md">
                   <div className="flex flex-col gap-gutter-xs">
-                    <span className="font-mono text-mono-xs uppercase text-accent">Channel Telemetry</span>
-                    <h2 className="font-title text-title-lg text-on-navy">Blended Growth Benchmark</h2>
+                    <span className="type-mono-xs uppercase text-accent">Channel Telemetry</span>
+                    <h2 className="type-title-lg text-on-navy">Blended Growth Benchmark</h2>
                   </div>
-                  <span className="font-mono text-mono-xs px-gutter-sm py-gutter-xs rounded service-badge-performance tabular-nums">UAE 2026</span>
+                  <span className="type-mono-xs px-gutter-sm py-gutter-xs rounded service-badge-performance tabular-nums">UAE 2026</span>
                 </header>
                 <div className="grid grid-cols-2 gap-gutter-md">
-                  <div className="bg-navy-container rounded p-gutter-md flex flex-col gap-gutter-xs"><span className="font-mono text-mono-xs uppercase text-on-navy-variant">Blended ROAS</span><span className="font-headline text-headline-lg-mobile md:text-headline-lg text-accent tabular-nums">4.2x</span></div>
-                  <div className="bg-navy-container rounded p-gutter-md flex flex-col gap-gutter-xs"><span className="font-mono text-mono-xs uppercase text-on-navy-variant">CAC Reduction</span><span className="font-headline text-headline-lg-mobile md:text-headline-lg text-on-navy tabular-nums">-34%</span></div>
+                  <div className="bg-navy-container rounded p-gutter-md flex flex-col gap-gutter-xs"><span className="type-mono-xs uppercase text-on-navy-variant">Blended ROAS</span><span className="type-headline-lg text-accent tabular-nums">4.2x</span></div>
+                  <div className="bg-navy-container rounded p-gutter-md flex flex-col gap-gutter-xs"><span className="type-mono-xs uppercase text-on-navy-variant">CAC Reduction</span><span className="type-headline-lg text-on-navy tabular-nums">-34%</span></div>
                 </div>
                 <div className="flex flex-col gap-gutter-sm">
-                  <span className="font-mono text-mono-xs uppercase text-on-navy-variant">Managed Platforms</span>
+                  <span className="type-mono-xs uppercase text-on-navy-variant">Managed Platforms</span>
                   <div className="grid grid-cols-2 gap-gutter-sm">
                     {[["search", "Google Search"], ["ads_click", "Meta Ads"], ["play_circle", "TikTok Ads"], ["business_center", "LinkedIn B2B"]].map(([icon, label]) => (
-                      <div key={label} className="flex items-center gap-gutter-sm px-gutter-md py-gutter-sm rounded border border-on-navy/15"><Icon className="text-accent text-title-md">{icon}</Icon><span className="font-body text-body-md text-on-navy">{label}</span></div>
+                      <div key={label} className="flex items-center gap-gutter-sm px-gutter-md py-gutter-sm rounded border border-on-navy/15"><Icon className="text-accent text-title-md">{icon}</Icon><span className="type-body-md text-on-navy">{label}</span></div>
                     ))}
                   </div>
                 </div>
@@ -141,21 +141,21 @@ export default function PerformanceMarketing() {
           </section>
               <section className="bg-navy text-on-navy py-gutter-xl">
                 <div className="max-w-7xl mx-auto px-gutter-lg md:px-gutter-xl grid grid-cols-2 lg:grid-cols-4 gap-gutter-lg">
-                  <div className="flex flex-col gap-gutter-xs"><span className="font-display text-display-lg-mobile md:text-display-lg text-accent tabular-nums">+247%</span><span className="font-mono text-mono-sm uppercase text-on-navy-variant">Avg. Qualified Pipeline</span></div>
-                  <div className="flex flex-col gap-gutter-xs"><span className="font-display text-display-lg-mobile md:text-display-lg text-on-navy tabular-nums">14d</span><span className="font-mono text-mono-sm uppercase text-on-navy-variant">Creative Testing Sprints</span></div>
-                  <div className="flex flex-col gap-gutter-xs"><span className="font-display text-display-lg-mobile md:text-display-lg text-accent tabular-nums">98%</span><span className="font-mono text-mono-sm uppercase text-on-navy-variant">Conversion Tracking Accuracy</span></div>
-                  <div className="flex flex-col gap-gutter-xs"><span className="font-display text-display-lg-mobile md:text-display-lg text-on-navy tabular-nums">Weekly</span><span className="font-mono text-mono-sm uppercase text-on-navy-variant">Founder P&amp;L Reporting</span></div>
+                  <div className="flex flex-col gap-gutter-xs"><span className="text-accent type-display-lg tabular-nums">+247%</span><span className="type-eyebrow uppercase text-on-navy-variant">Avg. Qualified Pipeline</span></div>
+                  <div className="flex flex-col gap-gutter-xs"><span className="text-on-navy type-display-lg tabular-nums">14d</span><span className="type-eyebrow uppercase text-on-navy-variant">Creative Testing Sprints</span></div>
+                  <div className="flex flex-col gap-gutter-xs"><span className="text-accent type-display-lg tabular-nums">98%</span><span className="type-eyebrow uppercase text-on-navy-variant">Conversion Tracking Accuracy</span></div>
+                  <div className="flex flex-col gap-gutter-xs"><span className="text-on-navy type-display-lg tabular-nums">Weekly</span><span className="type-eyebrow uppercase text-on-navy-variant">Founder P&amp;L Reporting</span></div>
                 </div>
               </section>
 
               <section className="bg-surface-container-lowest border-b border-outline-variant py-section-sm lg:py-section-lg">
                 <div className="max-w-7xl mx-auto px-gutter-lg md:px-gutter-xl grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl items-start">
-                  <div className="lg:col-span-5 flex flex-col gap-gutter-sm"><span className="font-mono text-mono-sm uppercase text-on-surface-variant">Why AdWogi Media</span><h2 className="font-display text-display-lg-mobile md:text-display-lg text-on-surface text-balance">Vanity impressions don’t pay the bills.</h2></div>
+                  <div className="lg:col-span-5 flex flex-col gap-gutter-sm"><span className="type-eyebrow uppercase text-on-surface-variant">Why AdWogi Media</span><h2 className="text-on-surface type-display-lg text-balance">Vanity impressions don’t pay the bills.</h2></div>
                   <div className="lg:col-span-7 flex flex-col gap-gutter-lg">
-                    <p className="font-body text-body-lg text-on-surface-variant text-pretty">Most ad accounts bleed budget on broad targeting, stale creative, and broken attribution. We treat paid media as a capital allocation problem—aligning bids, landing pages, and offer positioning around your real contribution margin.</p>
+                    <p className="type-body-lg text-on-surface-variant text-pretty">Most ad accounts bleed budget on broad targeting, stale creative, and broken attribution. We treat paid media as a capital allocation problem—aligning bids, landing pages, and offer positioning around your real contribution margin.</p>
                     <div className="grid grid-cols-1 sm:grid-cols-2 gap-gutter-lg pt-gutter-sm">
-                      <div className="bg-surface-container-low border border-outline-variant rounded p-gutter-lg flex flex-col gap-gutter-xs"><Icon className="text-on-surface text-headline-md">monitoring</Icon><h3 className="font-title text-title-lg text-on-surface">Margin-First Bidding</h3><p className="font-body text-body-md text-on-surface-variant">Campaigns structured around target CAC, payback windows, and qualified lead quality—not cheap clicks.</p></div>
-                      <div className="bg-surface-container-low border border-outline-variant rounded p-gutter-lg flex flex-col gap-gutter-xs"><Icon className="text-on-surface text-headline-md">bolt</Icon><h3 className="font-title text-title-lg text-on-surface">Creative-Led Targeting</h3><p className="font-body text-body-md text-on-surface-variant">Fresh static and video hooks shipped every two weeks to beat ad fatigue across UAE and GCC auctions.</p></div>
+                      <div className="bg-surface-container-low border border-outline-variant rounded p-gutter-lg flex flex-col gap-gutter-xs"><Icon className="text-on-surface text-headline-md">monitoring</Icon><h3 className="type-title-lg text-on-surface">Margin-First Bidding</h3><p className="type-body-md text-on-surface-variant">Campaigns structured around target CAC, payback windows, and qualified lead quality—not cheap clicks.</p></div>
+                      <div className="bg-surface-container-low border border-outline-variant rounded p-gutter-lg flex flex-col gap-gutter-xs"><Icon className="text-on-surface text-headline-md">bolt</Icon><h3 className="type-title-lg text-on-surface">Creative-Led Targeting</h3><p className="type-body-md text-on-surface-variant">Fresh static and video hooks shipped every two weeks to beat ad fatigue across UAE and GCC auctions.</p></div>
                     </div>
                   </div>
                 </div>
@@ -164,8 +164,8 @@ export default function PerformanceMarketing() {
               <section className="bg-surface border-b border-outline-variant py-section-sm lg:py-section-lg">
                 <div className="max-w-7xl mx-auto px-gutter-lg md:px-gutter-xl flex flex-col gap-gutter-xl">
                   <div className="flex flex-col lg:flex-row lg:items-end justify-between gap-gutter-lg">
-                    <div className="flex flex-col gap-gutter-sm max-w-2xl"><span className="font-mono text-mono-sm uppercase text-on-surface-variant">Key Deliverables</span><h2 className="font-display text-display-lg-mobile md:text-display-lg text-on-surface text-balance">Everything required to scale acquisition.</h2></div>
-                    <p className="font-body text-body-md text-on-surface-variant max-w-md">Structured under one senior growth desk—no handoffs between media buyers, designers, and tracking specialists.</p>
+                    <div className="flex flex-col gap-gutter-sm max-w-2xl"><span className="type-eyebrow uppercase text-on-surface-variant">Key Deliverables</span><h2 className="text-on-surface type-display-lg text-balance">Everything required to scale acquisition.</h2></div>
+                    <p className="type-body-md text-on-surface-variant max-w-md">Structured under one senior growth desk—no handoffs between media buyers, designers, and tracking specialists.</p>
                   </div>
                   <div className="grid grid-cols-1 md:grid-cols-2 gap-gutter-lg items-stretch">
                     {[
@@ -175,8 +175,8 @@ export default function PerformanceMarketing() {
                       ["04 • ATTRIBUTION", "analytics", "Server-Side Tracking & CRM Sync", "Clean signal fed back to ad algorithms so platforms optimize for closed revenue, not raw form fills.", ["GA4, Meta CAPI & Google Enhanced Conversions", "Offline CRM conversion feedback loops", "Live executive Looker Studio dashboard"], false],
                     ].map(([badge, icon, title, copy, bullets, featured]) => (
                       <article key={String(title)} className={`${featured ? "service-card-performance" : "bg-surface-container-lowest"} border border-outline-variant rounded p-gutter-lg md:p-gutter-xl flex flex-col justify-between gap-gutter-lg h-full`}>
-                        <div className="flex flex-col gap-gutter-md"><div className="flex items-center justify-between"><span className={`font-mono text-mono-sm px-gutter-sm py-gutter-xs rounded ${featured ? "service-badge-performance" : "bg-navy text-on-navy"} tabular-nums`}>{badge}</span><Icon className="text-on-surface">{String(icon)}</Icon></div><h3 className="font-headline text-headline-md text-on-surface">{title}</h3><p className="font-body text-body-md text-on-surface-variant">{copy}</p></div>
-                        <ul className="flex flex-col gap-gutter-sm pt-gutter-md border-t border-outline-variant font-body text-body-md text-on-surface">{(bullets as readonly string[]).map(bullet => <li key={bullet} className="flex items-center gap-gutter-sm"><Icon className="text-title-md">check</Icon>{bullet}</li>)}</ul>
+                        <div className="flex flex-col gap-gutter-md"><div className="flex items-center justify-between"><span className={`type-mono-sm px-gutter-sm py-gutter-xs rounded ${featured ? "service-badge-performance" : "bg-navy text-on-navy"} tabular-nums`}>{badge}</span><Icon className="text-on-surface">{String(icon)}</Icon></div><h3 className="type-headline-md text-on-surface">{title}</h3><p className="type-body-md text-on-surface-variant">{copy}</p></div>
+                        <ul className="flex flex-col gap-gutter-sm pt-gutter-md border-t border-outline-variant type-body-md text-on-surface">{(bullets as readonly string[]).map(bullet => <li key={bullet} className="flex items-center gap-gutter-sm"><Icon className="text-title-md">check</Icon>{bullet}</li>)}</ul>
                       </article>
                     ))}
                   </div>
@@ -185,7 +185,7 @@ export default function PerformanceMarketing() {
 
               <section className="bg-surface-container-lowest border-b border-outline-variant py-section-sm lg:py-section-lg">
                 <div className="max-w-7xl mx-auto px-gutter-lg md:px-gutter-xl flex flex-col gap-gutter-xl">
-                  <div className="flex flex-col gap-gutter-sm max-w-2xl"><span className="font-mono text-mono-sm uppercase text-on-surface-variant">How We Work</span><h2 className="font-display text-display-lg-mobile md:text-display-lg text-on-surface text-balance">From audit to profitable scale in four sprints.</h2></div>
+                  <div className="flex flex-col gap-gutter-sm max-w-2xl"><span className="type-eyebrow uppercase text-on-surface-variant">How We Work</span><h2 className="text-on-surface type-display-lg text-balance">From audit to profitable scale in four sprints.</h2></div>
                   <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-gutter-lg items-stretch">
                     {[
                       ["Week 01", "Audit & Unit Economics", "We dissect historical ad spend, margins, LTV, and competitor positioning to set clear CAC targets.", false],
@@ -194,7 +194,7 @@ export default function PerformanceMarketing() {
                       ["Ongoing", "Scale & Governance", "Incremental budget scaling on winning campaigns paired with weekly founder briefings and next-sprint plans.", true],
                     ].map(([week, title, copy, dark]) => (
                       <div key={String(title)} className={`${dark ? "bg-navy text-on-navy border-navy" : "bg-surface-container-low border-outline-variant"} border rounded p-gutter-lg flex flex-col gap-gutter-md h-full`}>
-                        <span className={`font-mono text-mono-sm uppercase ${dark ? "text-accent" : "text-on-surface-variant"} tabular-nums`}>{week}</span><h3 className={`font-title text-title-lg ${dark ? "text-on-navy" : "text-on-surface"}`}>{title}</h3><p className={`font-body text-body-md ${dark ? "text-on-navy-variant" : "text-on-surface-variant"}`}>{copy}</p>
+                        <span className={`type-eyebrow uppercase ${dark ? "text-accent" : "text-on-surface-variant"} tabular-nums`}>{week}</span><h3 className={`type-title-lg ${dark ? "text-on-navy" : "text-on-surface"}`}>{title}</h3><p className={`type-body-md ${dark ? "text-on-navy-variant" : "text-on-surface-variant"}`}>{copy}</p>
                       </div>
                     ))}
                   </div>
@@ -204,8 +204,8 @@ export default function PerformanceMarketing() {
               <section className="bg-surface border-b border-outline-variant py-section-sm lg:py-section-lg">
                 <div className="max-w-7xl mx-auto px-gutter-lg md:px-gutter-xl flex flex-col gap-gutter-xl">
                   <div className="flex flex-col sm:flex-row sm:items-end justify-between gap-gutter-md">
-                    <div className="flex flex-col gap-gutter-sm"><span className="font-mono text-mono-sm uppercase text-on-surface-variant">Selected Proof</span><h2 className="font-headline text-headline-lg-mobile md:text-headline-lg text-on-surface">Performance campaigns in market</h2></div>
-                    <Link href="/our-work" className="inline-flex items-center gap-gutter-xs font-label text-label-lg text-on-surface hover:text-on-surface-variant transition-colors"><span>Explore all work</span><Icon className="text-title-md">arrow_forward</Icon></Link>
+                    <div className="flex flex-col gap-gutter-sm"><span className="type-eyebrow uppercase text-on-surface-variant">Selected Proof</span><h2 className="type-headline-lg text-on-surface">Performance campaigns in market</h2></div>
+                    <Link href="/our-work" className="inline-flex items-center gap-gutter-xs type-label-lg text-on-surface hover:text-on-surface-variant transition-colors"><span>Explore all work</span><Icon className="text-title-md">arrow_forward</Icon></Link>
                   </div>
                   <div className="grid grid-cols-1 md:grid-cols-2 gap-gutter-lg">
                     {[
@@ -214,7 +214,7 @@ export default function PerformanceMarketing() {
                     ].map(([image, label, metric, title, copy]) => (
                       <article key={String(title)} className="bg-surface-container-lowest border border-outline-variant rounded overflow-hidden flex flex-col">
                         <Image src={String(image)} alt={String(title)} width={800} height={256} className="w-full h-64 object-cover border-b border-outline-variant" />
-                        <div className="p-gutter-lg flex flex-col gap-gutter-sm"><div className="flex items-center justify-between"><span className="font-mono text-mono-xs uppercase text-on-surface-variant">{label}</span><span className="font-mono text-mono-xs px-gutter-sm py-gutter-xs rounded service-badge-performance tabular-nums">{metric}</span></div><h3 className="font-title text-title-lg text-on-surface">{title}</h3><p className="font-body text-body-md text-on-surface-variant">{copy}</p></div>
+                        <div className="p-gutter-lg flex flex-col gap-gutter-sm"><div className="flex items-center justify-between"><span className="type-mono-xs uppercase text-on-surface-variant">{label}</span><span className="type-mono-xs px-gutter-sm py-gutter-xs rounded service-badge-performance tabular-nums">{metric}</span></div><h3 className="type-title-lg text-on-surface">{title}</h3><p className="type-body-md text-on-surface-variant">{copy}</p></div>
                       </article>
                     ))}
                   </div>
@@ -224,8 +224,8 @@ export default function PerformanceMarketing() {
               <section id="enquiry" className="bg-surface py-section-sm lg:py-section-lg">
                 <div className="max-w-7xl mx-auto px-gutter-lg md:px-gutter-xl">
                   <div className="bg-navy text-on-navy rounded-lg p-gutter-lg md:p-gutter-xl grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl items-center">
-                    <div className="lg:col-span-7 flex flex-col gap-gutter-md"><span className="font-mono text-mono-sm uppercase text-accent">Start With Clarity</span><h2 className="font-headline text-headline-lg-mobile md:text-headline-lg text-on-navy text-balance">Want to know where your ad spend is leaking?</h2><p className="font-body text-body-lg text-on-navy-variant max-w-prose">Book a 30-minute strategy call. We’ll review your current ad accounts, funnel conversion rate, and share a concrete 90-day acquisition plan.</p></div>
-                    <div className="cta-row lg:col-span-5 flex flex-wrap lg:justify-end gap-gutter-md"><a href="mailto:connect@adwogi.com?subject=Performance%20Marketing%20Audit%20Enquiry" className="inline-flex items-center justify-center gap-gutter-sm px-gutter-xl py-gutter-md rounded-full bg-accent text-on-accent font-label text-label-lg hover:bg-surface-container-lowest hover:text-on-surface transition-colors duration-state-change"><span>Book a Strategy Call</span><Icon className="text-title-md">arrow_outward</Icon></a><Link href="/#contact" className="inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-gutter-md rounded-full border border-on-navy/30 text-on-navy font-label text-label-lg hover:border-accent hover:text-accent transition-colors duration-state-change">Send Project Brief</Link></div>
+                    <div className="lg:col-span-7 flex flex-col gap-gutter-md"><span className="type-eyebrow uppercase text-accent">Start With Clarity</span><h2 className="type-headline-lg text-on-navy text-balance">Want to know where your ad spend is leaking?</h2><p className="type-body-lg text-on-navy-variant max-w-prose">Book a 30-minute strategy call. We’ll review your current ad accounts, funnel conversion rate, and share a concrete 90-day acquisition plan.</p></div>
+                    <div className="cta-row lg:col-span-5 flex flex-wrap lg:justify-end gap-gutter-md"><a href="mailto:connect@adwogi.com?subject=Performance%20Marketing%20Audit%20Enquiry" className="inline-flex items-center justify-center gap-gutter-sm px-gutter-xl py-gutter-md rounded-full bg-accent text-on-accent type-label-lg hover:bg-surface-container-lowest hover:text-on-surface transition-colors duration-state-change"><span>Book a Strategy Call</span><Icon className="text-title-md">arrow_outward</Icon></a><Link href="/#contact" className="inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-gutter-md rounded-full border border-on-navy/30 text-on-navy type-label-lg hover:border-accent hover:text-accent transition-colors duration-state-change">Send Project Brief</Link></div>
                   </div>
                 </div>
               </section>

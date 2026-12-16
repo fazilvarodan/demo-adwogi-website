@@ -75,11 +75,11 @@ export default function Insights() {
             <div className="max-w-7xl mx-auto px-gutter-lg md:px-gutter-xl flex flex-col gap-gutter-lg">
               <div className="inline-flex self-start items-center gap-gutter-sm px-gutter-md py-gutter-xs rounded-full border border-outline-variant bg-surface-container-lowest">
                 <span className="w-2 h-2 rounded-full bg-accent" aria-hidden="true" />
-                <span className="font-mono text-mono-sm uppercase text-on-surface">Insights • Strategy &amp; Growth</span>
+                <span className="type-eyebrow uppercase text-on-surface">Insights • Strategy &amp; Growth</span>
               </div>
               <div className="flex flex-col lg:flex-row lg:items-end justify-between gap-gutter-lg">
-                <h1 className="font-display text-display-xl-mobile md:text-display-xl text-on-surface text-balance max-w-4xl">Playbooks, trends, and growth ideas.</h1>
-                <p className="font-body text-body-lg text-on-surface-variant max-w-md">Practical notes from our Dubai strategy desk on paid media, creative testing, and building durable brands.</p>
+                <h1 className="text-on-surface type-display-xl text-balance max-w-4xl">Playbooks, trends, and growth ideas.</h1>
+                <p className="type-body-lg text-on-surface-variant max-w-md">Practical notes from our Dubai strategy desk on paid media, creative testing, and building durable brands.</p>
               </div>
               <div className="flex flex-wrap gap-gutter-sm pt-gutter-sm" role="group" aria-label="Filter articles">
                 {[
@@ -88,7 +88,7 @@ export default function Insights() {
                   ["performance", "Performance"],
                   ["social", "Social Media"],
                 ].map(([value, label]) => (
-                  <button key={value} type="button" onClick={() => setTopic(value)} className={`px-gutter-md py-gutter-sm rounded-full font-mono text-mono-xs uppercase ${topic === value ? "bg-navy text-on-navy" : "border border-outline-variant bg-surface-container-lowest text-on-surface-variant hover:text-on-surface"}`}>{label}</button>
+                  <button key={value} type="button" onClick={() => setTopic(value)} className={`px-gutter-md py-gutter-sm rounded-full type-mono-xs uppercase ${topic === value ? "bg-navy text-on-navy" : "border border-outline-variant bg-surface-container-lowest text-on-surface-variant hover:text-on-surface"}`}>{label}</button>
                 ))}
               </div>
             </div>
@@ -104,13 +104,13 @@ export default function Insights() {
                   <div className="lg:col-span-7 p-gutter-lg md:p-gutter-xl flex flex-col justify-between gap-gutter-lg">
                     <div className="flex flex-col gap-gutter-md">
                       <div className="flex items-center gap-gutter-sm">
-                        <span className="font-mono text-mono-xs uppercase px-gutter-sm py-gutter-xs rounded bg-accent text-on-accent">Featured</span>
-                        <span className="font-mono text-mono-xs uppercase text-on-surface-variant">Nov 18, 2026 • 5 min read</span>
+                        <span className="type-mono-xs uppercase px-gutter-sm py-gutter-xs rounded bg-accent text-on-accent">Featured</span>
+                        <span className="type-metadata uppercase text-on-surface-variant">Nov 18, 2026 • 5 min read</span>
                       </div>
-                      <h2 className="font-headline text-headline-lg-mobile md:text-headline-lg text-on-surface">Digital Marketing in Dubai: Trends, Opportunities and What’s Next</h2>
-                      <p className="font-body text-body-md text-on-surface-variant">How UAE founders are combining short-form Arabic &amp; English creative with high-intent search funnels to cut acquisition costs in 2026.</p>
+                      <h2 className="type-headline-lg text-on-surface">Digital Marketing in Dubai: Trends, Opportunities and What’s Next</h2>
+                      <p className="type-body-md text-on-surface-variant">How UAE founders are combining short-form Arabic &amp; English creative with high-intent search funnels to cut acquisition costs in 2026.</p>
                     </div>
-                    <Link href="/#contact" className="self-start inline-flex items-center gap-gutter-xs font-label text-label-lg text-on-surface hover:underline">
+                    <Link href="/#contact" className="self-start inline-flex items-center gap-gutter-xs type-label-lg text-on-surface hover:underline">
                       <span>Discuss this playbook</span>
                       <Icon className="text-title-md">arrow_outward</Icon>
                     </Link>
@@ -125,14 +125,14 @@ export default function Insights() {
                       <Image src={article.image} alt={article.alt} fill sizes="(max-width: 768px) 100vw, (max-width: 1024px) 50vw, 33vw" className="object-cover" />
                     </div>
                     <div className="p-gutter-lg flex flex-col gap-gutter-sm flex-1">
-                      <div className="flex items-center justify-between font-mono text-mono-xs text-on-surface-variant uppercase">
+                      <div className="flex items-center justify-between type-metadata text-on-surface-variant uppercase">
                         <span className="px-gutter-sm py-gutter-xs rounded bg-surface-container-low text-on-surface">{article.label}</span>
                         <span>{article.date}</span>
                       </div>
-                      <h3 className="font-title text-title-lg text-on-surface">{article.title}</h3>
-                      <p className="font-body text-body-md text-on-surface-variant">{article.copy}</p>
+                      <h3 className="type-title-lg text-on-surface">{article.title}</h3>
+                      <p className="type-body-md text-on-surface-variant">{article.copy}</p>
                     </div>
-                    <div className="px-gutter-lg py-gutter-md border-t border-outline-variant font-mono text-mono-xs text-on-surface-variant">{article.read}</div>
+                    <div className="px-gutter-lg py-gutter-md border-t border-outline-variant type-metadata text-on-surface-variant">{article.read}</div>
                   </article>
                 ))}
               </div>
@@ -143,10 +143,10 @@ export default function Insights() {
             <div className="max-w-7xl mx-auto px-gutter-lg md:px-gutter-xl">
               <div className="bg-navy text-on-navy rounded-lg p-gutter-lg md:p-gutter-xl flex flex-col lg:flex-row lg:items-center justify-between gap-gutter-lg">
                 <div className="flex flex-col gap-gutter-xs">
-                  <span className="font-mono text-mono-sm uppercase text-accent">Free Growth Plan</span>
-                  <h2 className="font-headline text-headline-lg-mobile md:text-headline-lg text-on-navy">Want a tailored growth audit for your website?</h2>
+                  <span className="type-eyebrow uppercase text-accent">Free Growth Plan</span>
+                  <h2 className="type-headline-lg text-on-navy">Want a tailored growth audit for your website?</h2>
                 </div>
-                <Link href="/#contact" className="inline-flex items-center justify-center gap-gutter-sm px-gutter-xl py-gutter-md rounded-full bg-accent text-on-accent font-label text-label-lg hover:bg-surface-container-lowest hover:text-on-surface transition-colors duration-150 shrink-0">
+                <Link href="/#contact" className="inline-flex items-center justify-center gap-gutter-sm px-gutter-xl py-gutter-md rounded-full bg-accent text-on-accent type-label-lg hover:bg-surface-container-lowest hover:text-on-surface transition-colors duration-150 shrink-0">
                   <span>Get Your Free Growth Plan</span>
                   <Icon className="text-title-md">arrow_outward</Icon>
                 </Link>

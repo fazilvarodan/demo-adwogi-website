@@ -101,16 +101,16 @@ export default function BrandingIdentity() {
               <div className="lg:col-span-6 flex flex-col items-start gap-gutter-lg">
                 <div className="inline-flex items-center gap-gutter-sm px-gutter-md py-gutter-xs rounded-full border border-outline-variant bg-surface-container-lowest">
                   <span className="w-2 h-2 rounded-full bg-accent" aria-hidden="true" />
-                  <span className="font-mono text-mono-sm uppercase text-on-surface tabular-nums">03 • Service / Branding &amp; Brand Identity</span>
+                  <span className="type-eyebrow uppercase text-on-surface tabular-nums">03 • Service / Branding &amp; Brand Identity</span>
                 </div>
-                <h1 className="font-display text-display-xl-mobile md:text-display-xl text-on-surface text-balance">Brand systems built to command higher margins.</h1>
-                <p className="font-body text-body-lg text-on-surface-variant max-w-prose text-pretty">We craft strategic brand positioning, distinctive visual identities, and scalable design systems for ambitious founders—so customers trust you faster and pay a premium.</p>
+                <h1 className="text-on-surface type-display-xl text-balance">Brand systems built to command higher margins.</h1>
+                <p className="type-body-lg text-on-surface-variant max-w-prose text-pretty">We craft strategic brand positioning, distinctive visual identities, and scalable design systems for ambitious founders—so customers trust you faster and pay a premium.</p>
                 <div className="cta-row flex flex-wrap items-center gap-gutter-md pt-gutter-xs">
-                  <a href="#enquiry" className="inline-flex items-center justify-center gap-gutter-sm px-gutter-xl py-gutter-md rounded-full bg-accent text-on-accent font-label text-label-lg hover:bg-navy hover:text-on-navy transition-colors duration-state-change">
+                  <a href="#enquiry" className="inline-flex items-center justify-center gap-gutter-sm px-gutter-xl py-gutter-md rounded-full bg-accent text-on-accent type-label-lg hover:bg-navy hover:text-on-navy transition-colors duration-state-change">
                     <span>Start a Brand Project</span>
                     <Icon className="text-title-md">arrow_outward</Icon>
                   </a>
-                  <Link href="/our-work" className="inline-flex items-center justify-center gap-gutter-lg px-gutter-lg py-gutter-md rounded-full border border-outline-variant bg-surface-container-lowest text-on-surface font-label text-label-lg hover:border-primary transition-colors duration-state-change">View Identity Work</Link>
+                  <Link href="/our-work" className="inline-flex items-center justify-center gap-gutter-lg px-gutter-lg py-gutter-md rounded-full border border-outline-variant bg-surface-container-lowest text-on-surface type-label-lg hover:border-primary transition-colors duration-state-change">View Identity Work</Link>
                 </div>
               </div>
 
@@ -121,7 +121,7 @@ export default function BrandingIdentity() {
                 ].map(([src, alt, title, label]) => (
                   <div key={title} className="bg-surface-container-lowest border border-outline-variant rounded overflow-hidden flex flex-col">
                     <Image src={src} alt={alt} width={800} height={224} className="w-full h-56 object-cover border-b border-outline-variant" sizes="(max-width: 640px) 100vw, 25vw" />
-                    <div className="p-gutter-md flex items-center justify-between"><span className="font-title text-title-md text-on-surface">{title}</span><span className="font-mono text-mono-xs uppercase text-on-surface-variant">{label}</span></div>
+                    <div className="p-gutter-md flex items-center justify-between"><span className="type-title-md text-on-surface">{title}</span><span className="type-mono-xs uppercase text-on-surface-variant">{label}</span></div>
                   </div>
                 ))}
               </div>
@@ -129,17 +129,17 @@ export default function BrandingIdentity() {
           </section>
           <section className="bg-surface-container-lowest border-b border-outline-variant py-section-sm lg:py-section-lg">
             <div className="max-w-7xl mx-auto px-gutter-lg md:px-gutter-xl grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl items-start">
-              <div className="lg:col-span-5 flex flex-col gap-gutter-sm"><span className="font-mono text-mono-sm uppercase text-on-surface-variant">Commercial Value</span><h2 className="font-display text-display-lg-mobile md:text-display-lg text-on-surface text-balance">Good branding is a growth multiplier.</h2></div>
+              <div className="lg:col-span-5 flex flex-col gap-gutter-sm"><span className="type-eyebrow uppercase text-on-surface-variant">Commercial Value</span><h2 className="text-on-surface type-display-lg text-balance">Good branding is a growth multiplier.</h2></div>
               <div className="lg:col-span-7 grid grid-cols-1 sm:grid-cols-2 gap-gutter-lg">
-                <div className="service-card-branding border border-outline-variant rounded p-gutter-lg flex flex-col gap-gutter-sm"><span className="self-start font-mono text-mono-xs px-gutter-sm py-gutter-xs rounded service-badge-branding">PRICING POWER</span><h3 className="font-title text-title-lg text-on-surface">Escape price wars</h3><p className="font-body text-body-md text-on-surface-variant">Distinctive positioning separates you from lookalike competitors so you win on perceived value, not discounts.</p></div>
-                <div className="bg-surface-container-low border border-outline-variant rounded p-gutter-lg flex flex-col gap-gutter-sm"><span className="self-start font-mono text-mono-xs px-gutter-sm py-gutter-xs rounded bg-navy text-on-navy">SPEED TO MARKET</span><h3 className="font-title text-title-lg text-on-surface">Faster campaign execution</h3><p className="font-body text-body-md text-on-surface-variant">A codified typography, color, and template system lets your team ship ads, decks, and web pages in hours.</p></div>
+                <div className="service-card-branding border border-outline-variant rounded p-gutter-lg flex flex-col gap-gutter-sm"><span className="self-start type-mono-xs px-gutter-sm py-gutter-xs rounded service-badge-branding">PRICING POWER</span><h3 className="type-title-lg text-on-surface">Escape price wars</h3><p className="type-body-md text-on-surface-variant">Distinctive positioning separates you from lookalike competitors so you win on perceived value, not discounts.</p></div>
+                <div className="bg-surface-container-low border border-outline-variant rounded p-gutter-lg flex flex-col gap-gutter-sm"><span className="self-start type-mono-xs px-gutter-sm py-gutter-xs rounded bg-navy text-on-navy">SPEED TO MARKET</span><h3 className="type-title-lg text-on-surface">Faster campaign execution</h3><p className="type-body-md text-on-surface-variant">A codified typography, color, and template system lets your team ship ads, decks, and web pages in hours.</p></div>
               </div>
             </div>
           </section>
 
           <section className="bg-surface border-b border-outline-variant py-section-sm lg:py-section-lg">
             <div className="max-w-7xl mx-auto px-gutter-lg md:px-gutter-xl flex flex-col gap-gutter-xl">
-              <div className="flex flex-col gap-gutter-sm max-w-2xl"><span className="font-mono text-mono-sm uppercase text-on-surface-variant">Key Deliverables</span><h2 className="font-display text-display-lg-mobile md:text-display-lg text-on-surface text-balance">Built to work across every touchpoint.</h2></div>
+              <div className="flex flex-col gap-gutter-sm max-w-2xl"><span className="type-eyebrow uppercase text-on-surface-variant">Key Deliverables</span><h2 className="text-on-surface type-display-lg text-balance">Built to work across every touchpoint.</h2></div>
               <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-gutter-lg items-stretch">
                 {[
                   ["01", "explore", "Brand Strategy & Positioning", "Audience definition, value proposition, verbal tone of voice, and category differentiation."],
@@ -149,7 +149,7 @@ export default function BrandingIdentity() {
                   ["05", "devices", "Digital & Social Templates", "Ready-to-use Figma kits for pitch decks, social carousels, and paid ad creative variations."],
                   ["06", "menu_book", "Comprehensive Brand Book", "A practical usage manual so internal teams, printers, and future partners stay 100% on-brand."],
                 ].map(([number, icon, title, copy]) => (
-                  <article key={number} className="bg-surface-container-lowest border border-outline-variant rounded p-gutter-lg flex flex-col gap-gutter-md h-full"><div className="flex items-center justify-between"><span className="font-mono text-mono-sm text-on-surface-variant tabular-nums">{number}</span><Icon className="text-on-surface">{icon}</Icon></div><h3 className="font-title text-title-lg text-on-surface">{title}</h3><p className="font-body text-body-md text-on-surface-variant">{copy}</p></article>
+                  <article key={number} className="bg-surface-container-lowest border border-outline-variant rounded p-gutter-lg flex flex-col gap-gutter-md h-full"><div className="flex items-center justify-between"><span className="type-mono-sm text-on-surface-variant tabular-nums">{number}</span><Icon className="text-on-surface">{icon}</Icon></div><h3 className="type-title-lg text-on-surface">{title}</h3><p className="type-body-md text-on-surface-variant">{copy}</p></article>
                 ))}
               </div>
             </div>
@@ -157,7 +157,7 @@ export default function BrandingIdentity() {
 
           <section className="bg-navy text-on-navy py-section-sm lg:py-section-lg">
             <div className="max-w-7xl mx-auto px-gutter-lg md:px-gutter-xl flex flex-col gap-gutter-xl">
-              <div className="flex flex-col gap-gutter-sm max-w-2xl"><span className="font-mono text-mono-sm uppercase text-accent">Studio Process</span><h2 className="font-display text-display-lg-mobile md:text-display-lg text-on-navy text-balance">Four deliberate stages from brief to brand book.</h2></div>
+              <div className="flex flex-col gap-gutter-sm max-w-2xl"><span className="type-eyebrow uppercase text-accent">Studio Process</span><h2 className="text-on-navy type-display-lg text-balance">Four deliberate stages from brief to brand book.</h2></div>
               <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-gutter-lg">
                 {[
                   ["01 • DISCOVERY", "Audit & Workshop", "Founder interviews, category mapping, and competitive whitespace analysis."],
@@ -165,7 +165,7 @@ export default function BrandingIdentity() {
                   ["03 • CRAFT", "Identity System", "Refining the chosen direction across logos, type, color, packaging, and digital UI."],
                   ["04 • HANDOVER", "Rollout & Guidelines", "Complete vector/source asset library and brand guidelines ready for launch."],
                 ].map(([stage, title, copy]) => (
-                  <div key={stage} className="bg-navy-container rounded p-gutter-lg flex flex-col gap-gutter-sm border border-on-navy/10"><span className="font-mono text-mono-sm text-accent tabular-nums">{stage}</span><h3 className="font-title text-title-lg text-on-navy">{title}</h3><p className="font-body text-body-md text-on-navy-variant">{copy}</p></div>
+                  <div key={stage} className="bg-navy-container rounded p-gutter-lg flex flex-col gap-gutter-sm border border-on-navy/10"><span className="type-mono-sm text-accent tabular-nums">{stage}</span><h3 className="type-title-lg text-on-navy">{title}</h3><p className="type-body-md text-on-navy-variant">{copy}</p></div>
                 ))}
               </div>
             </div>
@@ -174,8 +174,8 @@ export default function BrandingIdentity() {
           <section id="enquiry" className="bg-surface py-section-sm lg:py-section-lg">
             <div className="max-w-7xl mx-auto px-gutter-lg md:px-gutter-xl">
               <div className="bg-surface-container-lowest border border-outline-variant rounded-lg p-gutter-lg md:p-gutter-xl flex flex-col lg:flex-row lg:items-center justify-between gap-gutter-lg">
-                <div className="flex flex-col gap-gutter-xs max-w-2xl"><span className="font-mono text-mono-sm uppercase text-on-surface-variant">Launch or Rebrand</span><h2 className="font-headline text-headline-lg-mobile md:text-headline-lg text-on-surface text-balance">Ready to build an identity your market remembers?</h2></div>
-                <div className="cta-row flex flex-wrap gap-gutter-md"><a href="mailto:connect@adwogi.com?subject=Branding%20%26%20Identity%20Enquiry" className="inline-flex items-center justify-center gap-gutter-sm px-gutter-xl py-gutter-md rounded-full bg-accent text-on-accent font-label text-label-lg hover:bg-navy hover:text-on-navy transition-colors duration-state-change"><span>Book a Brand Consultation</span><Icon className="text-title-md">arrow_outward</Icon></a><Link href="/our-work" className="inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-gutter-md rounded-full border border-outline-variant bg-surface-container-low text-on-surface font-label text-label-lg hover:border-primary transition-colors duration-state-change">Explore Case Studies</Link></div>
+                <div className="flex flex-col gap-gutter-xs max-w-2xl"><span className="type-eyebrow uppercase text-on-surface-variant">Launch or Rebrand</span><h2 className="type-headline-lg text-on-surface text-balance">Ready to build an identity your market remembers?</h2></div>
+                <div className="cta-row flex flex-wrap gap-gutter-md"><a href="mailto:connect@adwogi.com?subject=Branding%20%26%20Identity%20Enquiry" className="inline-flex items-center justify-center gap-gutter-sm px-gutter-xl py-gutter-md rounded-full bg-accent text-on-accent type-label-lg hover:bg-navy hover:text-on-navy transition-colors duration-state-change"><span>Book a Brand Consultation</span><Icon className="text-title-md">arrow_outward</Icon></a><Link href="/our-work" className="inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-gutter-md rounded-full border border-outline-variant bg-surface-container-low text-on-surface type-label-lg hover:border-primary transition-colors duration-state-change">Explore Case Studies</Link></div>
               </div>
             </div>
           </section>

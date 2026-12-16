@@ -54,7 +54,7 @@ const ProjectMedia = ({
       ) : (
         <Image src={image} alt={alt} fill sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 33vw" className="object-cover group-hover:scale-105 transition-transform duration-320" />
       )}
-      <span aria-hidden="true" className="pointer-events-none absolute top-3 right-3 w-11 h-11 rounded-full border border-dashed border-on-navy/80 bg-surface-container-lowest/85 backdrop-blur-[2px] flex flex-col items-center justify-center font-mono text-[9px] leading-tight text-navy uppercase rotate-12">
+      <span aria-hidden="true" className="pointer-events-none absolute top-3 right-3 w-11 h-11 rounded-full border border-dashed border-on-navy/80 bg-surface-container-lowest/85 backdrop-blur-[2px] flex flex-col items-center justify-center type-mono-xs text-navy uppercase rotate-12">
         <span>DXB</span><span>2026</span>
       </span>
     </div>
@@ -158,11 +158,11 @@ export default function OurWork() {
             <div className="max-w-7xl mx-auto px-gutter-lg md:px-gutter-xl flex flex-col gap-gutter-lg">
               <div className="inline-flex self-start items-center gap-gutter-sm px-gutter-md py-gutter-xs rounded-full border border-outline-variant bg-surface-container-lowest">
                 <span className="w-2 h-2 rounded-full bg-accent" aria-hidden="true" />
-                <span className="font-mono text-mono-sm uppercase text-on-surface">Our Work • Selected Campaigns</span>
+                <span className="type-eyebrow uppercase text-on-surface">Our Work • Selected Campaigns</span>
               </div>
               <div className="flex flex-col lg:flex-row lg:items-end justify-between gap-gutter-lg">
-                <h1 className="font-display text-display-xl-mobile md:text-display-xl text-on-surface text-balance max-w-4xl">Campaigns built to move markets.</h1>
-                <p className="font-body text-body-lg text-on-surface-variant max-w-md">Brand identity, editorial direction, and paid acquisition work crafted for ambitious UAE &amp; regional brands.</p>
+                <h1 className="text-on-surface type-display-xl text-balance max-w-4xl">Campaigns built to move markets.</h1>
+                <p className="type-body-lg text-on-surface-variant max-w-md">Brand identity, editorial direction, and paid acquisition work crafted for ambitious UAE &amp; regional brands.</p>
               </div>
               <div className="flex flex-wrap gap-gutter-sm pt-gutter-sm" role="group" aria-label="Filter campaigns">
                 {[
@@ -172,7 +172,7 @@ export default function OurWork() {
                   ["social", "Social Media & Content"],
                   ["video", "Video & Motion Graphics"],
                 ].map(([value, label]) => (
-                  <button key={value} type="button" onClick={() => setFilter(value)} className={`px-gutter-md py-gutter-sm rounded-full font-mono text-mono-xs uppercase ${filter === value ? "bg-navy text-on-navy" : "border border-outline-variant bg-surface-container-lowest text-on-surface-variant hover:text-on-surface"}`}>{label}</button>
+                  <button key={value} type="button" onClick={() => setFilter(value)} className={`px-gutter-md py-gutter-sm rounded-full type-mono-xs uppercase ${filter === value ? "bg-navy text-on-navy" : "border border-outline-variant bg-surface-container-lowest text-on-surface-variant hover:text-on-surface"}`}>{label}</button>
                 ))}
               </div>
             </div>
@@ -189,11 +189,11 @@ export default function OurWork() {
                   </div>
                   <figcaption className="p-gutter-md border-t border-outline-variant flex flex-col gap-gutter-xs">
                     <div className="flex items-center justify-between gap-gutter-sm">
-                      <span className="font-title text-title-lg text-on-surface">{name}</span>
-                      <span className="font-mono text-mono-sm px-gutter-sm py-gutter-xs rounded-full bg-surface-container-low text-on-surface tabular-nums">{number}</span>
+                      <span className="type-title-lg text-on-surface">{name}</span>
+                      <span className="type-mono-sm px-gutter-sm py-gutter-xs rounded-full bg-surface-container-low text-on-surface tabular-nums">{number}</span>
                     </div>
-                    <span className="font-mono text-mono-xs text-on-surface-variant uppercase">{categoryLabel}</span>
-                    <p className="font-body text-body-md text-on-surface-variant pt-gutter-xs">{copy}</p>
+                    <span className="type-metadata text-on-surface-variant uppercase">{categoryLabel}</span>
+                    <p className="type-body-md text-on-surface-variant pt-gutter-xs">{copy}</p>
                   </figcaption>
                 </figure>
               ))}
@@ -204,10 +204,10 @@ export default function OurWork() {
             <div className="max-w-7xl mx-auto px-gutter-lg md:px-gutter-xl">
               <div className="bg-navy text-on-navy rounded-lg p-gutter-lg md:p-gutter-xl flex flex-col lg:flex-row lg:items-center justify-between gap-gutter-lg">
                 <div className="flex flex-col gap-gutter-xs">
-                  <span className="font-mono text-mono-sm uppercase text-accent">Start Your Project</span>
-                  <h2 className="font-headline text-headline-lg-mobile md:text-headline-lg text-on-navy">Want your brand in our next showcase?</h2>
+                  <span className="type-eyebrow uppercase text-accent">Start Your Project</span>
+                  <h2 className="type-headline-lg text-on-navy">Want your brand in our next showcase?</h2>
                 </div>
-                <Link href="/#contact" className="inline-flex items-center justify-center gap-gutter-sm px-gutter-xl py-gutter-md rounded-full bg-accent text-on-accent font-label text-label-lg hover:bg-surface-container-lowest hover:text-on-surface transition-colors duration-150 shrink-0">
+                <Link href="/#contact" className="inline-flex items-center justify-center gap-gutter-sm px-gutter-xl py-gutter-md rounded-full bg-accent text-on-accent type-label-lg hover:bg-surface-container-lowest hover:text-on-surface transition-colors duration-150 shrink-0">
                   <span>Book a Strategy Call</span>
                   <Icon className="text-title-md">arrow_outward</Icon>
                 </Link>

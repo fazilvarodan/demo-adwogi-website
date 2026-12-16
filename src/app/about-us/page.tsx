@@ -75,15 +75,15 @@ export default function AboutUs() {
               <div className="lg:col-span-8 flex flex-col items-start gap-gutter-lg">
                 <div className="inline-flex items-center gap-gutter-sm px-gutter-md py-gutter-xs rounded-full border border-outline-variant bg-surface-container-lowest">
                   <span className="w-2 h-2 rounded-full bg-accent" aria-hidden="true" />
-                  <span className="font-mono text-mono-sm uppercase text-on-surface">About Us • Dubai, UAE</span>
+                  <span className="type-eyebrow uppercase text-on-surface">About Us • Dubai, UAE</span>
                 </div>
-                <h1 className="font-display text-display-xl-mobile md:text-display-xl text-on-surface text-balance">Built for founders who want clarity and scale.</h1>
-                <p className="font-body text-body-lg text-on-surface-variant max-w-prose text-pretty">AdWogi is a Dubai-based digital marketing and brand studio uniting sharp positioning, creative velocity, and performance media under one roof.</p>
+                <h1 className="text-on-surface type-display-xl text-balance">Built for founders who want clarity and scale.</h1>
+                <p className="type-body-lg text-on-surface-variant max-w-prose text-pretty">AdWogi is a Dubai-based digital marketing and brand studio uniting sharp positioning, creative velocity, and performance media under one roof.</p>
               </div>
               <div className="lg:col-span-4 bg-navy text-on-navy rounded-md p-gutter-lg flex flex-col gap-gutter-md">
-                <span className="font-mono text-mono-xs uppercase text-accent">Studio Snapshot</span>
-                <p className="font-title text-title-lg text-on-navy">Strategy, creative, and paid acquisition in one senior team.</p>
-                <span className="font-mono text-mono-xs text-on-navy-variant">Serving UAE &amp; Global Brands Since 2021</span>
+                <span className="type-mono-xs uppercase text-accent">Studio Snapshot</span>
+                <p className="type-title-lg text-on-navy">Strategy, creative, and paid acquisition in one senior team.</p>
+                <span className="type-mono-xs text-on-navy-variant">Serving UAE &amp; Global Brands Since 2021</span>
               </div>
             </div>
           </section>
@@ -97,8 +97,8 @@ export default function AboutUs() {
                 ["24h", "text-on-navy", "Response Guarantee"],
               ].map(([value, color, label]) => (
                 <div key={label} className="flex flex-col gap-gutter-xs">
-                  <span className={`font-display text-display-lg-mobile md:text-display-lg ${color} tabular-nums`}>{value}</span>
-                  <span className="font-mono text-mono-sm uppercase text-on-navy-variant">{label}</span>
+                  <span className={`${color} type-display-lg tabular-nums`}>{value}</span>
+                  <span className="type-eyebrow uppercase text-on-navy-variant">{label}</span>
                 </div>
               ))}
             </div>
@@ -108,10 +108,10 @@ export default function AboutUs() {
             <div className="max-w-7xl mx-auto px-gutter-lg md:px-gutter-xl flex flex-col gap-gutter-xl">
               <div className="grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl items-start">
                 <div className="lg:col-span-5 flex flex-col gap-gutter-sm">
-                  <span className="font-mono text-mono-sm uppercase text-on-surface-variant">Our Story</span>
-                  <h2 className="font-display text-display-lg-mobile md:text-display-lg text-on-surface text-balance">No agency bloat. Just senior execution.</h2>
+                  <span className="type-eyebrow uppercase text-on-surface-variant">Our Story</span>
+                  <h2 className="text-on-surface type-display-lg text-balance">No agency bloat. Just senior execution.</h2>
                 </div>
-                <div className="lg:col-span-7 flex flex-col gap-gutter-md font-body text-body-lg text-on-surface-variant">
+                <div className="lg:col-span-7 flex flex-col gap-gutter-md type-body-lg text-on-surface-variant">
                   <p>We started AdWogi in Dubai after seeing too many ambitious founders forced to split their growth between disconnected freelancers—one for branding, another for social reels, and an agency running ads without understanding the product.</p>
                   <p>Our model pairs brand craft with measurable acquisition so every campaign, landing page, and creative asset pulls in the same direction.</p>
                 </div>
@@ -119,9 +119,9 @@ export default function AboutUs() {
               <div className="grid grid-cols-1 md:grid-cols-3 gap-gutter-lg">
                 {principles.map((item) => (
                   <article key={item.number} className={`${item.card} border border-outline-variant rounded p-gutter-lg flex flex-col gap-gutter-md`}>
-                    <span className={`self-start font-mono text-mono-sm px-gutter-sm py-gutter-xs rounded ${item.badge} tabular-nums`}>{item.number} • PRINCIPLE</span>
-                    <h3 className="font-headline text-headline-md text-on-surface">{item.title}</h3>
-                    <p className="font-body text-body-md text-on-surface-variant">{item.copy}</p>
+                    <span className={`self-start type-mono-sm px-gutter-sm py-gutter-xs rounded ${item.badge} tabular-nums`}>{item.number} • PRINCIPLE</span>
+                    <h3 className="type-headline-md text-on-surface">{item.title}</h3>
+                    <p className="type-body-md text-on-surface-variant">{item.copy}</p>
                   </article>
                 ))}
               </div>
@@ -131,18 +131,18 @@ export default function AboutUs() {
           <section className="bg-surface border-b border-outline-variant py-section-sm lg:py-section-lg">
             <div className="max-w-7xl mx-auto px-gutter-lg md:px-gutter-xl flex flex-col gap-gutter-xl">
               <div className="flex flex-col gap-gutter-sm">
-                <span className="font-mono text-mono-sm uppercase text-on-surface-variant">Leadership &amp; Studio</span>
-                <h2 className="font-display text-display-lg-mobile md:text-display-lg text-on-surface">Meet the growth desk.</h2>
+                <span className="type-eyebrow uppercase text-on-surface-variant">Leadership &amp; Studio</span>
+                <h2 className="text-on-surface type-display-lg">Meet the growth desk.</h2>
               </div>
               <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-gutter-lg">
                 {team.map(([initials, colors, name, role, copy]) => (
                   <article key={name} className="bg-surface-container-lowest border border-outline-variant rounded-md p-gutter-lg flex flex-col gap-gutter-md">
-                    <div className={`w-12 h-12 rounded-full ${colors} font-mono text-mono-sm flex items-center justify-center`}>{initials}</div>
+                    <div className={`w-12 h-12 rounded-full ${colors} type-mono-sm flex items-center justify-center`}>{initials}</div>
                     <div className="flex flex-col gap-gutter-xs">
-                      <h3 className="font-title text-title-lg text-on-surface">{name}</h3>
-                      <span className="font-mono text-mono-xs uppercase text-on-surface-variant">{role}</span>
+                      <h3 className="type-title-lg text-on-surface">{name}</h3>
+                      <span className="type-mono-xs uppercase text-on-surface-variant">{role}</span>
                     </div>
-                    <p className="font-body text-body-md text-on-surface-variant">{copy}</p>
+                    <p className="type-body-md text-on-surface-variant">{copy}</p>
                   </article>
                 ))}
               </div>
@@ -153,15 +153,15 @@ export default function AboutUs() {
             <div className="max-w-7xl mx-auto px-gutter-lg md:px-gutter-xl">
               <div className="bg-navy text-on-navy rounded-lg p-gutter-lg md:p-gutter-xl flex flex-col lg:flex-row lg:items-center justify-between gap-gutter-lg">
                 <div className="flex flex-col gap-gutter-xs">
-                  <span className="font-mono text-mono-sm uppercase text-accent">Ready to scale?</span>
-                  <h2 className="font-headline text-headline-lg-mobile md:text-headline-lg text-on-navy">Let’s build your next growth chapter.</h2>
+                  <span className="type-eyebrow uppercase text-accent">Ready to scale?</span>
+                  <h2 className="type-headline-lg text-on-navy">Let’s build your next growth chapter.</h2>
                 </div>
                 <div className="cta-row flex flex-wrap gap-gutter-md">
-                  <Link href="/#contact" className="inline-flex items-center justify-center gap-gutter-sm px-gutter-xl py-gutter-md rounded-full bg-accent text-on-accent font-label text-label-lg hover:bg-surface-container-lowest hover:text-on-surface transition-colors duration-150">
+                  <Link href="/#contact" className="inline-flex items-center justify-center gap-gutter-sm px-gutter-xl py-gutter-md rounded-full bg-accent text-on-accent type-label-lg hover:bg-surface-container-lowest hover:text-on-surface transition-colors duration-150">
                     <span>Book a Strategy Call</span>
                     <Icon className="text-title-md">arrow_outward</Icon>
                   </Link>
-                  <Link href="/#work" className="inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-gutter-md rounded-full border border-on-navy/30 text-on-navy font-label text-label-lg hover:border-accent hover:text-accent transition-colors duration-150">Explore Our Work</Link>
+                  <Link href="/#work" className="inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-gutter-md rounded-full border border-on-navy/30 text-on-navy type-label-lg hover:border-accent hover:text-accent transition-colors duration-150">Explore Our Work</Link>
                 </div>
               </div>
             </div>

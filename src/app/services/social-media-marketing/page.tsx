@@ -101,16 +101,16 @@ export default function SocialMediaMarketing() {
               <div className="lg:col-span-7 flex flex-col items-start gap-gutter-lg">
                 <div className="inline-flex items-center gap-gutter-sm px-gutter-md py-gutter-xs rounded-full border border-outline-variant bg-surface-container-lowest">
                   <span className="w-2 h-2 rounded-full bg-accent" aria-hidden="true" />
-                  <span className="font-mono text-mono-sm uppercase text-on-surface tabular-nums">02 • Service / Social Media Marketing</span>
+                  <span className="type-eyebrow uppercase text-on-surface tabular-nums">02 • Service / Social Media Marketing</span>
                 </div>
-                <h1 className="font-display text-display-xl-mobile md:text-display-xl text-on-surface text-balance">Social presence that builds authority and demand.</h1>
-                <p className="font-body text-body-lg text-on-surface-variant max-w-prose text-pretty">Consistent, culturally sharp social storytelling for Dubai &amp; GCC brands. We turn Instagram, LinkedIn, and TikTok into compounding brand equity and inbound enquiry channels.</p>
+                <h1 className="text-on-surface type-display-xl text-balance">Social presence that builds authority and demand.</h1>
+                <p className="type-body-lg text-on-surface-variant max-w-prose text-pretty">Consistent, culturally sharp social storytelling for Dubai &amp; GCC brands. We turn Instagram, LinkedIn, and TikTok into compounding brand equity and inbound enquiry channels.</p>
                 <div className="cta-row flex flex-wrap items-center gap-gutter-md pt-gutter-xs">
-                  <a href="#enquiry" className="inline-flex items-center justify-center gap-gutter-sm px-gutter-xl py-gutter-md rounded-full bg-accent text-on-accent font-label text-label-lg hover:bg-navy hover:text-on-navy transition-colors duration-state-change">
+                  <a href="#enquiry" className="inline-flex items-center justify-center gap-gutter-sm px-gutter-xl py-gutter-md rounded-full bg-accent text-on-accent type-label-lg hover:bg-navy hover:text-on-navy transition-colors duration-state-change">
                     <span>Plan Your Social Calendar</span>
                     <Icon className="text-title-md">arrow_outward</Icon>
                   </a>
-                  <a href="#deliverables" className="inline-flex items-center justify-center gap-gutter-lg px-gutter-lg py-gutter-md rounded-full border border-outline-variant bg-surface-container-lowest text-on-surface font-label text-label-lg hover:border-primary transition-colors duration-state-change">Explore Deliverables</a>
+                  <a href="#deliverables" className="inline-flex items-center justify-center gap-gutter-lg px-gutter-lg py-gutter-md rounded-full border border-outline-variant bg-surface-container-lowest text-on-surface type-label-lg hover:border-primary transition-colors duration-state-change">Explore Deliverables</a>
                 </div>
               </div>
 
@@ -119,12 +119,12 @@ export default function SocialMediaMarketing() {
                   <Image src="https://lh3.googleusercontent.com/aida/ALJJyrDZwDmEYNWokF1DVuqS0WrW4gpWpiKjBPmCqjk2gpnPntYiNMbHK3Ikea5U2x8XVyRrK_U5AtbFshWq3pwfkmvaMaoGhRN5oCQZei40hgT0-Rwa0hciWKc8qcjPvxeSTk-Qb3-MW7qBp-9QcAOoTf8UU6VQ5yIEhzO_6LiBw0Qe6xUQJ87aCLp1jiQ9QljCVrMfy9ovbazY3SYSvimqPSS4OXXj--cLBcoxuHk0yy5rd5l_QVAkyZqhjxbcxyV2" alt="AdWogi social media strategy and content production studio" width={800} height={224} className="w-full h-56 object-cover border-b border-outline-variant" sizes="(max-width: 1024px) 100vw, 42vw" />
                   <div className="p-gutter-lg flex flex-col gap-gutter-md">
                     <div className="flex items-center justify-between">
-                      <span className="font-mono text-mono-xs uppercase text-on-surface-variant">Weekly Publishing Cadence</span>
-                      <span className="font-mono text-mono-xs px-gutter-sm py-gutter-xs rounded service-badge-social">FULL-SERVICE</span>
+                      <span className="type-mono-xs uppercase text-on-surface-variant">Weekly Publishing Cadence</span>
+                      <span className="type-mono-xs px-gutter-sm py-gutter-xs rounded service-badge-social">FULL-SERVICE</span>
                     </div>
                     <div className="grid grid-cols-2 gap-gutter-sm">
                       {[["Instagram", "Reels, Carousels, Stories"], ["LinkedIn", "Founder POV & B2B Proof"], ["TikTok", "Native Hooks & Trends"], ["Community", "DM & Comment Triage"]].map(([title, copy]) => (
-                        <div key={title} className="bg-surface-container-low rounded p-gutter-sm flex flex-col gap-gutter-xs"><span className="font-title text-title-md text-on-surface">{title}</span><span className="font-mono text-mono-xs text-on-surface-variant">{copy}</span></div>
+                        <div key={title} className="bg-surface-container-low rounded p-gutter-sm flex flex-col gap-gutter-xs"><span className="type-title-md text-on-surface">{title}</span><span className="type-mono-xs text-on-surface-variant">{copy}</span></div>
                       ))}
                     </div>
                   </div>
@@ -139,7 +139,7 @@ export default function SocialMediaMarketing() {
                 ["02 • Brand Recall", "Consistent Visual Voice", "Every grid, caption, and story reflects one cohesive editorial standard—never random template filler."],
                 ["03 • Inbound Pipeline", "Built for DMs & Leads", "Content pillars mapped directly to buyer objections so followers convert into consultations and orders."],
               ].map(([label, title, copy]) => (
-                <div key={title} className="flex flex-col gap-gutter-sm border-t border-on-navy/20 pt-gutter-md"><span className="font-mono text-mono-sm uppercase text-accent">{label}</span><h2 className="font-title text-title-lg text-on-navy">{title}</h2><p className="font-body text-body-md text-on-navy-variant">{copy}</p></div>
+                <div key={title} className="flex flex-col gap-gutter-sm border-t border-on-navy/20 pt-gutter-md"><span className="type-eyebrow uppercase text-accent">{label}</span><h2 className="type-title-lg text-on-navy">{title}</h2><p className="type-body-md text-on-navy-variant">{copy}</p></div>
               ))}
             </div>
           </section>
@@ -147,8 +147,8 @@ export default function SocialMediaMarketing() {
           <section id="deliverables" className="bg-surface-container-lowest border-b border-outline-variant py-section-sm lg:py-section-lg">
             <div className="max-w-7xl mx-auto px-gutter-lg md:px-gutter-xl flex flex-col gap-gutter-xl">
               <div className="grid grid-cols-1 lg:grid-cols-12 gap-gutter-lg items-end">
-                <div className="lg:col-span-7 flex flex-col gap-gutter-sm"><span className="font-mono text-mono-sm uppercase text-on-surface-variant">Key Deliverables</span><h2 className="font-display text-display-lg-mobile md:text-display-lg text-on-surface text-balance">End-to-end channel management, every month.</h2></div>
-                <p className="lg:col-span-5 font-body text-body-md text-on-surface-variant">From strategy and shoot direction to copywriting, scheduling, and monthly performance reviews.</p>
+                <div className="lg:col-span-7 flex flex-col gap-gutter-sm"><span className="type-eyebrow uppercase text-on-surface-variant">Key Deliverables</span><h2 className="text-on-surface type-display-lg text-balance">End-to-end channel management, every month.</h2></div>
+                <p className="lg:col-span-5 type-body-md text-on-surface-variant">From strategy and shoot direction to copywriting, scheduling, and monthly performance reviews.</p>
               </div>
               <div className="grid grid-cols-1 md:grid-cols-3 gap-gutter-lg items-stretch">
                 {[
@@ -157,8 +157,8 @@ export default function SocialMediaMarketing() {
                   ["03 • GROWTH", "Community & Creator Seeding", "Active engagement, DM lead capture, and vetted UAE creator partnerships that extend organic reach.", ["Daily comment & DM management", "Micro-influencer coordination", "Monthly reach & conversion report"], false],
                 ].map(([badge, title, copy, bullets, featured]) => (
                   <article key={String(title)} className={`${featured ? "service-card-social" : "bg-surface-container-low"} border border-outline-variant rounded p-gutter-lg flex flex-col justify-between gap-gutter-lg h-full`}>
-                    <div className="flex flex-col gap-gutter-md"><span className={`self-start font-mono text-mono-sm px-gutter-sm py-gutter-xs rounded ${featured ? "service-badge-social" : "bg-navy text-on-navy"} tabular-nums`}>{badge}</span><h3 className="font-headline text-headline-md text-on-surface">{title}</h3><p className="font-body text-body-md text-on-surface-variant">{copy}</p></div>
-                    <ul className="flex flex-col gap-gutter-xs pt-gutter-md border-t border-outline-variant font-body text-body-md text-on-surface">{(bullets as readonly string[]).map(bullet => <li key={bullet}>• {bullet}</li>)}</ul>
+                    <div className="flex flex-col gap-gutter-md"><span className={`self-start type-mono-sm px-gutter-sm py-gutter-xs rounded ${featured ? "service-badge-social" : "bg-navy text-on-navy"} tabular-nums`}>{badge}</span><h3 className="type-headline-md text-on-surface">{title}</h3><p className="type-body-md text-on-surface-variant">{copy}</p></div>
+                    <ul className="flex flex-col gap-gutter-xs pt-gutter-md border-t border-outline-variant type-body-md text-on-surface">{(bullets as readonly string[]).map(bullet => <li key={bullet}>• {bullet}</li>)}</ul>
                   </article>
                 ))}
               </div>
@@ -168,10 +168,10 @@ export default function SocialMediaMarketing() {
           <section className="bg-surface border-b border-outline-variant py-section-sm lg:py-section-lg">
             <div className="max-w-7xl mx-auto px-gutter-lg md:px-gutter-xl grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl items-start">
               <div className="lg:col-span-5 lg:sticky lg:top-28 bg-navy text-on-navy rounded-md p-gutter-lg md:p-gutter-xl flex flex-col gap-gutter-md">
-                <span className="font-mono text-mono-sm uppercase text-accent">Working Process</span>
-                <h2 className="font-headline text-headline-lg-mobile md:text-headline-lg text-on-navy text-balance">Predictable creative output without chasing freelancers.</h2>
-                <p className="font-body text-body-md text-on-navy-variant">One monthly sprint keeps your team focused on running the business while we handle ideation, production, and publishing.</p>
-                <a href="#enquiry" className="self-start inline-flex items-center gap-gutter-sm px-gutter-lg py-gutter-sm rounded-full bg-accent text-on-accent font-label text-label-lg hover:bg-surface-container-lowest transition-colors"><span>Book a Discovery Call</span><Icon className="text-title-md">arrow_outward</Icon></a>
+                <span className="type-eyebrow uppercase text-accent">Working Process</span>
+                <h2 className="type-headline-lg text-on-navy text-balance">Predictable creative output without chasing freelancers.</h2>
+                <p className="type-body-md text-on-navy-variant">One monthly sprint keeps your team focused on running the business while we handle ideation, production, and publishing.</p>
+                <a href="#enquiry" className="self-start inline-flex items-center gap-gutter-sm px-gutter-lg py-gutter-sm rounded-full bg-accent text-on-accent type-label-lg hover:bg-surface-container-lowest transition-colors"><span>Book a Discovery Call</span><Icon className="text-title-md">arrow_outward</Icon></a>
               </div>
               <div className="lg:col-span-7 flex flex-col gap-gutter-md">
                 {[
@@ -180,7 +180,7 @@ export default function SocialMediaMarketing() {
                   ["03", "Batch Shoot & Design Sprint", "Our team shoots, edits, and designs the full month’s assets in a focused production window."],
                   ["04", "Publish, Engage & Amplify", "We manage daily publishing, community replies, and boost top organic winners into paid campaigns."],
                 ].map(([number, title, copy]) => (
-                  <div key={number} className="bg-surface-container-lowest border border-outline-variant rounded p-gutter-lg flex gap-gutter-lg items-start"><span className="font-mono text-mono-sm px-gutter-sm py-gutter-xs rounded bg-surface-container-low text-on-surface tabular-nums shrink-0">{number}</span><div className="flex flex-col gap-gutter-xs"><h3 className="font-title text-title-lg text-on-surface">{title}</h3><p className="font-body text-body-md text-on-surface-variant">{copy}</p></div></div>
+                  <div key={number} className="bg-surface-container-lowest border border-outline-variant rounded p-gutter-lg flex gap-gutter-lg items-start"><span className="type-mono-sm px-gutter-sm py-gutter-xs rounded bg-surface-container-low text-on-surface tabular-nums shrink-0">{number}</span><div className="flex flex-col gap-gutter-xs"><h3 className="type-title-lg text-on-surface">{title}</h3><p className="type-body-md text-on-surface-variant">{copy}</p></div></div>
                 ))}
               </div>
             </div>
@@ -189,8 +189,8 @@ export default function SocialMediaMarketing() {
           <section id="enquiry" className="bg-surface py-section-sm lg:py-section-lg">
             <div className="max-w-7xl mx-auto px-gutter-lg md:px-gutter-xl">
               <div className="bg-navy text-on-navy rounded-lg p-gutter-lg md:p-gutter-xl flex flex-col lg:flex-row lg:items-center justify-between gap-gutter-lg">
-                <div className="flex flex-col gap-gutter-xs max-w-2xl"><span className="font-mono text-mono-sm uppercase text-accent">Ready for Consistent Momentum?</span><h2 className="font-headline text-headline-lg-mobile md:text-headline-lg text-on-navy text-balance">Let’s turn your social channels into a growth asset.</h2></div>
-                <div className="cta-row flex flex-wrap gap-gutter-md"><a href="mailto:connect@adwogi.com?subject=Social%20Media%20Marketing%20Enquiry" className="inline-flex items-center justify-center gap-gutter-sm px-gutter-xl py-gutter-md rounded-full bg-accent text-on-accent font-label text-label-lg hover:bg-surface-container-lowest hover:text-on-surface transition-colors duration-state-change"><span>Book a Strategy Call</span><Icon className="text-title-md">arrow_outward</Icon></a><Link href="/our-work" className="inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-gutter-md rounded-full border border-on-navy/30 text-on-navy font-label text-label-lg hover:border-accent hover:text-accent transition-colors duration-state-change">See Our Work</Link></div>
+                <div className="flex flex-col gap-gutter-xs max-w-2xl"><span className="type-eyebrow uppercase text-accent">Ready for Consistent Momentum?</span><h2 className="type-headline-lg text-on-navy text-balance">Let’s turn your social channels into a growth asset.</h2></div>
+                <div className="cta-row flex flex-wrap gap-gutter-md"><a href="mailto:connect@adwogi.com?subject=Social%20Media%20Marketing%20Enquiry" className="inline-flex items-center justify-center gap-gutter-sm px-gutter-xl py-gutter-md rounded-full bg-accent text-on-accent type-label-lg hover:bg-surface-container-lowest hover:text-on-surface transition-colors duration-state-change"><span>Book a Strategy Call</span><Icon className="text-title-md">arrow_outward</Icon></a><Link href="/our-work" className="inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-gutter-md rounded-full border border-on-navy/30 text-on-navy type-label-lg hover:border-accent hover:text-accent transition-colors duration-state-change">See Our Work</Link></div>
               </div>
             </div>
           </section>
