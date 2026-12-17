@@ -63,7 +63,7 @@ export default function BrandingIdentity() {
               <Link href="/our-work" className="font-label text-label-lg text-on-surface-variant hover:text-on-surface transition-colors duration-state-change">Our Work</Link>
               <Link href="/insights" className="font-label text-label-lg text-on-surface-variant hover:text-on-surface transition-colors duration-state-change">Insights</Link>
               <Link href="/#contact" className="font-label text-label-lg text-on-surface-variant hover:text-on-surface transition-colors duration-state-change">Contact</Link>
-              <a href="#enquiry" className="inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-gutter-sm rounded-full bg-accent text-on-accent font-label text-label-lg hover:bg-navy hover:text-on-navy transition-colors duration-state-change whitespace-nowrap">
+              <a href="/#contact" className="inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-gutter-sm rounded-full bg-accent text-on-accent font-label text-label-lg hover:bg-navy hover:text-on-navy transition-colors duration-state-change whitespace-nowrap">
                 <span>Book a Strategy Call</span>
                 <Icon className="text-title-md">arrow_outward</Icon>
               </a>
@@ -86,7 +86,7 @@ export default function BrandingIdentity() {
                 </div>
                 <Link onClick={() => setMobileOpen(false)} href="/our-work" className="font-label text-label-lg text-on-surface-variant py-gutter-xs border-b border-outline-variant">Our Work</Link>
                 <Link onClick={() => setMobileOpen(false)} href="/insights" className="font-label text-label-lg text-on-surface-variant py-gutter-xs border-b border-outline-variant">Insights</Link>
-                <a onClick={() => setMobileOpen(false)} href="#enquiry" className="inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-gutter-md rounded-full bg-accent text-on-accent font-label text-label-lg mt-gutter-sm">
+                <a onClick={() => setMobileOpen(false)} href="/#contact" className="inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-gutter-md rounded-full bg-accent text-on-accent font-label text-label-lg mt-gutter-sm">
                   <span>Book a Strategy Call</span>
                   <Icon className="text-title-md">arrow_outward</Icon>
                 </a>
@@ -97,8 +97,8 @@ export default function BrandingIdentity() {
 
         <main id="main" className="flex-1">
           <section className="bg-surface hero-dot-grid border-b border-outline-variant py-section-sm lg:py-section-lg">
-            <div className="max-w-7xl mx-auto px-gutter-lg md:px-gutter-xl grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl items-center">
-              <div className="lg:col-span-6 flex flex-col items-start gap-gutter-lg">
+            <div className="max-w-7xl mx-auto px-gutter-lg md:px-gutter-xl flex justify-center">
+              <div className="w-full max-w-4xl flex flex-col items-start gap-gutter-lg">
                 <div className="inline-flex items-center gap-gutter-sm px-gutter-md py-gutter-xs rounded-full border border-outline-variant bg-surface-container-lowest">
                   <span className="w-2 h-2 rounded-full bg-accent" aria-hidden="true" />
                   <span className="type-eyebrow uppercase text-on-surface tabular-nums">03 • Service / Branding &amp; Brand Identity</span>
@@ -106,7 +106,7 @@ export default function BrandingIdentity() {
                 <h1 className="text-on-surface type-display-xl text-balance">Brand systems built to command higher margins.</h1>
                 <p className="type-body-lg text-on-surface-variant max-w-prose text-pretty">We craft strategic brand positioning, distinctive visual identities, and scalable design systems for ambitious founders—so customers trust you faster and pay a premium.</p>
                 <div className="cta-row flex flex-wrap items-center gap-gutter-md pt-gutter-xs">
-                  <a href="#enquiry" className="inline-flex items-center justify-center gap-gutter-sm px-gutter-xl py-gutter-md rounded-full bg-accent text-on-accent type-label-lg hover:bg-navy hover:text-on-navy transition-colors duration-state-change">
+                  <a href="/#contact" className="inline-flex items-center justify-center gap-gutter-sm px-gutter-xl py-gutter-md rounded-full bg-accent text-on-accent type-label-lg hover:bg-navy hover:text-on-navy transition-colors duration-state-change">
                     <span>Start a Brand Project</span>
                     <Icon className="text-title-md">arrow_outward</Icon>
                   </a>
@@ -114,17 +114,6 @@ export default function BrandingIdentity() {
                 </div>
               </div>
 
-              <div className="lg:col-span-6 grid grid-cols-1 sm:grid-cols-2 gap-gutter-md">
-                {[
-                  ["https://lh3.googleusercontent.com/aida/ALJJyrDyxr4yqBAjpYFz_5vgMDIrB5cqGzRxswcN9M2A-tHuDmNgPI4aws7GBJcM-RBl3pK8az0UQ8sor4iHdsUEMjjPJwQNRRqt8WruRiL0XmTbegvSI9gIhNNvIbVTwRA0JAav2lvwXJB_LiEIGW6RWCQsDq1wJxXM0G6g4mzm8WnxTPo4fukiEL-SvzMnKsZHTmBNoaSDFkBWpgQQghAOxGpq7Uo6G-m_JETET6rFJNKGESsTlcP7NFQzBg", "Al Safwa brand identity and packaging", "Al Safwa", "Identity & Packaging"],
-                  ["https://lh3.googleusercontent.com/aida/ALJJyrBiNBOtQXjVw9MS0K7z-dgT81OSVsCsPFT2qRaCNm_dypZuZyOjGvJ1WtmKrth7wgBBVpftlbv1S8A7bDhclGhaWkWHYk9n7FQMBQUQXPD5e7oQ0hzh3xbhWWsqQpXDaxiAtLoe6WuIIt-uyCOpMC8qV5ynlyySx9lzI6Rxm4zJdoiqOoaU5v9i9N41atLwpiUUsJbolFz13IAOVqh8FPkXS9YjczStLZLzHTdbjcZgtHWVfLBw8ro", "Glain luxury brand identity system", "Glain", "Visual System"],
-                ].map(([src, alt, title, label]) => (
-                  <div key={title} className="bg-surface-container-lowest border border-outline-variant rounded overflow-hidden flex flex-col">
-                    <Image src={src} alt={alt} width={800} height={224} className="w-full h-56 object-cover border-b border-outline-variant" sizes="(max-width: 640px) 100vw, 25vw" />
-                    <div className="p-gutter-md flex items-center justify-between"><span className="type-title-md text-on-surface">{title}</span><span className="type-mono-xs uppercase text-on-surface-variant">{label}</span></div>
-                  </div>
-                ))}
-              </div>
             </div>
           </section>
           <section className="bg-surface-container-lowest border-b border-outline-variant py-section-sm lg:py-section-lg">
@@ -175,7 +164,7 @@ export default function BrandingIdentity() {
             <div className="max-w-7xl mx-auto px-gutter-lg md:px-gutter-xl">
               <div className="bg-surface-container-lowest border border-outline-variant rounded-lg p-gutter-lg md:p-gutter-xl flex flex-col lg:flex-row lg:items-center justify-between gap-gutter-lg">
                 <div className="flex flex-col gap-gutter-xs max-w-2xl"><span className="type-eyebrow uppercase text-on-surface-variant">Launch or Rebrand</span><h2 className="type-headline-lg text-on-surface text-balance">Ready to build an identity your market remembers?</h2></div>
-                <div className="cta-row flex flex-wrap gap-gutter-md"><a href="mailto:connect@adwogi.com?subject=Branding%20%26%20Identity%20Enquiry" className="inline-flex items-center justify-center gap-gutter-sm px-gutter-xl py-gutter-md rounded-full bg-accent text-on-accent type-label-lg hover:bg-navy hover:text-on-navy transition-colors duration-state-change"><span>Book a Brand Consultation</span><Icon className="text-title-md">arrow_outward</Icon></a><Link href="/our-work" className="inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-gutter-md rounded-full border border-outline-variant bg-surface-container-low text-on-surface type-label-lg hover:border-primary transition-colors duration-state-change">Explore Case Studies</Link></div>
+                <div className="cta-row flex flex-wrap gap-gutter-md"><a href="/#contact" className="inline-flex items-center justify-center gap-gutter-sm px-gutter-xl py-gutter-md rounded-full bg-accent text-on-accent type-label-lg hover:bg-navy hover:text-on-navy transition-colors duration-state-change"><span>Book a Brand Consultation</span><Icon className="text-title-md">arrow_outward</Icon></a><Link href="/our-work" className="inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-gutter-md rounded-full border border-outline-variant bg-surface-container-low text-on-surface type-label-lg hover:border-primary transition-colors duration-state-change">Explore Case Studies</Link></div>
               </div>
             </div>
           </section>

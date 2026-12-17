@@ -158,10 +158,10 @@ export default function AboutUs() {
                 </div>
                 <div className="cta-row flex flex-wrap gap-gutter-md">
                   <Link href="/#contact" className="inline-flex items-center justify-center gap-gutter-sm px-gutter-xl py-gutter-md rounded-full bg-accent text-on-accent type-label-lg hover:bg-surface-container-lowest hover:text-on-surface transition-colors duration-150">
-                    <span>Book a Strategy Call</span>
+                    <span>Let's Talk</span>
                     <Icon className="text-title-md">arrow_outward</Icon>
                   </Link>
-                  <Link href="/#work" className="inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-gutter-md rounded-full border border-on-navy/30 text-on-navy type-label-lg hover:border-accent hover:text-accent transition-colors duration-150">Explore Our Work</Link>
+                  <Link href="/our-work" className="inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-gutter-md rounded-full border border-on-navy/30 text-on-navy type-label-lg hover:border-accent hover:text-accent transition-colors duration-150">Explore Our Work</Link>
                 </div>
               </div>
             </div>

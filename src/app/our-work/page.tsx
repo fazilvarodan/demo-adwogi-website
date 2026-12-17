@@ -39,7 +39,7 @@ const ProjectMedia = ({
   }, [media]);
 
   return (
-    <div ref={mediaRef} className="relative aspect-[3/4] overflow-hidden bg-surface-container-low border border-outline-variant">
+    <div ref={mediaRef} className="relative aspect-[3/4] overflow-hidden bg-surface-container-low">
       {media === "video" ? (
         <video
           src={shouldLoad ? image : undefined}
@@ -54,9 +54,6 @@ const ProjectMedia = ({
       ) : (
         <Image src={image} alt={alt} fill sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 33vw" className="object-cover group-hover:scale-105 transition-transform duration-320" />
       )}
-      <span aria-hidden="true" className="pointer-events-none absolute top-3 right-3 w-11 h-11 rounded-full border border-dashed border-on-navy/80 bg-surface-container-lowest/85 backdrop-blur-[2px] flex flex-col items-center justify-center type-mono-xs text-navy uppercase rotate-12">
-        <span>DXB</span><span>2026</span>
-      </span>
     </div>
   );
 };
@@ -179,21 +176,13 @@ export default function OurWork() {
           </section>
 
           <section className="bg-surface-container-lowest border-b border-outline-variant py-section-sm lg:py-section-lg">
-            <div className="max-w-7xl mx-auto px-gutter-lg md:px-gutter-xl grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-gutter-xl">
-              {visibleProjects.map(([category, name, number, categoryLabel, copy, image, alt, media, poster]) => (
-                <figure key={number} data-category={category} className="group bg-surface border border-outline-variant rounded overflow-hidden hover:border-navy transition-colors duration-150">
-                  <div className="p-gutter-sm bg-surface-container-low">
-                    <div className="stamp-frame">
-                      <ProjectMedia media={media} image={image} alt={alt} poster={poster} />
-                    </div>
-                  </div>
-                  <figcaption className="p-gutter-md border-t border-outline-variant flex flex-col gap-gutter-xs">
-                    <div className="flex items-center justify-between gap-gutter-sm">
-                      <span className="type-title-lg text-on-surface">{name}</span>
-                      <span className="type-mono-sm px-gutter-sm py-gutter-xs rounded-full bg-surface-container-low text-on-surface tabular-nums">{number}</span>
-                    </div>
+            <div className="max-w-7xl mx-auto px-gutter-lg md:px-gutter-xl grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-x-gutter-lg gap-y-gutter-xl">
+              {visibleProjects.map(([category, name, number, categoryLabel, , image, alt, media, poster]) => (
+                <figure key={number} data-category={category} className="group min-w-0">
+                  <ProjectMedia media={media} image={image} alt={alt} poster={poster} />
+                  <figcaption className="pt-gutter-md flex flex-col gap-gutter-xs">
+                    <span className="type-title-lg text-on-surface">{name}</span>
                     <span className="type-metadata text-on-surface-variant uppercase">{categoryLabel}</span>
-                    <p className="type-body-md text-on-surface-variant pt-gutter-xs">{copy}</p>
                   </figcaption>
                 </figure>
               ))}
@@ -208,7 +197,7 @@ export default function OurWork() {
                   <h2 className="type-headline-lg text-on-navy">Want your brand in our next showcase?</h2>
                 </div>
                 <Link href="/#contact" className="inline-flex items-center justify-center gap-gutter-sm px-gutter-xl py-gutter-md rounded-full bg-accent text-on-accent type-label-lg hover:bg-surface-container-lowest hover:text-on-surface transition-colors duration-150 shrink-0">
-                  <span>Book a Strategy Call</span>
+                  <span>Let's Talk</span>
                   <Icon className="text-title-md">arrow_outward</Icon>
                 </Link>
               </div>

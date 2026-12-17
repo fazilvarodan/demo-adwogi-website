@@ -63,7 +63,7 @@ export default function VideoMotionGraphics() {
               <Link href="/our-work" className="font-label text-label-lg text-on-surface-variant hover:text-on-surface transition-colors duration-state-change">Our Work</Link>
               <Link href="/insights" className="font-label text-label-lg text-on-surface-variant hover:text-on-surface transition-colors duration-state-change">Insights</Link>
               <Link href="/#contact" className="font-label text-label-lg text-on-surface-variant hover:text-on-surface transition-colors duration-state-change">Contact</Link>
-              <a href="#enquiry" className="inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-gutter-sm rounded-full bg-accent text-on-accent font-label text-label-lg hover:bg-navy hover:text-on-navy transition-colors duration-state-change whitespace-nowrap">
+              <a href="/#contact" className="inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-gutter-sm rounded-full bg-accent text-on-accent font-label text-label-lg hover:bg-navy hover:text-on-navy transition-colors duration-state-change whitespace-nowrap">
                 <span>Book a Strategy Call</span>
                 <Icon className="text-title-md">arrow_outward</Icon>
               </a>
@@ -86,7 +86,7 @@ export default function VideoMotionGraphics() {
                 </div>
                 <Link onClick={() => setMobileOpen(false)} href="/our-work" className="font-label text-label-lg text-on-surface-variant py-gutter-xs border-b border-outline-variant">Our Work</Link>
                 <Link onClick={() => setMobileOpen(false)} href="/insights" className="font-label text-label-lg text-on-surface-variant py-gutter-xs border-b border-outline-variant">Insights</Link>
-                <a onClick={() => setMobileOpen(false)} href="#enquiry" className="inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-gutter-md rounded-full bg-accent text-on-accent font-label text-label-lg mt-gutter-sm">
+                <a onClick={() => setMobileOpen(false)} href="/#contact" className="inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-gutter-md rounded-full bg-accent text-on-accent font-label text-label-lg mt-gutter-sm">
                   <span>Book a Strategy Call</span>
                   <Icon className="text-title-md">arrow_outward</Icon>
                 </a>
@@ -97,8 +97,8 @@ export default function VideoMotionGraphics() {
 
         <main id="main" className="flex-1">
           <section className="bg-surface hero-dot-grid border-b border-outline-variant py-section-sm lg:py-section-lg">
-            <div className="max-w-7xl mx-auto px-gutter-lg md:px-gutter-xl grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl items-center">
-              <div className="lg:col-span-7 flex flex-col items-start gap-gutter-lg">
+            <div className="max-w-7xl mx-auto px-gutter-lg md:px-gutter-xl flex justify-center">
+              <div className="w-full max-w-4xl flex flex-col items-start gap-gutter-lg">
                 <div className="inline-flex items-center gap-gutter-sm px-gutter-md py-gutter-xs rounded-full border border-outline-variant bg-surface-container-lowest">
                   <span className="w-2 h-2 rounded-full bg-accent" aria-hidden="true" />
                   <span className="type-eyebrow uppercase text-on-surface tabular-nums">04 • Service / Video &amp; Motion Graphics</span>
@@ -106,23 +106,11 @@ export default function VideoMotionGraphics() {
                 <h1 className="text-on-surface type-display-xl text-balance">Motion that stops the scroll and explains the product.</h1>
                 <p className="type-body-lg text-on-surface-variant max-w-prose text-pretty">From commercial brand films in Dubai to high-converting paid social ad creatives and 2D/3D product explainers—we produce video built for attention and retention.</p>
                 <div className="cta-row flex flex-wrap items-center gap-gutter-md pt-gutter-xs">
-                  <a href="#enquiry" className="inline-flex items-center justify-center gap-gutter-sm px-gutter-xl py-gutter-md rounded-full bg-accent text-on-accent type-label-lg hover:bg-navy hover:text-on-navy transition-colors duration-state-change"><span>Book a Production Brief</span><Icon className="text-title-md">arrow_outward</Icon></a>
-                  <a href="#capabilities" className="inline-flex items-center justify-center gap-gutter-lg px-gutter-lg py-gutter-md rounded-full border border-outline-variant bg-surface-container-lowest text-on-surface type-label-lg hover:border-primary transition-colors duration-state-change">See Production Specs</a>
+                  <a href="/#contact" className="inline-flex items-center justify-center gap-gutter-sm px-gutter-xl py-gutter-md rounded-full bg-accent text-on-accent type-label-lg hover:bg-navy hover:text-on-navy transition-colors duration-state-change"><span>Book a Production Brief</span><Icon className="text-title-md">arrow_outward</Icon></a>
+                  <a href="/our-work" className="inline-flex items-center justify-center gap-gutter-lg px-gutter-lg py-gutter-md rounded-full border border-outline-variant bg-surface-container-lowest text-on-surface type-label-lg hover:border-primary transition-colors duration-state-change">See Production Specs</a>
                 </div>
               </div>
 
-              <aside className="lg:col-span-5 bg-navy text-on-navy rounded-md p-gutter-lg md:p-gutter-xl flex flex-col gap-gutter-lg">
-                <header className="flex items-center justify-between border-b border-on-navy/15 pb-gutter-md">
-                  <div className="flex flex-col gap-gutter-xs"><span className="type-mono-xs uppercase text-accent">Studio Output</span><h2 className="type-title-lg text-on-navy">Built for Every Screen</h2></div>
-                  <span className="type-mono-xs px-gutter-sm py-gutter-xs rounded service-badge-video">4K / 9:16</span>
-                </header>
-                <div className="grid grid-cols-3 gap-gutter-sm text-center">
-                  {[["3s", "Hook Window", "text-accent"], ["4K", "Master Cut", "text-on-navy"], ["48h", "Ad Cutdowns", "text-accent"]].map(([value, label, color]) => (
-                    <div key={label} className="bg-navy-container rounded p-gutter-md flex flex-col gap-gutter-xs"><span className={`type-headline-md ${color} tabular-nums`}>{value}</span><span className="type-mono-xs text-on-navy-variant">{label}</span></div>
-                  ))}
-                </div>
-                <p className="type-body-md text-on-navy-variant">Every shoot delivers multi-aspect exports (16:9 web, 9:16 Reels/TikTok, 4:5 Meta feed) plus modular hook variations for paid testing.</p>
-              </aside>
             </div>
           </section>
           <section id="capabilities" className="bg-surface-container-lowest border-b border-outline-variant py-section-sm lg:py-section-lg">
@@ -177,7 +165,7 @@ export default function VideoMotionGraphics() {
             <div className="max-w-7xl mx-auto px-gutter-lg md:px-gutter-xl">
               <div className="bg-navy text-on-navy rounded-lg p-gutter-lg md:p-gutter-xl flex flex-col lg:flex-row lg:items-center justify-between gap-gutter-lg">
                 <div className="flex flex-col gap-gutter-xs max-w-2xl"><span className="type-eyebrow uppercase text-accent">Lights, Camera, ROI</span><h2 className="type-headline-lg text-on-navy text-balance">Need video assets that actually convert?</h2></div>
-                <div className="cta-row flex flex-wrap gap-gutter-md"><a href="mailto:connect@adwogi.com?subject=Video%20%26%20Motion%20Graphics%20Enquiry" className="inline-flex items-center justify-center gap-gutter-sm px-gutter-xl py-gutter-md rounded-full bg-accent text-on-accent type-label-lg hover:bg-surface-container-lowest hover:text-on-surface transition-colors duration-state-change"><span>Book a Production Call</span><Icon className="text-title-md">arrow_outward</Icon></a><Link href="/our-work" className="inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-gutter-md rounded-full border border-on-navy/30 text-on-navy type-label-lg hover:border-accent hover:text-accent transition-colors duration-state-change">View Showreel Work</Link></div>
+                <div className="cta-row flex flex-wrap gap-gutter-md"><Link href="/our-work" className="inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-gutter-md rounded-full border border-on-navy/30 text-on-navy type-label-lg hover:border-accent hover:text-accent transition-colors duration-state-change">View Showreel</Link></div>
               </div>
             </div>
           </section>

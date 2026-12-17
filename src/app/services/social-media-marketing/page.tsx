@@ -63,7 +63,7 @@ export default function SocialMediaMarketing() {
               <Link href="/our-work" className="font-label text-label-lg text-on-surface-variant hover:text-on-surface transition-colors duration-state-change">Our Work</Link>
               <Link href="/insights" className="font-label text-label-lg text-on-surface-variant hover:text-on-surface transition-colors duration-state-change">Insights</Link>
               <Link href="/#contact" className="font-label text-label-lg text-on-surface-variant hover:text-on-surface transition-colors duration-state-change">Contact</Link>
-              <a href="#enquiry" className="inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-gutter-sm rounded-full bg-accent text-on-accent font-label text-label-lg hover:bg-navy hover:text-on-navy transition-colors duration-state-change whitespace-nowrap">
+              <a href="/#contact" className="inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-gutter-sm rounded-full bg-accent text-on-accent font-label text-label-lg hover:bg-navy hover:text-on-navy transition-colors duration-state-change whitespace-nowrap">
                 <span>Book a Strategy Call</span>
                 <Icon className="text-title-md">arrow_outward</Icon>
               </a>
@@ -86,7 +86,7 @@ export default function SocialMediaMarketing() {
                 </div>
                 <Link onClick={() => setMobileOpen(false)} href="/our-work" className="font-label text-label-lg text-on-surface-variant py-gutter-xs border-b border-outline-variant">Our Work</Link>
                 <Link onClick={() => setMobileOpen(false)} href="/insights" className="font-label text-label-lg text-on-surface-variant py-gutter-xs border-b border-outline-variant">Insights</Link>
-                <a onClick={() => setMobileOpen(false)} href="#enquiry" className="inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-gutter-md rounded-full bg-accent text-on-accent font-label text-label-lg mt-gutter-sm">
+                <a onClick={() => setMobileOpen(false)} href="/#contact" className="inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-gutter-md rounded-full bg-accent text-on-accent font-label text-label-lg mt-gutter-sm">
                   <span>Book a Strategy Call</span>
                   <Icon className="text-title-md">arrow_outward</Icon>
                 </a>
@@ -97,8 +97,8 @@ export default function SocialMediaMarketing() {
 
         <main id="main" className="flex-1">
           <section className="bg-surface hero-dot-grid border-b border-outline-variant py-section-sm lg:py-section-lg">
-            <div className="max-w-7xl mx-auto px-gutter-lg md:px-gutter-xl grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl items-center">
-              <div className="lg:col-span-7 flex flex-col items-start gap-gutter-lg">
+            <div className="max-w-7xl mx-auto px-gutter-lg md:px-gutter-xl flex justify-center">
+              <div className="w-full max-w-4xl flex flex-col items-start gap-gutter-lg">
                 <div className="inline-flex items-center gap-gutter-sm px-gutter-md py-gutter-xs rounded-full border border-outline-variant bg-surface-container-lowest">
                   <span className="w-2 h-2 rounded-full bg-accent" aria-hidden="true" />
                   <span className="type-eyebrow uppercase text-on-surface tabular-nums">02 • Service / Social Media Marketing</span>
@@ -106,30 +106,14 @@ export default function SocialMediaMarketing() {
                 <h1 className="text-on-surface type-display-xl text-balance">Social presence that builds authority and demand.</h1>
                 <p className="type-body-lg text-on-surface-variant max-w-prose text-pretty">Consistent, culturally sharp social storytelling for Dubai &amp; GCC brands. We turn Instagram, LinkedIn, and TikTok into compounding brand equity and inbound enquiry channels.</p>
                 <div className="cta-row flex flex-wrap items-center gap-gutter-md pt-gutter-xs">
-                  <a href="#enquiry" className="inline-flex items-center justify-center gap-gutter-sm px-gutter-xl py-gutter-md rounded-full bg-accent text-on-accent type-label-lg hover:bg-navy hover:text-on-navy transition-colors duration-state-change">
+                  <a href="/#contact" className="inline-flex items-center justify-center gap-gutter-sm px-gutter-xl py-gutter-md rounded-full bg-accent text-on-accent type-label-lg hover:bg-navy hover:text-on-navy transition-colors duration-state-change">
                     <span>Plan Your Social Calendar</span>
                     <Icon className="text-title-md">arrow_outward</Icon>
                   </a>
-                  <a href="#deliverables" className="inline-flex items-center justify-center gap-gutter-lg px-gutter-lg py-gutter-md rounded-full border border-outline-variant bg-surface-container-lowest text-on-surface type-label-lg hover:border-primary transition-colors duration-state-change">Explore Deliverables</a>
+                  <a href="/our-work" className="inline-flex items-center justify-center gap-gutter-lg px-gutter-lg py-gutter-md rounded-full border border-outline-variant bg-surface-container-lowest text-on-surface type-label-lg hover:border-primary transition-colors duration-state-change">Explore Deliverables</a>
                 </div>
               </div>
 
-              <div className="lg:col-span-5">
-                <div className="bg-surface-container-lowest border border-outline-variant rounded-md overflow-hidden">
-                  <Image src="https://lh3.googleusercontent.com/aida/ALJJyrDZwDmEYNWokF1DVuqS0WrW4gpWpiKjBPmCqjk2gpnPntYiNMbHK3Ikea5U2x8XVyRrK_U5AtbFshWq3pwfkmvaMaoGhRN5oCQZei40hgT0-Rwa0hciWKc8qcjPvxeSTk-Qb3-MW7qBp-9QcAOoTf8UU6VQ5yIEhzO_6LiBw0Qe6xUQJ87aCLp1jiQ9QljCVrMfy9ovbazY3SYSvimqPSS4OXXj--cLBcoxuHk0yy5rd5l_QVAkyZqhjxbcxyV2" alt="AdWogi social media strategy and content production studio" width={800} height={224} className="w-full h-56 object-cover border-b border-outline-variant" sizes="(max-width: 1024px) 100vw, 42vw" />
-                  <div className="p-gutter-lg flex flex-col gap-gutter-md">
-                    <div className="flex items-center justify-between">
-                      <span className="type-mono-xs uppercase text-on-surface-variant">Weekly Publishing Cadence</span>
-                      <span className="type-mono-xs px-gutter-sm py-gutter-xs rounded service-badge-social">FULL-SERVICE</span>
-                    </div>
-                    <div className="grid grid-cols-2 gap-gutter-sm">
-                      {[["Instagram", "Reels, Carousels, Stories"], ["LinkedIn", "Founder POV & B2B Proof"], ["TikTok", "Native Hooks & Trends"], ["Community", "DM & Comment Triage"]].map(([title, copy]) => (
-                        <div key={title} className="bg-surface-container-low rounded p-gutter-sm flex flex-col gap-gutter-xs"><span className="type-title-md text-on-surface">{title}</span><span className="type-mono-xs text-on-surface-variant">{copy}</span></div>
-                      ))}
-                    </div>
-                  </div>
-                </div>
-              </div>
             </div>
           </section>
           <section className="bg-navy text-on-navy py-section-sm">
@@ -171,7 +155,7 @@ export default function SocialMediaMarketing() {
                 <span className="type-eyebrow uppercase text-accent">Working Process</span>
                 <h2 className="type-headline-lg text-on-navy text-balance">Predictable creative output without chasing freelancers.</h2>
                 <p className="type-body-md text-on-navy-variant">One monthly sprint keeps your team focused on running the business while we handle ideation, production, and publishing.</p>
-                <a href="#enquiry" className="self-start inline-flex items-center gap-gutter-sm px-gutter-lg py-gutter-sm rounded-full bg-accent text-on-accent type-label-lg hover:bg-surface-container-lowest transition-colors"><span>Book a Discovery Call</span><Icon className="text-title-md">arrow_outward</Icon></a>
+                <a href="/#contact" className="self-start inline-flex items-center gap-gutter-sm px-gutter-lg py-gutter-sm rounded-full bg-accent text-on-accent type-label-lg hover:bg-surface-container-lowest transition-colors"><span>Book a Discovery Call</span><Icon className="text-title-md">arrow_outward</Icon></a>
               </div>
               <div className="lg:col-span-7 flex flex-col gap-gutter-md">
                 {[
@@ -190,7 +174,7 @@ export default function SocialMediaMarketing() {
             <div className="max-w-7xl mx-auto px-gutter-lg md:px-gutter-xl">
               <div className="bg-navy text-on-navy rounded-lg p-gutter-lg md:p-gutter-xl flex flex-col lg:flex-row lg:items-center justify-between gap-gutter-lg">
                 <div className="flex flex-col gap-gutter-xs max-w-2xl"><span className="type-eyebrow uppercase text-accent">Ready for Consistent Momentum?</span><h2 className="type-headline-lg text-on-navy text-balance">Let’s turn your social channels into a growth asset.</h2></div>
-                <div className="cta-row flex flex-wrap gap-gutter-md"><a href="mailto:connect@adwogi.com?subject=Social%20Media%20Marketing%20Enquiry" className="inline-flex items-center justify-center gap-gutter-sm px-gutter-xl py-gutter-md rounded-full bg-accent text-on-accent type-label-lg hover:bg-surface-container-lowest hover:text-on-surface transition-colors duration-state-change"><span>Book a Strategy Call</span><Icon className="text-title-md">arrow_outward</Icon></a><Link href="/our-work" className="inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-gutter-md rounded-full border border-on-navy/30 text-on-navy type-label-lg hover:border-accent hover:text-accent transition-colors duration-state-change">See Our Work</Link></div>
+                <div className="cta-row flex flex-wrap gap-gutter-md"><Link href="/our-work" className="inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-gutter-md rounded-full border border-on-navy/30 text-on-navy type-label-lg hover:border-accent hover:text-accent transition-colors duration-state-change">See Our Work</Link></div>
               </div>
             </div>
           </section>

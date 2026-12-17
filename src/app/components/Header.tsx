@@ -71,7 +71,7 @@ export default function Header() {
           <Link href="/insights" aria-current={pathname === "/insights" ? "page" : undefined} className={`${navClass} ${pathname === "/insights" ? "text-on-surface border-b-2 border-accent pb-1" : "text-on-surface-variant hover:text-on-surface"}`}>Insights</Link>
           <Link href="/#contact" className={`${navClass} text-on-surface-variant hover:text-on-surface`}>Contact</Link>
           <Link href="/#contact" className="inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-gutter-sm rounded-full bg-accent text-on-accent font-label text-label-lg hover:bg-navy hover:text-on-navy transition-colors duration-150 whitespace-nowrap">
-            <span>Book a Strategy Call</span>
+            <span>Let's Talk</span>
             <ArrowUpRight className="size-4 shrink-0" strokeWidth={1.8} aria-hidden="true" />
           </Link>
         </nav>
@@ -100,7 +100,7 @@ export default function Header() {
             <Link onClick={() => setMobileOpen(false)} href="/insights" className="font-label text-label-lg text-on-surface py-gutter-xs border-b border-outline-variant">Insights</Link>
             <Link onClick={() => setMobileOpen(false)} href="/#contact" className="font-label text-label-lg text-on-surface py-gutter-xs border-b border-outline-variant">Contact</Link>
             <Link onClick={() => setMobileOpen(false)} href="/#contact" className="inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-gutter-md rounded-full bg-accent text-on-accent font-label text-label-lg mt-gutter-sm">
-              <span>Book a Strategy Call</span>
+              <span>Let's Talk</span>
               <ArrowUpRight className="size-4 shrink-0" strokeWidth={1.8} aria-hidden="true" />
             </Link>
           </div>

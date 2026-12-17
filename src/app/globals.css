@@ -236,14 +236,17 @@ header {
   line-height: 1.25;
 }
 
-.growth-plan-float {
-  bottom: 80px;
-  right: 24px;
-  min-height: 48px;
-  white-space: nowrap;
+@media (min-width: 768px) and (max-width: 1366px) and (max-aspect-ratio: 3/2) {
+  #top {
+    padding-block: var(--spacing-section-sm);
+  }
+
+  #top + section[aria-label="Trusted by growing brands"] {
+    margin-top: var(--spacing-gutter-lg);
+  }
 }
 
-.whatsapp-float {
+.contact-float {
   bottom: 24px;
   right: 24px;
 }
@@ -270,19 +273,7 @@ header {
     min-height: 48px;
   }
 
-  .growth-plan-float {
-    right: 12px;
-    bottom: 76px;
-    max-width: calc(100vw - 24px);
-  }
-
-  .growth-plan-float > span:last-child {
-    max-width: 220px;
-    overflow: hidden;
-    text-overflow: ellipsis;
-  }
-
-  .whatsapp-float {
+  .contact-float {
     right: 12px;
     bottom: 12px;
   }

@@ -63,7 +63,7 @@ export default function PerformanceMarketing() {
               <Link href="/our-work" className="font-label text-label-lg text-on-surface-variant hover:text-on-surface transition-colors duration-state-change">Our Work</Link>
               <Link href="/insights" className="font-label text-label-lg text-on-surface-variant hover:text-on-surface transition-colors duration-state-change">Insights</Link>
               <Link href="/#contact" className="font-label text-label-lg text-on-surface-variant hover:text-on-surface transition-colors duration-state-change">Contact</Link>
-              <a href="#enquiry" className="inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-gutter-sm rounded-full bg-accent text-on-accent font-label text-label-lg hover:bg-navy hover:text-on-navy transition-colors duration-state-change whitespace-nowrap">
+              <a href="/#contact" className="inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-gutter-sm rounded-full bg-accent text-on-accent font-label text-label-lg hover:bg-navy hover:text-on-navy transition-colors duration-state-change whitespace-nowrap">
                 <span>Book a Strategy Call</span>
                 <Icon className="text-title-md">arrow_outward</Icon>
               </a>
@@ -86,7 +86,7 @@ export default function PerformanceMarketing() {
                 </div>
                 <Link onClick={() => setMobileOpen(false)} href="/our-work" className="font-label text-label-lg text-on-surface-variant py-gutter-xs border-b border-outline-variant">Our Work</Link>
                 <Link onClick={() => setMobileOpen(false)} href="/insights" className="font-label text-label-lg text-on-surface-variant py-gutter-xs border-b border-outline-variant">Insights</Link>
-                <a onClick={() => setMobileOpen(false)} href="#enquiry" className="inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-gutter-md rounded-full bg-accent text-on-accent font-label text-label-lg mt-gutter-sm">
+                <a onClick={() => setMobileOpen(false)} href="/#contact" className="inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-gutter-md rounded-full bg-accent text-on-accent font-label text-label-lg mt-gutter-sm">
                   <span>Book a Strategy Call</span>
                   <Icon className="text-title-md">arrow_outward</Icon>
                 </a>
@@ -97,8 +97,8 @@ export default function PerformanceMarketing() {
 
         <main id="main" className="flex-1">
           <section className="bg-surface hero-dot-grid border-b border-outline-variant py-section-sm lg:py-section-lg">
-            <div className="max-w-7xl mx-auto px-gutter-lg md:px-gutter-xl grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl items-center">
-              <div className="lg:col-span-7 flex flex-col items-start gap-gutter-lg">
+            <div className="max-w-7xl mx-auto px-gutter-lg md:px-gutter-xl flex justify-center">
+              <div className="w-full max-w-4xl flex flex-col items-start gap-gutter-lg">
                 <div className="inline-flex items-center gap-gutter-sm px-gutter-md py-gutter-xs rounded-full border border-outline-variant bg-surface-container-lowest">
                   <span className="w-2 h-2 rounded-full bg-accent" aria-hidden="true" />
                   <span className="type-eyebrow uppercase text-on-surface tabular-nums">01 • Service / Performance Marketing</span>
@@ -106,7 +106,7 @@ export default function PerformanceMarketing() {
                 <h1 className="text-on-surface type-display-xl text-balance">Paid acquisition engineered for measurable ROI.</h1>
                 <p className="type-body-lg text-on-surface-variant max-w-prose text-pretty">We build full-funnel Google, Meta, TikTok, and LinkedIn acquisition systems in Dubai—pairing unit-economics discipline with rapid creative testing so every dirham compounds into qualified pipeline and revenue.</p>
                 <div className="cta-row flex flex-wrap items-center gap-gutter-md pt-gutter-xs">
-                  <a href="#enquiry" className="inline-flex items-center justify-center gap-gutter-sm px-gutter-xl py-gutter-md rounded-full bg-accent text-on-accent type-label-lg hover:bg-navy hover:text-on-navy transition-colors duration-state-change">
+                  <a href="/#contact" className="inline-flex items-center justify-center gap-gutter-sm px-gutter-xl py-gutter-md rounded-full bg-accent text-on-accent type-label-lg hover:bg-navy hover:text-on-navy transition-colors duration-state-change">
                     <span>Request a Media Audit</span>
                     <Icon className="text-title-md">arrow_outward</Icon>
                   </a>
@@ -116,27 +116,6 @@ export default function PerformanceMarketing() {
                 </div>
               </div>
 
-              <aside className="lg:col-span-5 bg-navy text-on-navy rounded-md border border-navy-container p-gutter-lg md:p-gutter-xl flex flex-col gap-gutter-lg">
-                <header className="flex items-center justify-between gap-gutter-sm border-b border-on-navy/15 pb-gutter-md">
-                  <div className="flex flex-col gap-gutter-xs">
-                    <span className="type-mono-xs uppercase text-accent">Channel Telemetry</span>
-                    <h2 className="type-title-lg text-on-navy">Blended Growth Benchmark</h2>
-                  </div>
-                  <span className="type-mono-xs px-gutter-sm py-gutter-xs rounded service-badge-performance tabular-nums">UAE 2026</span>
-                </header>
-                <div className="grid grid-cols-2 gap-gutter-md">
-                  <div className="bg-navy-container rounded p-gutter-md flex flex-col gap-gutter-xs"><span className="type-mono-xs uppercase text-on-navy-variant">Blended ROAS</span><span className="type-headline-lg text-accent tabular-nums">4.2x</span></div>
-                  <div className="bg-navy-container rounded p-gutter-md flex flex-col gap-gutter-xs"><span className="type-mono-xs uppercase text-on-navy-variant">CAC Reduction</span><span className="type-headline-lg text-on-navy tabular-nums">-34%</span></div>
-                </div>
-                <div className="flex flex-col gap-gutter-sm">
-                  <span className="type-mono-xs uppercase text-on-navy-variant">Managed Platforms</span>
-                  <div className="grid grid-cols-2 gap-gutter-sm">
-                    {[["search", "Google Search"], ["ads_click", "Meta Ads"], ["play_circle", "TikTok Ads"], ["business_center", "LinkedIn B2B"]].map(([icon, label]) => (
-                      <div key={label} className="flex items-center gap-gutter-sm px-gutter-md py-gutter-sm rounded border border-on-navy/15"><Icon className="text-accent text-title-md">{icon}</Icon><span className="type-body-md text-on-navy">{label}</span></div>
-                    ))}
-                  </div>
-                </div>
-              </aside>
             </div>
           </section>
               <section className="bg-navy text-on-navy py-gutter-xl">
@@ -225,7 +204,7 @@ export default function PerformanceMarketing() {
                 <div className="max-w-7xl mx-auto px-gutter-lg md:px-gutter-xl">
                   <div className="bg-navy text-on-navy rounded-lg p-gutter-lg md:p-gutter-xl grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl items-center">
                     <div className="lg:col-span-7 flex flex-col gap-gutter-md"><span className="type-eyebrow uppercase text-accent">Start With Clarity</span><h2 className="type-headline-lg text-on-navy text-balance">Want to know where your ad spend is leaking?</h2><p className="type-body-lg text-on-navy-variant max-w-prose">Book a 30-minute strategy call. We’ll review your current ad accounts, funnel conversion rate, and share a concrete 90-day acquisition plan.</p></div>
-                    <div className="cta-row lg:col-span-5 flex flex-wrap lg:justify-end gap-gutter-md"><a href="mailto:connect@adwogi.com?subject=Performance%20Marketing%20Audit%20Enquiry" className="inline-flex items-center justify-center gap-gutter-sm px-gutter-xl py-gutter-md rounded-full bg-accent text-on-accent type-label-lg hover:bg-surface-container-lowest hover:text-on-surface transition-colors duration-state-change"><span>Book a Strategy Call</span><Icon className="text-title-md">arrow_outward</Icon></a><Link href="/#contact" className="inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-gutter-md rounded-full border border-on-navy/30 text-on-navy type-label-lg hover:border-accent hover:text-accent transition-colors duration-state-change">Send Project Brief</Link></div>
+                    <div className="cta-row lg:col-span-5 flex flex-wrap lg:justify-end gap-gutter-md"><Link href="/#contact" className="inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-gutter-md rounded-full border border-on-navy/30 text-on-navy type-label-lg hover:border-accent hover:text-accent transition-colors duration-state-change">Send Project Brief</Link></div>
                   </div>
                 </div>
               </section>
