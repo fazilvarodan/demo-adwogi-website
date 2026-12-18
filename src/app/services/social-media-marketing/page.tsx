@@ -155,7 +155,7 @@ export default function SocialMediaMarketing() {
                 <span className="type-eyebrow uppercase text-accent">Working Process</span>
                 <h2 className="type-headline-lg text-on-navy text-balance">Predictable creative output without chasing freelancers.</h2>
                 <p className="type-body-md text-on-navy-variant">One monthly sprint keeps your team focused on running the business while we handle ideation, production, and publishing.</p>
-                <a href="/#contact" className="self-start inline-flex items-center gap-gutter-sm px-gutter-lg py-gutter-sm rounded-full bg-accent text-on-accent type-label-lg hover:bg-surface-container-lowest transition-colors"><span>Book a Discovery Call</span><Icon className="text-title-md">arrow_outward</Icon></a>
+                <a href="/#contact" className="self-start inline-flex items-center gap-gutter-sm px-gutter-lg py-gutter-sm rounded-full bg-accent text-on-accent type-label-lg hover:bg-surface-container-lowest transition-colors"><span>Let's Talk →</span><Icon className="text-title-md">arrow_outward</Icon></a>
               </div>
               <div className="lg:col-span-7 flex flex-col gap-gutter-md">
                 {[

@@ -150,17 +150,6 @@ export default function VideoMotionGraphics() {
             </div>
           </section>
 
-          <section className="bg-surface-container-lowest border-b border-outline-variant py-section-sm">
-            <div className="max-w-7xl mx-auto px-gutter-lg md:px-gutter-xl grid grid-cols-1 md:grid-cols-2 gap-gutter-lg">
-              {[
-                ["https://lh3.googleusercontent.com/aida/ALJJyrAnTJQHx63C1o8d9_FHQXQNgugbzOP3vZbcL7p78zWadFLTk3RC0jStjN5o8oYU9oDw1dXDU0ztjAbG6vadq7Ns2pIV8M8Vqz02D9QCkpVEIBPTGcWjgOVh3oRkXOQtU28SFP7pvYE4yYobDQ7gfNQDLFrBQTU5xgbFtytz_mgxfovZIPKg_AmLiYErSGznd-nasxnqxJUTtbssm0cyTcuJd-23roFmlZP1jq-X829TOOri15HLS7LA3XQ", "Armaz commercial video frame", "Armaz Launch Film", "16:9 + 9:16 Cutdowns"],
-                ["https://lh3.googleusercontent.com/aida/ALJJyrAiKQgyWVYc0s8FPz5CTLIHmfxHhrhtD2hn1eNyD6bbW_Vog1D3ZsERwPyfRGPX8lpvMcKuyVXSgmG25GWFIWhvcUwguuD5M8scc8V4f2PKxB9o0ObAJp_t2R8-zkXqdmqovtYEofmtSk69rTJ5DQNo0XO5HGt0NjpaPDHKOQEc-bZmbXPgjF1jjhV3uA1wC0jKFna5sBp5c5lf3AAbVLaJFjTiP8w4YtpvSYf1hJ6dNloD2taA_X4QbzwnMA", "Tahwiya motion graphics and product showcase", "Tahwiya Product Motion", "Explainer + Paid Hooks"],
-              ].map(([src, alt, title, label]) => (
-                <div key={title} className="bg-surface-container-low border border-outline-variant rounded overflow-hidden"><Image src={src} alt={alt} width={800} height={256} className="w-full h-64 object-cover border-b border-outline-variant" sizes="(max-width: 768px) 100vw, 50vw" /><div className="p-gutter-md flex items-center justify-between"><span className="type-title-md text-on-surface">{title}</span><span className="type-mono-xs uppercase text-on-surface-variant">{label}</span></div></div>
-              ))}
-            </div>
-          </section>
-
           <section id="enquiry" className="bg-surface py-section-sm lg:py-section-lg">
             <div className="max-w-7xl mx-auto px-gutter-lg md:px-gutter-xl">
               <div className="bg-navy text-on-navy rounded-lg p-gutter-lg md:p-gutter-xl flex flex-col lg:flex-row lg:items-center justify-between gap-gutter-lg">
