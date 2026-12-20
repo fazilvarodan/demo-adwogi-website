@@ -45,7 +45,7 @@ export default function Insights() {
   const [topic, setTopic] = useState("all");
 
   useEffect(() => {
-    document.title = "AdWogi — Insights | Digital Marketing Agency in Dubai";
+    document.title = "adwogi — Insights | Digital Marketing Agency in Dubai";
   }, []);
 
   useEffect(() => {
@@ -155,50 +155,6 @@ export default function Insights() {
           </section>
         </main>
 
-        <footer className="bg-navy text-on-navy border-t border-navy-container pt-section-sm pb-gutter-xl overflow-hidden">
-          <div className="max-w-7xl mx-auto px-gutter-lg md:px-gutter-xl">
-            <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-gutter-xl pb-gutter-xl">
-              <div className="flex flex-col gap-gutter-md">
-                <Link href="/" className="inline-flex items-center shrink-0" aria-label="AdWogi home">
-                  <Image src="/images/logo-5.png" alt="AdWogi" width={180} height={56} className="h-7 w-auto brightness-0 invert" />
-                </Link>
-                <p className="font-body text-body-md text-on-navy-variant text-balance">Digital marketing agency in Dubai, UAE.</p>
-              </div>
-              <div className="flex flex-col gap-gutter-md">
-                <h4 className="font-mono text-mono-sm uppercase text-accent">Navigate</h4>
-                <ul className="flex flex-col gap-gutter-sm font-body text-body-md text-on-navy-variant">
-                  <li><Link href="/" className="hover:text-accent transition-colors">Home</Link></li>
-                  <li><Link href="/about-us" className="hover:text-accent transition-colors">About Us</Link></li>
-                  <li><Link href="/our-work" className="hover:text-accent transition-colors">Our Work</Link></li>
-                  <li><Link href="/insights" className="text-on-navy">Insights</Link></li>
-                </ul>
-              </div>
-              <div className="flex flex-col gap-gutter-md">
-                <h4 className="font-mono text-mono-sm uppercase text-accent">Services</h4>
-                <ul className="flex flex-col gap-gutter-sm font-body text-body-md text-on-navy-variant">
-                  <li><Link href="/#services" className="hover:text-accent transition-colors">Performance Marketing</Link></li>
-                  <li><Link href="/#services" className="hover:text-accent transition-colors">Social Media Marketing</Link></li>
-                  <li><Link href="/#services" className="hover:text-accent transition-colors">Branding &amp; Identity</Link></li>
-                  <li><Link href="/#services" className="hover:text-accent transition-colors">Video &amp; Motion Graphics</Link></li>
-                </ul>
-              </div>
-              <div className="flex flex-col gap-gutter-md">
-                <h4 className="font-mono text-mono-sm uppercase text-accent">Contact</h4>
-                <ul className="flex flex-col gap-gutter-sm font-body text-body-md text-on-navy-variant">
-                  <li><a href="mailto:connect@adwogi.com" className="hover:text-accent transition-colors">connect@adwogi.com</a></li>
-                  <li>Dubai, UAE</li>
-                </ul>
-              </div>
-            </div>
-            <div className="pt-gutter-lg border-t border-on-navy/15 flex flex-col sm:flex-row items-center justify-between gap-gutter-md font-mono text-mono-sm text-on-navy-variant">
-              <span>© 2026 AdWogi. All rights reserved.</span>
-              <nav aria-label="Legal" className="flex items-center gap-gutter-lg">
-                <a href="#" className="hover:text-accent transition-colors">Privacy Policy</a>
-                <a href="#" className="hover:text-accent transition-colors">Terms of Service</a>
-              </nav>
-            </div>
-          </div>
-        </footer>
       </div>
     </>
   );

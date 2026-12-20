@@ -75,7 +75,7 @@ export default function OurWork() {
   const [servicesOpen, setServicesOpen] = useState(false);
 
   useEffect(() => {
-    document.title = "AdWogi — Our Work | Digital Marketing Agency in Dubai";
+    document.title = "adwogi — Our Work | Digital Marketing Agency in Dubai";
   }, []);
 
   useEffect(() => {
@@ -103,8 +103,8 @@ export default function OurWork() {
       <div className="internal-page min-h-[1024px] flex flex-col">
         <header className="sticky top-0 z-40 bg-surface-container-lowest border-b border-outline-variant">
           <div className="max-w-7xl mx-auto px-gutter-lg md:px-gutter-xl h-20 flex items-center justify-between gap-gutter-lg">
-            <Link href="/" className="inline-flex items-center shrink-0" aria-label="AdWogi home">
-              <Image src="/images/logo-1.png" alt="AdWogi" width={180} height={56} className="h-7 w-auto" />
+            <Link href="/" className="inline-flex items-center shrink-0" aria-label="adwogi home">
+              <Image src="/images/logo-1.png" alt="adwogi" width={180} height={56} className="h-7 w-auto" />
             </Link>
             <button type="button" aria-label={mobileOpen ? "Close navigation menu" : "Open navigation menu"} aria-expanded={mobileOpen} aria-controls="mobile-nav" onClick={() => setMobileOpen(v => !v)} className="hamburger-button lg:hidden inline-flex items-center justify-center w-11 h-11 rounded-full border border-outline-variant text-on-surface hover:border-primary">
               <span className="hamburger-icon" aria-hidden="true" />
@@ -114,7 +114,6 @@ export default function OurWork() {
               <Link href="/about-us" className="font-label text-label-lg text-on-surface-variant hover:text-on-surface transition-colors duration-150">About Us</Link>
               <Link href="/#services" className="font-label text-label-lg text-on-surface-variant hover:text-on-surface transition-colors duration-150">Services</Link>
               <Link href="/our-work" aria-current="page" className="font-label text-label-lg text-on-surface border-b-2 border-accent pb-1">Our Work</Link>
-              <Link href="/#blog" className="font-label text-label-lg text-on-surface-variant hover:text-on-surface transition-colors duration-150">Insights</Link>
               <Link href="/#contact" className="font-label text-label-lg text-on-surface-variant hover:text-on-surface transition-colors duration-150">Contact</Link>
               <Link href="/#contact" className="inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-gutter-sm rounded-full bg-accent text-on-accent font-label text-label-lg hover:bg-navy hover:text-on-navy transition-colors duration-150 whitespace-nowrap">
                 <span>Book a Strategy Call</span>
@@ -143,7 +142,6 @@ export default function OurWork() {
                   </div>}
                 </div>
                 <Link onClick={() => setMobileOpen(false)} href="/our-work" className="font-label text-label-lg text-on-surface py-gutter-xs border-b border-outline-variant">Our Work</Link>
-                <Link onClick={() => setMobileOpen(false)} href="/#blog" className="font-label text-label-lg text-on-surface-variant py-gutter-xs border-b border-outline-variant">Insights</Link>
                 <Link onClick={() => setMobileOpen(false)} href="/#contact" className="font-label text-label-lg text-on-surface-variant py-gutter-xs border-b border-outline-variant">Contact</Link>
               </div>
             </div>
@@ -159,7 +157,7 @@ export default function OurWork() {
               </div>
               <div className="flex flex-col lg:flex-row lg:items-end justify-between gap-gutter-lg">
                 <h1 className="text-on-surface type-display-xl text-balance max-w-4xl">Campaigns built to move markets.</h1>
-                <p className="type-body-lg text-on-surface-variant max-w-md">Brand identity, editorial direction, and paid acquisition work crafted for ambitious UAE &amp; regional brands.</p>
+                <p className="type-body-lg text-on-surface-variant max-w-md">Explore how we bring brand strategy, creative execution and digital marketing together to build distinctive brand experiences and support business growth across different industries.</p>
               </div>
               <div className="flex flex-wrap gap-gutter-sm pt-gutter-sm" role="group" aria-label="Filter campaigns">
                 {[
@@ -205,50 +203,6 @@ export default function OurWork() {
           </section>
         </main>
 
-        <footer className="bg-navy text-on-navy border-t border-navy-container pt-section-sm pb-gutter-xl overflow-hidden">
-          <div className="max-w-7xl mx-auto px-gutter-lg md:px-gutter-xl">
-            <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-gutter-xl pb-gutter-xl">
-              <div className="flex flex-col gap-gutter-md">
-                <Link href="/" className="inline-flex items-center shrink-0" aria-label="AdWogi home">
-                  <Image src="/images/logo-5.png" alt="AdWogi" width={180} height={56} className="h-7 w-auto brightness-0 invert" />
-                </Link>
-                <p className="font-body text-body-md text-on-navy-variant text-balance">Digital marketing agency in Dubai, UAE.</p>
-              </div>
-              <div className="flex flex-col gap-gutter-md">
-                <h4 className="font-mono text-mono-sm uppercase text-accent">Navigate</h4>
-                <ul className="flex flex-col gap-gutter-sm font-body text-body-md text-on-navy-variant">
-                  <li><Link href="/" className="hover:text-accent transition-colors">Home</Link></li>
-                  <li><Link href="/about-us" className="hover:text-accent transition-colors">About Us</Link></li>
-                  <li><Link href="/our-work" className="text-on-navy">Our Work</Link></li>
-                  <li><Link href="/#blog" className="hover:text-accent transition-colors">Insights</Link></li>
-                </ul>
-              </div>
-              <div className="flex flex-col gap-gutter-md">
-                <h4 className="font-mono text-mono-sm uppercase text-accent">Services</h4>
-                <ul className="flex flex-col gap-gutter-sm font-body text-body-md text-on-navy-variant">
-                  <li><Link href="/#services" className="hover:text-accent transition-colors">Performance Marketing</Link></li>
-                  <li><Link href="/#services" className="hover:text-accent transition-colors">Social Media Marketing</Link></li>
-                  <li><Link href="/#services" className="hover:text-accent transition-colors">Branding &amp; Identity</Link></li>
-                  <li><Link href="/#services" className="hover:text-accent transition-colors">Video &amp; Motion Graphics</Link></li>
-                </ul>
-              </div>
-              <div className="flex flex-col gap-gutter-md">
-                <h4 className="font-mono text-mono-sm uppercase text-accent">Contact</h4>
-                <ul className="flex flex-col gap-gutter-sm font-body text-body-md text-on-navy-variant">
-                  <li><a href="mailto:connect@adwogi.com" className="hover:text-accent transition-colors">connect@adwogi.com</a></li>
-                  <li>Dubai, UAE</li>
-                </ul>
-              </div>
-            </div>
-            <div className="pt-gutter-lg border-t border-on-navy/15 flex flex-col sm:flex-row items-center justify-between gap-gutter-md font-mono text-mono-sm text-on-navy-variant">
-              <span>© 2026 AdWogi. All rights reserved.</span>
-              <nav aria-label="Legal" className="flex items-center gap-gutter-lg">
-                <a href="#" className="hover:text-accent transition-colors">Privacy Policy</a>
-                <a href="#" className="hover:text-accent transition-colors">Terms of Service</a>
-              </nav>
-            </div>
-          </div>
-        </footer>
       </div>
     </>
   );

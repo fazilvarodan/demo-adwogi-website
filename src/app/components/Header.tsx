@@ -49,8 +49,8 @@ export default function Header() {
   return (
     <header className="site-header sticky top-0 z-40 bg-surface-container-lowest border-b border-outline-variant">
       <div className="site-header-inner max-w-7xl mx-auto h-20 flex items-center justify-between gap-gutter-lg">
-        <Link href="/" className="inline-flex items-center shrink-0" aria-label="AdWogi home">
-          <Image src="/images/logo-1.png" alt="AdWogi" width={180} height={56} priority className="h-7 w-auto" />
+        <Link href="/" className="inline-flex items-center shrink-0" aria-label="adwogi home">
+          <Image src="/images/logo-1.png" alt="adwogi" width={180} height={56} priority className="h-7 w-auto" />
         </Link>
         <nav aria-label="Main navigation" className="hidden lg:flex items-center gap-gutter-xl flex-1 justify-end">
           <Link href="/" aria-current={pathname === "/" ? "page" : undefined} className={`${navClass} ${pathname === "/" ? "text-on-surface border-b-2 border-accent pb-1" : "text-on-surface-variant hover:text-on-surface"}`}>Home</Link>
@@ -68,7 +68,6 @@ export default function Header() {
             )}
           </div>
           <Link href="/our-work" aria-current={pathname === "/our-work" ? "page" : undefined} className={`${navClass} ${pathname === "/our-work" ? "text-on-surface border-b-2 border-accent pb-1" : "text-on-surface-variant hover:text-on-surface"}`}>Our Work</Link>
-          <Link href="/insights" aria-current={pathname === "/insights" ? "page" : undefined} className={`${navClass} ${pathname === "/insights" ? "text-on-surface border-b-2 border-accent pb-1" : "text-on-surface-variant hover:text-on-surface"}`}>Insights</Link>
           <Link href="/#contact" className={`${navClass} text-on-surface-variant hover:text-on-surface`}>Contact</Link>
           <Link href="/#contact" className="inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-gutter-sm rounded-full bg-accent text-on-accent font-label text-label-lg hover:bg-navy hover:text-on-navy transition-colors duration-150 whitespace-nowrap">
             <span>Let's Talk</span>
@@ -97,7 +96,6 @@ export default function Header() {
               )}
             </div>
             <Link onClick={() => setMobileOpen(false)} href="/our-work" className="font-label text-label-lg text-on-surface py-gutter-xs border-b border-outline-variant">Our Work</Link>
-            <Link onClick={() => setMobileOpen(false)} href="/insights" className="font-label text-label-lg text-on-surface py-gutter-xs border-b border-outline-variant">Insights</Link>
             <Link onClick={() => setMobileOpen(false)} href="/#contact" className="font-label text-label-lg text-on-surface py-gutter-xs border-b border-outline-variant">Contact</Link>
             <Link onClick={() => setMobileOpen(false)} href="/#contact" className="inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-gutter-md rounded-full bg-accent text-on-accent font-label text-label-lg mt-gutter-sm">
               <span>Let's Talk</span>

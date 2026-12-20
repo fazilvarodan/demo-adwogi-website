@@ -19,7 +19,7 @@ export default function PerformanceMarketing() {
   const [servicesOpen, setServicesOpen] = useState(false);
 
   useEffect(() => {
-    document.title = "AdWogi — Performance Marketing | Digital Marketing Agency in Dubai";
+    document.title = "adwogi — Performance Marketing | Digital Marketing Agency in Dubai";
   }, []);
 
   useEffect(() => {
@@ -39,8 +39,8 @@ export default function PerformanceMarketing() {
       <div className="internal-page min-h-[1024px] flex flex-col">
         <header className="sticky top-0 z-40 bg-surface-container-lowest border-b border-outline-variant">
           <div className="max-w-7xl mx-auto px-gutter-lg md:px-gutter-xl h-20 flex items-center justify-between gap-gutter-lg">
-            <Link href="/" className="inline-flex items-center shrink-0" aria-label="AdWogi home">
-              <Image src="/images/logo-1.png" alt="AdWogi" width={180} height={56} className="h-7 w-auto" />
+            <Link href="/" className="inline-flex items-center shrink-0" aria-label="adwogi home">
+              <Image src="/images/logo-1.png" alt="adwogi" width={180} height={56} className="h-7 w-auto" />
             </Link>
             <button type="button" aria-label={mobileOpen ? "Close navigation menu" : "Open navigation menu"} aria-expanded={mobileOpen} aria-controls="mobile-nav" onClick={() => setMobileOpen(v => !v)} className="hamburger-button lg:hidden inline-flex items-center justify-center w-11 h-11 rounded-full border border-outline-variant text-on-surface hover:border-primary">
               <span className="hamburger-icon" aria-hidden="true" />
@@ -61,7 +61,6 @@ export default function PerformanceMarketing() {
                 )}
               </div>
               <Link href="/our-work" className="font-label text-label-lg text-on-surface-variant hover:text-on-surface transition-colors duration-state-change">Our Work</Link>
-              <Link href="/insights" className="font-label text-label-lg text-on-surface-variant hover:text-on-surface transition-colors duration-state-change">Insights</Link>
               <Link href="/#contact" className="font-label text-label-lg text-on-surface-variant hover:text-on-surface transition-colors duration-state-change">Contact</Link>
               <a href="/#contact" className="inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-gutter-sm rounded-full bg-accent text-on-accent font-label text-label-lg hover:bg-navy hover:text-on-navy transition-colors duration-state-change whitespace-nowrap">
                 <span>Book a Strategy Call</span>
@@ -85,7 +84,6 @@ export default function PerformanceMarketing() {
                   </div>}
                 </div>
                 <Link onClick={() => setMobileOpen(false)} href="/our-work" className="font-label text-label-lg text-on-surface-variant py-gutter-xs border-b border-outline-variant">Our Work</Link>
-                <Link onClick={() => setMobileOpen(false)} href="/insights" className="font-label text-label-lg text-on-surface-variant py-gutter-xs border-b border-outline-variant">Insights</Link>
                 <a onClick={() => setMobileOpen(false)} href="/#contact" className="inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-gutter-md rounded-full bg-accent text-on-accent font-label text-label-lg mt-gutter-sm">
                   <span>Book a Strategy Call</span>
                   <Icon className="text-title-md">arrow_outward</Icon>
@@ -103,8 +101,8 @@ export default function PerformanceMarketing() {
                   <span className="w-2 h-2 rounded-full bg-accent" aria-hidden="true" />
                   <span className="type-eyebrow uppercase text-on-surface tabular-nums">01 • Service / Performance Marketing</span>
                 </div>
-                <h1 className="text-on-surface type-display-xl text-balance">Paid acquisition engineered for measurable ROI.</h1>
-                <p className="type-body-lg text-on-surface-variant max-w-prose text-pretty">We build full-funnel Google, Meta, TikTok, and LinkedIn acquisition systems in Dubai—pairing unit-economics discipline with rapid creative testing so every dirham compounds into qualified pipeline and revenue.</p>
+                <h1 className="text-on-surface type-display-xl text-balance">Performance Marketing That Turns Ad Spend Into Business Growth.</h1>
+                <p className="type-body-lg text-on-surface-variant max-w-prose text-pretty">Reach qualified customers and generate leads through data-driven Google and Meta campaigns, combining strategic planning, creative testing and optimisation to improve customer acquisition across the UAE and GCC.</p>
                 <div className="cta-row flex flex-wrap items-center gap-gutter-md pt-gutter-xs">
                   <a href="/#contact" className="inline-flex items-center justify-center gap-gutter-sm px-gutter-xl py-gutter-md rounded-full bg-accent text-on-accent type-label-lg hover:bg-navy hover:text-on-navy transition-colors duration-state-change">
                     <span>Request a Media Audit</span>
@@ -129,12 +127,12 @@ export default function PerformanceMarketing() {
 
               <section className="bg-surface-container-lowest border-b border-outline-variant py-section-sm lg:py-section-lg">
                 <div className="max-w-7xl mx-auto px-gutter-lg md:px-gutter-xl grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl items-start">
-                  <div className="lg:col-span-5 flex flex-col gap-gutter-sm"><span className="type-eyebrow uppercase text-on-surface-variant">Why AdWogi Media</span><h2 className="text-on-surface type-display-lg text-balance">Vanity impressions don’t pay the bills.</h2></div>
+                  <div className="lg:col-span-5 flex flex-col gap-gutter-sm"><span className="type-eyebrow uppercase text-on-surface-variant">Why adwogi Media</span><h2 className="text-on-surface type-display-lg text-balance">Clicks Don't Build Businesses. Profitable Conversions Do.</h2></div>
                   <div className="lg:col-span-7 flex flex-col gap-gutter-lg">
-                    <p className="type-body-lg text-on-surface-variant text-pretty">Most ad accounts bleed budget on broad targeting, stale creative, and broken attribution. We treat paid media as a capital allocation problem—aligning bids, landing pages, and offer positioning around your real contribution margin.</p>
+                    <p className="type-body-lg text-on-surface-variant text-pretty">Many campaigns chase clicks and impressions without delivering business value. At adwogi, we prioritise qualified leads, customer acquisition costs and conversions, aligning every advertising decision with your business growth objectives.</p>
                     <div className="grid grid-cols-1 sm:grid-cols-2 gap-gutter-lg pt-gutter-sm">
-                      <div className="bg-surface-container-low border border-outline-variant rounded p-gutter-lg flex flex-col gap-gutter-xs"><Icon className="text-on-surface text-headline-md">monitoring</Icon><h3 className="type-title-lg text-on-surface">Margin-First Bidding</h3><p className="type-body-md text-on-surface-variant">Campaigns structured around target CAC, payback windows, and qualified lead quality—not cheap clicks.</p></div>
-                      <div className="bg-surface-container-low border border-outline-variant rounded p-gutter-lg flex flex-col gap-gutter-xs"><Icon className="text-on-surface text-headline-md">bolt</Icon><h3 className="type-title-lg text-on-surface">Creative-Led Targeting</h3><p className="type-body-md text-on-surface-variant">Fresh static and video hooks shipped every two weeks to beat ad fatigue across UAE and GCC auctions.</p></div>
+                      <div className="bg-surface-container-low border border-outline-variant rounded p-gutter-lg flex flex-col gap-gutter-xs"><Icon className="text-on-surface text-headline-md">monitoring</Icon><h3 className="type-title-lg text-on-surface">Performance-Led Strategy</h3><p className="type-body-md text-on-surface-variant">Every campaign starts with clear objectives, audience research and a defined acquisition strategy. We align targeting, messaging and budget with the customers your business wants to reach.</p></div>
+                      <div className="bg-surface-container-low border border-outline-variant rounded p-gutter-lg flex flex-col gap-gutter-xs"><Icon className="text-on-surface text-headline-md">bolt</Icon><h3 className="type-title-lg text-on-surface">Continuous Testing & Optimisation</h3><p className="type-body-md text-on-surface-variant">We test creatives, audiences, landing pages and campaign strategies to identify what works. Performance insights guide ongoing improvements to reduce wasted spend and strengthen results.</p></div>
                     </div>
                   </div>
                 </div>
@@ -143,15 +141,15 @@ export default function PerformanceMarketing() {
               <section className="bg-surface border-b border-outline-variant py-section-sm lg:py-section-lg">
                 <div className="max-w-7xl mx-auto px-gutter-lg md:px-gutter-xl flex flex-col gap-gutter-xl">
                   <div className="flex flex-col lg:flex-row lg:items-end justify-between gap-gutter-lg">
-                    <div className="flex flex-col gap-gutter-sm max-w-2xl"><span className="type-eyebrow uppercase text-on-surface-variant">Key Deliverables</span><h2 className="text-on-surface type-display-lg text-balance">Everything required to scale acquisition.</h2></div>
-                    <p className="type-body-md text-on-surface-variant max-w-md">Structured under one senior growth desk—no handoffs between media buyers, designers, and tracking specialists.</p>
+                    <div className="flex flex-col gap-gutter-sm max-w-2xl"><span className="type-eyebrow uppercase text-on-surface-variant">Key Deliverables</span><h2 className="text-on-surface type-display-lg text-balance">Everything You Need to Drive Better Campaign Performance.</h2></div>
+                    <p className="type-body-md text-on-surface-variant max-w-md">From campaign strategy to conversion tracking, we manage the essential parts of paid acquisition to help your business attract the right audience, generate qualified leads and improve marketing performance.</p>
                   </div>
                   <div className="grid grid-cols-1 md:grid-cols-2 gap-gutter-lg items-stretch">
                     {[
                       ["01 • SEARCH & INTENT", "travel_explore", "Google Search, PMax & Shopping", "Capture high-intent buyers actively searching for your category across Dubai, Abu Dhabi, and international markets.", ["High-intent keyword & negative match architecture", "Merchant Center feed & Shopping optimization", "Competitor conquesting & brand defense"], true],
-                      ["02 • PAID SOCIAL", "campaign", "Meta, TikTok & LinkedIn Demand", "Generate net-new demand with structured prospecting, retargeting, and bi-weekly ad creative testing.", ["Advantage+ & broad-prospecting test matrices", "B2B decision-maker ABM on LinkedIn", "Dynamic catalog & retargeting sequences"], false],
-                      ["03 • CONVERSION", "web", "Landing Pages & Funnel CRO", "Turn paid clicks into booked calls and checkouts with dedicated, fast-loading conversion pages.", ["Campaign-matched landing page wireframes", "Lead form & WhatsApp routing optimization", "A/B offer, headline, and social proof testing"], false],
-                      ["04 • ATTRIBUTION", "analytics", "Server-Side Tracking & CRM Sync", "Clean signal fed back to ad algorithms so platforms optimize for closed revenue, not raw form fills.", ["GA4, Meta CAPI & Google Enhanced Conversions", "Offline CRM conversion feedback loops", "Live executive Looker Studio dashboard"], false],
+                      ["02 • PAID SOCIAL", "campaign", "Meta & Social Media Advertising", "Reach potential customers across social platforms with targeted campaigns, compelling creatives and continuous audience optimisation.", ["Facebook & Instagram Ads", "Audience targeting and retargeting", "Lead generation campaigns"], false],
+                      ["03 • CONVERSION", "web", "Landing Pages & Conversion Optimisation", "Turn advertising traffic into meaningful enquiries and conversions through user-focused landing pages and continuous testing.", ["Landing page strategy", "Conversion-focused page structure", "A/B testing and improvements"], false],
+                      ["04 • ATTRIBUTION", "analytics", "Conversion Tracking & Analytics", "Understand what happens after every click with accurate tracking, meaningful reporting and insights that support better decisions.", ["Google Analytics 4 setup", "Google Tag Manager implementation", "Meta Pixel and Conversion API"], false],
                     ].map(([badge, icon, title, copy, bullets, featured]) => (
                       <article key={String(title)} className={`${featured ? "service-card-performance" : "bg-surface-container-lowest"} border border-outline-variant rounded p-gutter-lg md:p-gutter-xl flex flex-col justify-between gap-gutter-lg h-full`}>
                         <div className="flex flex-col gap-gutter-md"><div className="flex items-center justify-between"><span className={`type-mono-sm px-gutter-sm py-gutter-xs rounded ${featured ? "service-badge-performance" : "bg-navy text-on-navy"} tabular-nums`}>{badge}</span><Icon className="text-on-surface">{String(icon)}</Icon></div><h3 className="type-headline-md text-on-surface">{title}</h3><p className="type-body-md text-on-surface-variant">{copy}</p></div>
@@ -167,10 +165,10 @@ export default function PerformanceMarketing() {
                   <div className="flex flex-col gap-gutter-sm max-w-2xl"><span className="type-eyebrow uppercase text-on-surface-variant">How We Work</span><h2 className="text-on-surface type-display-lg text-balance">From audit to profitable scale in four sprints.</h2></div>
                   <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-gutter-lg items-stretch">
                     {[
-                      ["Week 01", "Audit & Unit Economics", "We dissect historical ad spend, margins, LTV, and competitor positioning to set clear CAC targets.", false],
-                      ["Week 02", "Tracking & Funnel Build", "Server-side events, UTM governance, landing pages, and launch-ready ad sets go live with zero blind spots.", false],
-                      ["Weeks 03–04", "Creative & Bid Testing", "Structured hypothesis testing across hooks, offers, and audiences—cutting losers fast and isolating winners.", false],
-                      ["Ongoing", "Scale & Governance", "Incremental budget scaling on winning campaigns paired with weekly founder briefings and next-sprint plans.", true],
+                      ["Week 01", "Audit & Discover", "We analyse your existing campaigns, target audience, competitors and business goals to identify opportunities and areas for improvement.", false],
+                      ["Week 02", "Strategy & Planning", "We develop a performance marketing strategy covering platforms, audience targeting, budget allocation, messaging and campaign objectives.", false],
+                      ["Weeks 03–04", "Launch & Execute", "We build and launch campaigns with relevant creatives, carefully structured targeting and conversion tracking to measure performance", false],
+                      ["Ongoing", "Optimise & Scale", "We continuously analyse campaign data, test different approaches and optimise budgets to improve results and identify opportunities to scale.", true],
                     ].map(([week, title, copy, dark]) => (
                       <div key={String(title)} className={`${dark ? "bg-navy text-on-navy border-navy" : "bg-surface-container-low border-outline-variant"} border rounded p-gutter-lg flex flex-col gap-gutter-md h-full`}>
                         <span className={`type-eyebrow uppercase ${dark ? "text-accent" : "text-on-surface-variant"} tabular-nums`}>{week}</span><h3 className={`type-title-lg ${dark ? "text-on-navy" : "text-on-surface"}`}>{title}</h3><p className={`type-body-md ${dark ? "text-on-navy-variant" : "text-on-surface-variant"}`}>{copy}</p>
@@ -180,47 +178,16 @@ export default function PerformanceMarketing() {
                 </div>
               </section>
 
-              <section className="bg-surface border-b border-outline-variant py-section-sm lg:py-section-lg">
-                <div className="max-w-7xl mx-auto px-gutter-lg md:px-gutter-xl flex flex-col gap-gutter-xl">
-                  <div className="flex flex-col sm:flex-row sm:items-end justify-between gap-gutter-md">
-                    <div className="flex flex-col gap-gutter-sm"><span className="type-eyebrow uppercase text-on-surface-variant">Selected Proof</span><h2 className="type-headline-lg text-on-surface">Performance campaigns in market</h2></div>
-                    <Link href="/our-work" className="inline-flex items-center gap-gutter-xs type-label-lg text-on-surface hover:text-on-surface-variant transition-colors"><span>Explore all work</span><Icon className="text-title-md">arrow_forward</Icon></Link>
-                  </div>
-                  <div className="grid grid-cols-1 md:grid-cols-2 gap-gutter-lg">
-                    {[
-                      ["/images/campaign-3.jpg", "Armaz • GCC Launch", "3.8x ROAS", "Full-funnel paid social & search launch", "Scaled regional customer acquisition across Meta and Google Shopping with localized creative sprints."],
-                      ["/images/campaign-5.jpg", "Tahwiya • UAE B2B", "-41% CPL", "High-intent Search & LinkedIn pipeline", "Rebuilt search intent clusters and dedicated landing pages to qualify commercial inquiries at lower cost."],
-                    ].map(([image, label, metric, title, copy]) => (
-                      <article key={String(title)} className="bg-surface-container-lowest border border-outline-variant rounded overflow-hidden flex flex-col">
-                        <Image src={String(image)} alt={String(title)} width={800} height={256} className="w-full h-64 object-cover border-b border-outline-variant" />
-                        <div className="p-gutter-lg flex flex-col gap-gutter-sm"><div className="flex items-center justify-between"><span className="type-mono-xs uppercase text-on-surface-variant">{label}</span><span className="type-mono-xs px-gutter-sm py-gutter-xs rounded service-badge-performance tabular-nums">{metric}</span></div><h3 className="type-title-lg text-on-surface">{title}</h3><p className="type-body-md text-on-surface-variant">{copy}</p></div>
-                      </article>
-                    ))}
-                  </div>
-                </div>
-              </section>
-
               <section id="enquiry" className="bg-surface py-section-sm lg:py-section-lg">
                 <div className="max-w-7xl mx-auto px-gutter-lg md:px-gutter-xl">
                   <div className="bg-navy text-on-navy rounded-lg p-gutter-lg md:p-gutter-xl grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl items-center">
-                    <div className="lg:col-span-7 flex flex-col gap-gutter-md"><span className="type-eyebrow uppercase text-accent">Start With Clarity</span><h2 className="type-headline-lg text-on-navy text-balance">Want to know where your ad spend is leaking?</h2><p className="type-body-lg text-on-navy-variant max-w-prose">Book a 30-minute strategy call. We’ll review your current ad accounts, funnel conversion rate, and share a concrete 90-day acquisition plan.</p></div>
+                    <div className="lg:col-span-7 flex flex-col gap-gutter-md"><span className="type-eyebrow uppercase text-accent">READY TO IMPROVE YOUR AD PERFORMANCE?</span><h2 className="type-headline-lg text-on-navy text-balance">Stop Guessing. Start Growing with a Smarter Ad Strategy.</h2><p className="type-body-lg text-on-navy-variant max-w-prose">Whether you're looking to generate more qualified leads, improve campaign performance or make better use of your advertising budget, let's identify the right opportunities for your business.</p></div>
                     <div className="cta-row lg:col-span-5 flex flex-wrap lg:justify-end gap-gutter-md"><Link href="/#contact" className="inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-gutter-md rounded-full border border-on-navy/30 text-on-navy type-label-lg hover:border-accent hover:text-accent transition-colors duration-state-change">Send Project Brief</Link></div>
                   </div>
                 </div>
               </section>
         </main>
 
-        <footer className="bg-navy text-on-navy border-t border-navy-container pt-section-sm pb-gutter-xl overflow-hidden">
-              <div className="max-w-7xl mx-auto px-gutter-lg md:px-gutter-xl">
-                <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-gutter-xl pb-gutter-xl">
-                  <div className="flex flex-col gap-gutter-md"><Link href="/" className="inline-flex items-center shrink-0" aria-label="AdWogi home"><Image src="/images/logo-5.png" alt="AdWogi" width={180} height={56} className="h-7 w-auto brightness-0 invert" /></Link><p className="font-body text-body-md text-on-navy-variant">Digital marketing agency in Dubai, UAE.</p></div>
-                  <div className="flex flex-col gap-gutter-md"><h4 className="font-mono text-mono-sm uppercase text-accent">Navigate</h4><ul className="flex flex-col gap-gutter-sm font-body text-body-md text-on-navy-variant"><li><Link href="/" className="hover:text-accent transition-colors">Home</Link></li><li><Link href="/about-us" className="hover:text-accent transition-colors">About Us</Link></li><li><Link href="/our-work" className="hover:text-accent transition-colors">Our Work</Link></li><li><Link href="/insights" className="hover:text-accent transition-colors">Insights</Link></li></ul></div>
-                  <div className="flex flex-col gap-gutter-md"><h4 className="font-mono text-mono-sm uppercase text-accent">Services</h4><ul className="flex flex-col gap-gutter-sm font-body text-body-md text-on-navy-variant">{services.map(([title, href]) => <li key={title}><Link href={href} className={title === "Performance Marketing" ? "text-on-navy" : "hover:text-accent transition-colors"}>{title}</Link></li>)}</ul></div>
-                  <div className="flex flex-col gap-gutter-md"><h4 className="font-mono text-mono-sm uppercase text-accent">Contact</h4><ul className="flex flex-col gap-gutter-sm font-body text-body-md text-on-navy-variant"><li><a href="mailto:connect@adwogi.com" className="hover:text-accent transition-colors">connect@adwogi.com</a></li><li>Dubai, UAE</li></ul></div>
-                </div>
-                <div className="pt-gutter-lg border-t border-on-navy/15 flex flex-col sm:flex-row items-center justify-between gap-gutter-md font-mono text-mono-sm text-on-navy-variant"><span>© 2026 AdWogi. All rights reserved.</span><nav aria-label="Legal" className="flex items-center gap-gutter-lg"><a href="#" className="hover:text-accent transition-colors">Privacy Policy</a><a href="#" className="hover:text-accent transition-colors">Terms of Service</a></nav></div>
-              </div>
-        </footer>
       </div>
     </>
   );

@@ -19,7 +19,7 @@ export default function SocialMediaMarketing() {
   const [servicesOpen, setServicesOpen] = useState(false);
 
   useEffect(() => {
-    document.title = "AdWogi — Social Media Marketing | Digital Marketing Agency in Dubai";
+    document.title = "adwogi — Social Media Marketing | Digital Marketing Agency in Dubai";
   }, []);
 
   useEffect(() => {
@@ -39,8 +39,8 @@ export default function SocialMediaMarketing() {
       <div className="internal-page min-h-[1024px] flex flex-col">
         <header className="sticky top-0 z-40 bg-surface-container-lowest border-b border-outline-variant">
           <div className="max-w-7xl mx-auto px-gutter-lg md:px-gutter-xl h-20 flex items-center justify-between gap-gutter-lg">
-            <Link href="/" className="inline-flex items-center shrink-0" aria-label="AdWogi home">
-              <Image src="/images/logo-1.png" alt="AdWogi" width={180} height={56} className="h-7 w-auto" />
+            <Link href="/" className="inline-flex items-center shrink-0" aria-label="adwogi home">
+              <Image src="/images/logo-1.png" alt="adwogi" width={180} height={56} className="h-7 w-auto" />
             </Link>
             <button type="button" aria-label={mobileOpen ? "Close navigation menu" : "Open navigation menu"} aria-expanded={mobileOpen} aria-controls="mobile-nav" onClick={() => setMobileOpen(v => !v)} className="hamburger-button lg:hidden inline-flex items-center justify-center w-11 h-11 rounded-full border border-outline-variant text-on-surface hover:border-primary">
               <span className="hamburger-icon" aria-hidden="true" />
@@ -61,7 +61,6 @@ export default function SocialMediaMarketing() {
                 )}
               </div>
               <Link href="/our-work" className="font-label text-label-lg text-on-surface-variant hover:text-on-surface transition-colors duration-state-change">Our Work</Link>
-              <Link href="/insights" className="font-label text-label-lg text-on-surface-variant hover:text-on-surface transition-colors duration-state-change">Insights</Link>
               <Link href="/#contact" className="font-label text-label-lg text-on-surface-variant hover:text-on-surface transition-colors duration-state-change">Contact</Link>
               <a href="/#contact" className="inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-gutter-sm rounded-full bg-accent text-on-accent font-label text-label-lg hover:bg-navy hover:text-on-navy transition-colors duration-state-change whitespace-nowrap">
                 <span>Book a Strategy Call</span>
@@ -85,7 +84,6 @@ export default function SocialMediaMarketing() {
                   </div>}
                 </div>
                 <Link onClick={() => setMobileOpen(false)} href="/our-work" className="font-label text-label-lg text-on-surface-variant py-gutter-xs border-b border-outline-variant">Our Work</Link>
-                <Link onClick={() => setMobileOpen(false)} href="/insights" className="font-label text-label-lg text-on-surface-variant py-gutter-xs border-b border-outline-variant">Insights</Link>
                 <a onClick={() => setMobileOpen(false)} href="/#contact" className="inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-gutter-md rounded-full bg-accent text-on-accent font-label text-label-lg mt-gutter-sm">
                   <span>Book a Strategy Call</span>
                   <Icon className="text-title-md">arrow_outward</Icon>
@@ -104,7 +102,7 @@ export default function SocialMediaMarketing() {
                   <span className="type-eyebrow uppercase text-on-surface tabular-nums">02 • Service / Social Media Marketing</span>
                 </div>
                 <h1 className="text-on-surface type-display-xl text-balance">Social presence that builds authority and demand.</h1>
-                <p className="type-body-lg text-on-surface-variant max-w-prose text-pretty">Consistent, culturally sharp social storytelling for Dubai &amp; GCC brands. We turn Instagram, LinkedIn, and TikTok into compounding brand equity and inbound enquiry channels.</p>
+                <p className="type-body-lg text-on-surface-variant max-w-prose text-pretty">Build a stronger social presence with strategic content, creative storytelling and consistent audience engagement. We help businesses in Dubai and across the GCC turn social media channels into valuable platforms for brand awareness, customer relationships and business growth.</p>
                 <div className="cta-row flex flex-wrap items-center gap-gutter-md pt-gutter-xs">
                   <a href="/#contact" className="inline-flex items-center justify-center gap-gutter-sm px-gutter-xl py-gutter-md rounded-full bg-accent text-on-accent type-label-lg hover:bg-navy hover:text-on-navy transition-colors duration-state-change">
                     <span>Plan Your Social Calendar</span>
@@ -119,9 +117,9 @@ export default function SocialMediaMarketing() {
           <section className="bg-navy text-on-navy py-section-sm">
             <div className="max-w-7xl mx-auto px-gutter-lg md:px-gutter-xl grid grid-cols-1 md:grid-cols-3 gap-gutter-xl">
               {[
-                ["01 • Organic-to-Paid Flywheel", "Lower Paid CAC", "Top-performing organic posts become your highest-converting paid ad creatives, cutting production waste."],
-                ["02 • Brand Recall", "Consistent Visual Voice", "Every grid, caption, and story reflects one cohesive editorial standard—never random template filler."],
-                ["03 • Inbound Pipeline", "Built for DMs & Leads", "Content pillars mapped directly to buyer objections so followers convert into consultations and orders."],
+                ["01 • Organic-to-Paid Flywheel", "Turn Content Into a Growth Channel", "Strategic organic content builds brand visibility and audience trust, while paid promotion helps extend your reach and connect with relevant potential customers."],
+                ["02 • Brand Recall", "Build a Consistent Brand Identity", "Consistent visuals, messaging and storytelling create a recognisable brand experience across your social media channels, helping your business stay memorable."],
+                ["03 • Inbound Pipeline", "Turn Engagement Into Enquiries", "Create content that answers customer questions, communicates your value and encourages meaningful conversations through comments, messages and enquiries."],
               ].map(([label, title, copy]) => (
                 <div key={title} className="flex flex-col gap-gutter-sm border-t border-on-navy/20 pt-gutter-md"><span className="type-eyebrow uppercase text-accent">{label}</span><h2 className="type-title-lg text-on-navy">{title}</h2><p className="type-body-md text-on-navy-variant">{copy}</p></div>
               ))}
@@ -131,14 +129,14 @@ export default function SocialMediaMarketing() {
           <section id="deliverables" className="bg-surface-container-lowest border-b border-outline-variant py-section-sm lg:py-section-lg">
             <div className="max-w-7xl mx-auto px-gutter-lg md:px-gutter-xl flex flex-col gap-gutter-xl">
               <div className="grid grid-cols-1 lg:grid-cols-12 gap-gutter-lg items-end">
-                <div className="lg:col-span-7 flex flex-col gap-gutter-sm"><span className="type-eyebrow uppercase text-on-surface-variant">Key Deliverables</span><h2 className="text-on-surface type-display-lg text-balance">End-to-end channel management, every month.</h2></div>
-                <p className="lg:col-span-5 type-body-md text-on-surface-variant">From strategy and shoot direction to copywriting, scheduling, and monthly performance reviews.</p>
+                <div className="lg:col-span-7 flex flex-col gap-gutter-sm"><span className="type-eyebrow uppercase text-on-surface-variant">Key Deliverables</span><h2 className="text-on-surface type-display-lg text-balance">Complete Social Media Management, From Strategy to Execution.</h2></div>
+                <p className="lg:col-span-5 type-body-md text-on-surface-variant">From content planning and creative production to community management, we handle the essential parts of your social media presence to keep your brand consistent, engaging and relevant.</p>
               </div>
               <div className="grid grid-cols-1 md:grid-cols-3 gap-gutter-lg items-stretch">
                 {[
-                  ["01 • STRATEGY", "Content Pillars & Calendar", "Structured monthly programming balancing education, product proof, founder voice, and cultural moments.", ["Channel-by-channel positioning", "Bilingual EN / AR copywriting", "Monthly approval deck"], true],
-                  ["02 • PRODUCTION", "Reels, Carousels & Design", "Studio-directed short-form video, editorial carousels, and story sequences built for saves and shares.", ["On-site Dubai shoot days", "Motion-first carousel templates", "Hook & caption scripting"], false],
-                  ["03 • GROWTH", "Community & Creator Seeding", "Active engagement, DM lead capture, and vetted UAE creator partnerships that extend organic reach.", ["Daily comment & DM management", "Micro-influencer coordination", "Monthly reach & conversion report"], false],
+                  ["01 • STRATEGY", "Content Strategy & Calendar", "Structured monthly programming balancing education, product proof, founder voice, and cultural moments.", ["Content pillars and monthly calendars", "Platform-specific content strategy", "Caption and copywriting", "Content planning and scheduling"], true],
+                  ["02 • PRODUCTION", "Reels, Carousels & Creative Design", "Create engaging visual content that communicates your brand message, captures attention and encourages audience interaction.", ["Reels and short-form videos", "Carousel and static post design", "Creative concepts and storytelling", "Video editing and motion graphics"], false],
+                  ["03 • GROWTH", "Community Management & Growth", "Build stronger relationships with your audience through consistent engagement, community management and performance analysis.", ["Comment and DM management", "Audience engagement", "Influencer and creator collaborations", "Monthly performance reporting"], false],
                 ].map(([badge, title, copy, bullets, featured]) => (
                   <article key={String(title)} className={`${featured ? "service-card-social" : "bg-surface-container-low"} border border-outline-variant rounded p-gutter-lg flex flex-col justify-between gap-gutter-lg h-full`}>
                     <div className="flex flex-col gap-gutter-md"><span className={`self-start type-mono-sm px-gutter-sm py-gutter-xs rounded ${featured ? "service-badge-social" : "bg-navy text-on-navy"} tabular-nums`}>{badge}</span><h3 className="type-headline-md text-on-surface">{title}</h3><p className="type-body-md text-on-surface-variant">{copy}</p></div>
@@ -152,17 +150,17 @@ export default function SocialMediaMarketing() {
           <section className="bg-surface border-b border-outline-variant py-section-sm lg:py-section-lg">
             <div className="max-w-7xl mx-auto px-gutter-lg md:px-gutter-xl grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl items-start">
               <div className="lg:col-span-5 lg:sticky lg:top-28 bg-navy text-on-navy rounded-md p-gutter-lg md:p-gutter-xl flex flex-col gap-gutter-md">
-                <span className="type-eyebrow uppercase text-accent">Working Process</span>
-                <h2 className="type-headline-lg text-on-navy text-balance">Predictable creative output without chasing freelancers.</h2>
-                <p className="type-body-md text-on-navy-variant">One monthly sprint keeps your team focused on running the business while we handle ideation, production, and publishing.</p>
+                <span className="type-eyebrow uppercase text-accent">HOW WE WORK</span>
+                <h2 className="type-headline-lg text-on-navy text-balance">A Consistent Content System. A Stronger Social Presence.</h2>
+                <p className="type-body-md text-on-navy-variant">Effective social media requires more than occasional posts. We follow a structured monthly process to plan, create, publish and manage content that keeps your brand active and connected with its audience.</p>
                 <a href="/#contact" className="self-start inline-flex items-center gap-gutter-sm px-gutter-lg py-gutter-sm rounded-full bg-accent text-on-accent type-label-lg hover:bg-surface-container-lowest transition-colors"><span>Let's Talk →</span><Icon className="text-title-md">arrow_outward</Icon></a>
               </div>
               <div className="lg:col-span-7 flex flex-col gap-gutter-md">
                 {[
-                  ["01", "Voice & Audience Mapping", "We audit your existing channels, competitors, and customer questions to define 4 clear content pillars."],
-                  ["02", "Monthly Content Matrix", "You review a complete 30-day grid of scripts, visual concepts, and publishing dates in one clean approval."],
-                  ["03", "Batch Shoot & Design Sprint", "Our team shoots, edits, and designs the full month’s assets in a focused production window."],
-                  ["04", "Publish, Engage & Amplify", "We manage daily publishing, community replies, and boost top organic winners into paid campaigns."],
+                  ["01", "Brand & Audience Discovery", "We understand your business, brand identity, target audience and competitors to establish a clear social media direction."],
+                  ["02", "Strategy & Content Planning", "We develop content pillars and a monthly content calendar with platform-specific topics, formats and publishing schedules."],
+                  ["03", "Content Creation & Approval", "Our team develops the month's creative assets, including reels, carousels, graphics and captions, for your review and approval."],
+                  ["04", "Publish, Engage & Optimise", "We manage scheduled publishing, monitor audience engagement and review performance to identify opportunities for improvement."],
                 ].map(([number, title, copy]) => (
                   <div key={number} className="bg-surface-container-lowest border border-outline-variant rounded p-gutter-lg flex gap-gutter-lg items-start"><span className="type-mono-sm px-gutter-sm py-gutter-xs rounded bg-surface-container-low text-on-surface tabular-nums shrink-0">{number}</span><div className="flex flex-col gap-gutter-xs"><h3 className="type-title-lg text-on-surface">{title}</h3><p className="type-body-md text-on-surface-variant">{copy}</p></div></div>
                 ))}
@@ -173,24 +171,20 @@ export default function SocialMediaMarketing() {
           <section id="enquiry" className="bg-surface py-section-sm lg:py-section-lg">
             <div className="max-w-7xl mx-auto px-gutter-lg md:px-gutter-xl">
               <div className="bg-navy text-on-navy rounded-lg p-gutter-lg md:p-gutter-xl flex flex-col lg:flex-row lg:items-center justify-between gap-gutter-lg">
-                <div className="flex flex-col gap-gutter-xs max-w-2xl"><span className="type-eyebrow uppercase text-accent">Ready for Consistent Momentum?</span><h2 className="type-headline-lg text-on-navy text-balance">Let’s turn your social channels into a growth asset.</h2></div>
+                <div className="flex flex-col gap-gutter-xs max-w-2xl"><span className="type-eyebrow uppercase text-accent">READY FOR CONSISTENT GROWTH?</span><h2 className="type-headline-lg text-on-navy text-balance">Let’s turn your social channels into a growth asset.</h2>
+                <p className="type-body-md text-on-navy/75 max-w-xl">
+    Build a stronger brand presence, connect with the right audience and turn
+    social engagement into meaningful business opportunities. Our strategic
+    social media marketing helps businesses in Dubai and across the GCC grow
+    with purpose.
+  </p>
+</div>
                 <div className="cta-row flex flex-wrap gap-gutter-md"><Link href="/our-work" className="inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-gutter-md rounded-full border border-on-navy/30 text-on-navy type-label-lg hover:border-accent hover:text-accent transition-colors duration-state-change">See Our Work</Link></div>
               </div>
             </div>
           </section>
         </main>
 
-        <footer className="bg-navy text-on-navy border-t border-navy-container pt-section-sm pb-gutter-xl overflow-hidden">
-          <div className="max-w-7xl mx-auto px-gutter-lg md:px-gutter-xl">
-            <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-gutter-xl pb-gutter-xl">
-              <div className="flex flex-col gap-gutter-md"><Link href="/" className="inline-flex items-center shrink-0" aria-label="AdWogi home"><Image src="/images/logo-5.png" alt="AdWogi" width={180} height={56} className="h-7 w-auto brightness-0 invert" /></Link><p className="font-body text-body-md text-on-navy-variant">Digital marketing agency in Dubai, UAE.</p></div>
-              <div className="flex flex-col gap-gutter-md"><h4 className="font-mono text-mono-sm uppercase text-accent">Navigate</h4><ul className="flex flex-col gap-gutter-sm font-body text-body-md text-on-navy-variant"><li><Link href="/" className="hover:text-accent transition-colors">Home</Link></li><li><Link href="/about-us" className="hover:text-accent transition-colors">About Us</Link></li><li><Link href="/our-work" className="hover:text-accent transition-colors">Our Work</Link></li><li><Link href="/insights" className="hover:text-accent transition-colors">Insights</Link></li></ul></div>
-              <div className="flex flex-col gap-gutter-md"><h4 className="font-mono text-mono-sm uppercase text-accent">Services</h4><ul className="flex flex-col gap-gutter-sm font-body text-body-md text-on-navy-variant">{services.map(([title, href]) => <li key={title}><Link href={href} className={title === "Social Media Marketing" ? "text-on-navy" : "hover:text-accent transition-colors"}>{title}</Link></li>)}</ul></div>
-              <div className="flex flex-col gap-gutter-md"><h4 className="font-mono text-mono-sm uppercase text-accent">Contact</h4><ul className="flex flex-col gap-gutter-sm font-body text-body-md text-on-navy-variant"><li><a href="mailto:connect@adwogi.com" className="hover:text-accent transition-colors">connect@adwogi.com</a></li><li>Dubai, UAE</li></ul></div>
-            </div>
-            <div className="pt-gutter-lg border-t border-on-navy/15 flex flex-col sm:flex-row items-center justify-between gap-gutter-md font-mono text-mono-sm text-on-navy-variant"><span>© 2026 AdWogi. All rights reserved.</span><nav aria-label="Legal" className="flex items-center gap-gutter-lg"><a href="#" className="hover:text-accent transition-colors">Privacy Policy</a><a href="#" className="hover:text-accent transition-colors">Terms of Service</a></nav></div>
-          </div>
-        </footer>
       </div>
     </>
   );

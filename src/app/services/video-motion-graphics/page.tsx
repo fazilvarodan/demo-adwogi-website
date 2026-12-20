@@ -19,7 +19,7 @@ export default function VideoMotionGraphics() {
   const [servicesOpen, setServicesOpen] = useState(false);
 
   useEffect(() => {
-    document.title = "AdWogi — Video & Motion Graphics | Digital Marketing Agency in Dubai";
+    document.title = "adwogi — Video & Motion Graphics | Digital Marketing Agency in Dubai";
   }, []);
 
   useEffect(() => {
@@ -39,8 +39,8 @@ export default function VideoMotionGraphics() {
       <div className="internal-page min-h-[1024px] flex flex-col">
         <header className="sticky top-0 z-40 bg-surface-container-lowest border-b border-outline-variant">
           <div className="max-w-7xl mx-auto px-gutter-lg md:px-gutter-xl h-20 flex items-center justify-between gap-gutter-lg">
-            <Link href="/" className="inline-flex items-center shrink-0" aria-label="AdWogi home">
-              <Image src="/images/logo-1.png" alt="AdWogi" width={180} height={56} className="h-7 w-auto" />
+            <Link href="/" className="inline-flex items-center shrink-0" aria-label="adwogi home">
+              <Image src="/images/logo-1.png" alt="adwogi" width={180} height={56} className="h-7 w-auto" />
             </Link>
             <button type="button" aria-label={mobileOpen ? "Close navigation menu" : "Open navigation menu"} aria-expanded={mobileOpen} aria-controls="mobile-nav" onClick={() => setMobileOpen(v => !v)} className="hamburger-button lg:hidden inline-flex items-center justify-center w-11 h-11 rounded-full border border-outline-variant text-on-surface hover:border-primary">
               <span className="hamburger-icon" aria-hidden="true" />
@@ -61,7 +61,6 @@ export default function VideoMotionGraphics() {
                 )}
               </div>
               <Link href="/our-work" className="font-label text-label-lg text-on-surface-variant hover:text-on-surface transition-colors duration-state-change">Our Work</Link>
-              <Link href="/insights" className="font-label text-label-lg text-on-surface-variant hover:text-on-surface transition-colors duration-state-change">Insights</Link>
               <Link href="/#contact" className="font-label text-label-lg text-on-surface-variant hover:text-on-surface transition-colors duration-state-change">Contact</Link>
               <a href="/#contact" className="inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-gutter-sm rounded-full bg-accent text-on-accent font-label text-label-lg hover:bg-navy hover:text-on-navy transition-colors duration-state-change whitespace-nowrap">
                 <span>Book a Strategy Call</span>
@@ -85,7 +84,6 @@ export default function VideoMotionGraphics() {
                   </div>}
                 </div>
                 <Link onClick={() => setMobileOpen(false)} href="/our-work" className="font-label text-label-lg text-on-surface-variant py-gutter-xs border-b border-outline-variant">Our Work</Link>
-                <Link onClick={() => setMobileOpen(false)} href="/insights" className="font-label text-label-lg text-on-surface-variant py-gutter-xs border-b border-outline-variant">Insights</Link>
                 <a onClick={() => setMobileOpen(false)} href="/#contact" className="inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-gutter-md rounded-full bg-accent text-on-accent font-label text-label-lg mt-gutter-sm">
                   <span>Book a Strategy Call</span>
                   <Icon className="text-title-md">arrow_outward</Icon>
@@ -104,7 +102,7 @@ export default function VideoMotionGraphics() {
                   <span className="type-eyebrow uppercase text-on-surface tabular-nums">04 • Service / Video &amp; Motion Graphics</span>
                 </div>
                 <h1 className="text-on-surface type-display-xl text-balance">Motion that stops the scroll and explains the product.</h1>
-                <p className="type-body-lg text-on-surface-variant max-w-prose text-pretty">From commercial brand films in Dubai to high-converting paid social ad creatives and 2D/3D product explainers—we produce video built for attention and retention.</p>
+                <p className="type-body-lg text-on-surface-variant max-w-prose text-pretty">We create strategic videos and motion graphics that communicate your message, engage audiences and support marketing goals for businesses in Dubai and across the GCC.</p>
                 <div className="cta-row flex flex-wrap items-center gap-gutter-md pt-gutter-xs">
                   <a href="/#contact" className="inline-flex items-center justify-center gap-gutter-sm px-gutter-xl py-gutter-md rounded-full bg-accent text-on-accent type-label-lg hover:bg-navy hover:text-on-navy transition-colors duration-state-change"><span>Book a Production Brief</span><Icon className="text-title-md">arrow_outward</Icon></a>
                   <a href="/our-work" className="inline-flex items-center justify-center gap-gutter-lg px-gutter-lg py-gutter-md rounded-full border border-outline-variant bg-surface-container-lowest text-on-surface type-label-lg hover:border-primary transition-colors duration-state-change">See Production Specs</a>
@@ -116,15 +114,15 @@ export default function VideoMotionGraphics() {
           <section id="capabilities" className="bg-surface-container-lowest border-b border-outline-variant py-section-sm lg:py-section-lg">
             <div className="max-w-7xl mx-auto px-gutter-lg md:px-gutter-xl flex flex-col gap-gutter-xl">
               <div className="grid grid-cols-1 lg:grid-cols-12 gap-gutter-lg items-end">
-                <div className="lg:col-span-7 flex flex-col gap-gutter-sm"><span className="type-eyebrow uppercase text-on-surface-variant">Key Deliverables</span><h2 className="text-on-surface type-display-lg text-balance">Commercial craft meets performance velocity.</h2></div>
-                <p className="lg:col-span-5 type-body-md text-on-surface-variant">Whether you need a flagship brand film or 12 direct-response video hooks for Meta and TikTok, our crew handles direction through final color grade.</p>
+                <div className="lg:col-span-7 flex flex-col gap-gutter-sm"><span className="type-eyebrow uppercase text-on-surface-variant">Key Deliverables</span><h2 className="text-on-surface type-display-lg text-balance">Creative Video Production That Serves Your Marketing Goals.</h2></div>
+                <p className="lg:col-span-5 type-body-md text-on-surface-variant">From brand storytelling to performance-driven video creatives, we produce content tailored to your audience, platforms and campaign objectives. Our team manages the creative process from concept development to final delivery.</p>
               </div>
               <div className="grid grid-cols-1 md:grid-cols-2 gap-gutter-lg items-stretch">
                 {[
-                  ["01 • COMMERCIAL FILM", "videocam", "Brand & Product Films", "Cinema-grade hero videos for website headers, investor decks, and retail launches across Dubai.", true],
-                  ["02 • PAID CREATIVE", "movie_edit", "Performance Ad Video & UGC", "Modular 15–30s vertical ads with multiple opening hooks, kinetic captions, and clear conversion CTAs.", false],
-                  ["03 • MOTION GRAPHICS", "animation", "2D/3D Explainers & UI Motion", "Turn complex SaaS workflows, fintech products, or architectural concepts into crisp animated stories.", false],
-                  ["04 • LAUNCH & EVENT", "live_tv", "Event Recaps & Founder Stories", "Same-week recap reels and executive interviews engineered for LinkedIn authority and press.", false],
+                  ["01 • Commercial Film", "videocam", "Commercial & Brand Films", "Showcase your brand through professional promotional, product, corporate and campaign videos that communicate value and create lasting impressions.", true],
+                  ["02 • PAID CREATIVE", "movie_edit", "Performance Ad Video & UGC", "Create engaging video ads with multiple hooks, UGC-style content and creative variations for Meta and TikTok campaigns.", false],
+                  ["03 • MOTION GRAPHICS", "animation", "2D/3D Explainers & UI Motion", "Simplify complex ideas through engaging 2D and 3D animations, motion graphics, typography and animated brand visuals.", false],
+                  ["04 • LAUNCH & EVENT", "live_tv", "Event Recaps & Founder Stories", "Capture business moments through professional event highlights, product launches, founder interviews and behind-the-scenes videos that strengthen brand storytelling.", false],
                 ].map(([badge, icon, title, copy, featured]) => (
                   <article key={String(title)} className={`${featured ? "service-card-video" : "bg-surface-container-low"} border border-outline-variant rounded p-gutter-lg md:p-gutter-xl flex flex-col gap-gutter-md h-full`}>
                     <div className="flex items-center justify-between"><span className={`type-mono-sm px-gutter-sm py-gutter-xs rounded ${featured ? "service-badge-video" : "bg-navy text-on-navy"} tabular-nums`}>{badge}</span><Icon className="text-on-surface">{String(icon)}</Icon></div><h3 className="type-headline-md text-on-surface">{title}</h3><p className="type-body-md text-on-surface-variant">{copy}</p>
@@ -136,13 +134,13 @@ export default function VideoMotionGraphics() {
 
           <section className="bg-surface border-b border-outline-variant py-section-sm lg:py-section-lg">
             <div className="max-w-7xl mx-auto px-gutter-lg md:px-gutter-xl flex flex-col gap-gutter-xl">
-              <div className="flex flex-col gap-gutter-sm max-w-2xl"><span className="type-eyebrow uppercase text-on-surface-variant">Production Workflow</span><h2 className="text-on-surface type-display-lg text-balance">Scripted, shot, and delivered on schedule.</h2></div>
+              <div className="flex flex-col gap-gutter-sm max-w-2xl"><span className="type-eyebrow uppercase text-on-surface-variant">Production Workflow</span><h2 className="text-on-surface type-display-lg text-balance">From First Concept to Final Cut. A Structured Production Process.</h2></div>
               <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-gutter-lg items-stretch">
                 {[
-                  ["01 • PRE-PRODUCTION", "Script & Storyboard", "Shot lists, casting, location scouting, and hook scripting locked before cameras roll.", false],
-                  ["02 • PRODUCTION", "Shoot / Motion Design", "On-location Dubai filming or custom 2D/3D animation sprints with art direction.", false],
+                  ["01 • PRE-PRODUCTION", "Script & Storyboard", "Define objectives, develop concepts, and prepare scripts, storyboards and production plans.", false],
+                  ["02 • PRODUCTION", "Shoot / Motion Design", "Bring concepts to life through professional filming, animation and creative motion graphics.", false],
                   ["03 • POST", "Edit, Sound & Grade", "Pacing, motion typography, sound design, and color grading tailored to your brand system.", false],
-                  ["04 • DELIVERY", "Multi-Ratio Cutdowns", "Clean masters plus vertical, square, and widescreen variants ready for paid & organic launch.", true],
+                  ["04 • DELIVERY", "Multi-Platform Formats", "Deliver platform-ready videos in optimised formats, aspect ratios and resolutions for campaigns.", true],
                 ].map(([stage, title, copy, dark]) => (
                   <div key={String(title)} className={`${dark ? "bg-navy text-on-navy border-navy" : "bg-surface-container-lowest border-outline-variant"} border rounded p-gutter-lg flex flex-col gap-gutter-sm h-full`}><span className={`type-mono-sm ${dark ? "text-accent" : "text-on-surface-variant"} tabular-nums`}>{stage}</span><h3 className={`type-title-lg ${dark ? "text-on-navy" : "text-on-surface"}`}>{title}</h3><p className={`type-body-md ${dark ? "text-on-navy-variant" : "text-on-surface-variant"}`}>{copy}</p></div>
                 ))}
@@ -153,24 +151,13 @@ export default function VideoMotionGraphics() {
           <section id="enquiry" className="bg-surface py-section-sm lg:py-section-lg">
             <div className="max-w-7xl mx-auto px-gutter-lg md:px-gutter-xl">
               <div className="bg-navy text-on-navy rounded-lg p-gutter-lg md:p-gutter-xl flex flex-col lg:flex-row lg:items-center justify-between gap-gutter-lg">
-                <div className="flex flex-col gap-gutter-xs max-w-2xl"><span className="type-eyebrow uppercase text-accent">Lights, Camera, ROI</span><h2 className="type-headline-lg text-on-navy text-balance">Need video assets that actually convert?</h2></div>
+                <div className="flex flex-col gap-gutter-xs max-w-2xl"><span className="type-eyebrow uppercase text-accent">Lights, Camera, ROI</span><h2 className="type-headline-lg text-on-navy text-balance">Need Video Content That Captures Attention and Drives Results?</h2></div>
                 <div className="cta-row flex flex-wrap gap-gutter-md"><Link href="/our-work" className="inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-gutter-md rounded-full border border-on-navy/30 text-on-navy type-label-lg hover:border-accent hover:text-accent transition-colors duration-state-change">View Showreel</Link></div>
               </div>
             </div>
           </section>
         </main>
 
-        <footer className="bg-navy text-on-navy border-t border-navy-container pt-section-sm pb-gutter-xl overflow-hidden">
-          <div className="max-w-7xl mx-auto px-gutter-lg md:px-gutter-xl">
-            <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-gutter-xl pb-gutter-xl">
-              <div className="flex flex-col gap-gutter-md"><Link href="/" className="inline-flex items-center shrink-0" aria-label="AdWogi home"><Image src="/images/logo-5.png" alt="AdWogi" width={180} height={56} className="h-7 w-auto brightness-0 invert" /></Link><p className="font-body text-body-md text-on-navy-variant">Digital marketing agency in Dubai, UAE.</p></div>
-              <div className="flex flex-col gap-gutter-md"><h4 className="font-mono text-mono-sm uppercase text-accent">Navigate</h4><ul className="flex flex-col gap-gutter-sm font-body text-body-md text-on-navy-variant"><li><Link href="/" className="hover:text-accent transition-colors">Home</Link></li><li><Link href="/about-us" className="hover:text-accent transition-colors">About Us</Link></li><li><Link href="/our-work" className="hover:text-accent transition-colors">Our Work</Link></li><li><Link href="/insights" className="hover:text-accent transition-colors">Insights</Link></li></ul></div>
-              <div className="flex flex-col gap-gutter-md"><h4 className="font-mono text-mono-sm uppercase text-accent">Services</h4><ul className="flex flex-col gap-gutter-sm font-body text-body-md text-on-navy-variant">{services.map(([title, href]) => <li key={title}><Link href={href} className={title === "Video & Motion Graphics" ? "text-on-navy" : "hover:text-accent transition-colors"}>{title}</Link></li>)}</ul></div>
-              <div className="flex flex-col gap-gutter-md"><h4 className="font-mono text-mono-sm uppercase text-accent">Contact</h4><ul className="flex flex-col gap-gutter-sm font-body text-body-md text-on-navy-variant"><li><a href="mailto:connect@adwogi.com" className="hover:text-accent transition-colors">connect@adwogi.com</a></li><li>Dubai, UAE</li></ul></div>
-            </div>
-            <div className="pt-gutter-lg border-t border-on-navy/15 flex flex-col sm:flex-row items-center justify-between gap-gutter-md font-mono text-mono-sm text-on-navy-variant"><span>© 2026 AdWogi. All rights reserved.</span><nav aria-label="Legal" className="flex items-center gap-gutter-lg"><a href="#" className="hover:text-accent transition-colors">Privacy Policy</a><a href="#" className="hover:text-accent transition-colors">Terms of Service</a></nav></div>
-          </div>
-        </footer>
       </div>
     </>
   );

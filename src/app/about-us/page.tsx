@@ -13,36 +13,29 @@ const principles = [
     badge: "service-badge-performance",
     card: "service-card-performance",
     title: "Strategy Before Spend",
-    copy: "We align on positioning, audience, and unit economics before a single dirham goes into paid media.",
+    copy: "We understand your business, audience and objectives before recommending where to invest your marketing budget.",
   },
   {
     number: "02",
     badge: "service-badge-social",
     card: "service-card-social",
     title: "Creative That Converts",
-    copy: "Strong visual identity and thumb-stopping motion work together to lower acquisition costs and build recall.",
+    copy: "We create purposeful brand identities, visual content and campaigns that communicate your value and engage the right audience.",
   },
   {
     number: "03",
     badge: "service-badge-branding",
     card: "service-card-branding",
-    title: "Radical Transparency",
-    copy: "Weekly founder updates in plain language—what worked, what didn’t, and what we’re testing next.",
+    title: "Transparency in Every Step",
+    copy: "We keep communication clear, share progress and use performance insights to guide decisions and improve results",
   },
-] as const;
-
-const team = [
-  ["OM", "bg-navy text-accent", "Omar Al Maktoum", "Founder & Growth Lead", "10+ years scaling MENA consumer brands and high-intent B2B pipelines."],
-  ["LK", "bg-accent text-on-accent", "Layla Khoury", "Creative Director", "Leads brand identity, packaging, and art direction across luxury & retail."],
-  ["ZH", "bg-navy text-on-navy", "Zayd Haddad", "Head of Paid Media", "Architects Google, Meta, and TikTok acquisition systems built for ROI."],
-  ["NS", "bg-surface-container-low border border-outline-variant text-on-surface", "Nadia Mansour", "Motion & Social Lead", "Directs short-form video, campaign reels, and social storytelling sprints."],
 ] as const;
 
 export default function AboutUs() {
   const [mobileOpen, setMobileOpen] = useState(false);
 
   useEffect(() => {
-    document.title = "AdWogi — About Us | Digital Marketing Agency in Dubai";
+    document.title = "adwogi — About Us | Digital Marketing Agency in Dubai";
   }, []);
 
   useEffect(() => {
@@ -75,10 +68,10 @@ export default function AboutUs() {
               <div className="lg:col-span-8 flex flex-col items-start gap-gutter-lg">
                 <div className="inline-flex items-center gap-gutter-sm px-gutter-md py-gutter-xs rounded-full border border-outline-variant bg-surface-container-lowest">
                   <span className="w-2 h-2 rounded-full bg-accent" aria-hidden="true" />
-                  <span className="type-eyebrow uppercase text-on-surface">About Us • Dubai, UAE</span>
+                  <span className="type-eyebrow uppercase text-on-surface">ABOUT adwogi · KOCHI, INDIA · SERVING GCC</span>
                 </div>
-                <h1 className="text-on-surface type-display-xl text-balance">Built for founders who want clarity and scale.</h1>
-                <p className="type-body-lg text-on-surface-variant max-w-prose text-pretty">AdWogi is a Dubai-based digital marketing and brand studio uniting sharp positioning, creative velocity, and performance media under one roof.</p>
+                <h1 className="text-on-surface type-display-xl text-balance">Built for business owners who want clarity and scale.</h1>
+                <p className="type-body-lg text-on-surface-variant max-w-prose text-pretty">adwogi brings strategy, branding, creative production and performance marketing together to help businesses build stronger brands, connect with the right audiences and achieve meaningful growth.</p>
               </div>
               <div className="lg:col-span-4 bg-navy text-on-navy rounded-md p-gutter-lg flex flex-col gap-gutter-md">
                 <span className="type-mono-xs uppercase text-accent">Studio Snapshot</span>
@@ -112,8 +105,8 @@ export default function AboutUs() {
                   <h2 className="text-on-surface type-display-lg text-balance">No agency bloat. Just senior execution.</h2>
                 </div>
                 <div className="lg:col-span-7 flex flex-col gap-gutter-md type-body-lg text-on-surface-variant">
-                  <p>We started AdWogi in Dubai after seeing too many ambitious founders forced to split their growth between disconnected freelancers—one for branding, another for social reels, and an agency running ads without understanding the product.</p>
-                  <p>Our model pairs brand craft with measurable acquisition so every campaign, landing page, and creative asset pulls in the same direction.</p>
+                  <p>adwogi was built on the belief that effective marketing requires more than disconnected services. We bring strategy, branding, creative production and performance marketing together to help businesses communicate clearly, connect with their audiences and grow with purpose..</p>
+                  <p>Our approach keeps every part of marketing connected — from the initial strategy to creative execution and campaign optimisation.</p>
                 </div>
               </div>
               <div className="grid grid-cols-1 md:grid-cols-3 gap-gutter-lg">
@@ -122,27 +115,6 @@ export default function AboutUs() {
                     <span className={`self-start type-mono-sm px-gutter-sm py-gutter-xs rounded ${item.badge} tabular-nums`}>{item.number} • PRINCIPLE</span>
                     <h3 className="type-headline-md text-on-surface">{item.title}</h3>
                     <p className="type-body-md text-on-surface-variant">{item.copy}</p>
-                  </article>
-                ))}
-              </div>
-            </div>
-          </section>
-
-          <section className="bg-surface border-b border-outline-variant py-section-sm lg:py-section-lg">
-            <div className="max-w-7xl mx-auto px-gutter-lg md:px-gutter-xl flex flex-col gap-gutter-xl">
-              <div className="flex flex-col gap-gutter-sm">
-                <span className="type-eyebrow uppercase text-on-surface-variant">Leadership &amp; Studio</span>
-                <h2 className="text-on-surface type-display-lg">Meet the growth desk.</h2>
-              </div>
-              <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-gutter-lg">
-                {team.map(([initials, colors, name, role, copy]) => (
-                  <article key={name} className="bg-surface-container-lowest border border-outline-variant rounded-md p-gutter-lg flex flex-col gap-gutter-md">
-                    <div className={`w-12 h-12 rounded-full ${colors} type-mono-sm flex items-center justify-center`}>{initials}</div>
-                    <div className="flex flex-col gap-gutter-xs">
-                      <h3 className="type-title-lg text-on-surface">{name}</h3>
-                      <span className="type-mono-xs uppercase text-on-surface-variant">{role}</span>
-                    </div>
-                    <p className="type-body-md text-on-surface-variant">{copy}</p>
                   </article>
                 ))}
               </div>
@@ -168,50 +140,6 @@ export default function AboutUs() {
           </section>
         </main>
 
-        <footer className="bg-navy text-on-navy border-t border-navy-container pt-section-sm pb-gutter-xl overflow-hidden">
-          <div className="max-w-7xl mx-auto px-gutter-lg md:px-gutter-xl">
-            <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-gutter-xl pb-gutter-xl">
-              <div className="flex flex-col gap-gutter-md">
-                <Link href="/" className="inline-flex items-center shrink-0" aria-label="AdWogi home">
-                  <Image src="/images/logo-5.png" alt="AdWogi" width={180} height={56} className="h-7 w-auto brightness-0 invert" />
-                </Link>
-                <p className="font-body text-body-md text-on-navy-variant text-balance">Digital marketing agency in Dubai, UAE.</p>
-              </div>
-              <div className="flex flex-col gap-gutter-md">
-                <h4 className="font-mono text-mono-sm uppercase text-accent">Navigate</h4>
-                <ul className="flex flex-col gap-gutter-sm font-body text-body-md text-on-navy-variant">
-                  <li><Link href="/" className="hover:text-accent transition-colors">Home</Link></li>
-                  <li><Link href="/about-us" className="text-on-navy">About Us</Link></li>
-                  <li><Link href="/#work" className="hover:text-accent transition-colors">Our Work</Link></li>
-                  <li><Link href="/#blog" className="hover:text-accent transition-colors">Insights</Link></li>
-                </ul>
-              </div>
-              <div className="flex flex-col gap-gutter-md">
-                <h4 className="font-mono text-mono-sm uppercase text-accent">Services</h4>
-                <ul className="flex flex-col gap-gutter-sm font-body text-body-md text-on-navy-variant">
-                  <li><Link href="/#services" className="hover:text-accent transition-colors">Performance Marketing</Link></li>
-                  <li><Link href="/#services" className="hover:text-accent transition-colors">Social Media Marketing</Link></li>
-                  <li><Link href="/#services" className="hover:text-accent transition-colors">Branding &amp; Identity</Link></li>
-                  <li><Link href="/#services" className="hover:text-accent transition-colors">Video &amp; Motion Graphics</Link></li>
-                </ul>
-              </div>
-              <div className="flex flex-col gap-gutter-md">
-                <h4 className="font-mono text-mono-sm uppercase text-accent">Contact</h4>
-                <ul className="flex flex-col gap-gutter-sm font-body text-body-md text-on-navy-variant">
-                  <li><a href="mailto:connect@adwogi.com" className="hover:text-accent transition-colors">connect@adwogi.com</a></li>
-                  <li>Dubai, UAE</li>
-                </ul>
-              </div>
-            </div>
-            <div className="pt-gutter-lg border-t border-on-navy/15 flex flex-col sm:flex-row items-center justify-between gap-gutter-md font-mono text-mono-sm text-on-navy-variant">
-              <span>© 2026 AdWogi. All rights reserved.</span>
-              <nav aria-label="Legal" className="flex items-center gap-gutter-lg">
-                <a href="#" className="hover:text-accent transition-colors">Privacy Policy</a>
-                <a href="#" className="hover:text-accent transition-colors">Terms of Service</a>
-              </nav>
-            </div>
-          </div>
-        </footer>
       </div>
     </>
   );
