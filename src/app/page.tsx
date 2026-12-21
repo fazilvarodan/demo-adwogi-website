@@ -23,7 +23,9 @@ const services = [
   ["04","Video & Motion Graphics","video","Creative video production and motion graphics that communicate brand stories and capture audience attention.","/services/video-motion-graphics"],
 ] as const;
 
-const trustedBrands = ["EMAAR", "DAMAC", "JUMEIRAH", "NAKHEEL", "DP WORLD", "EMIRATES", "NOON"] as const;
+const trustedBrands = [
+ { name: "Monami Design Demo", image: "/images/clients/monami.jpg" },
+] as const;
 
 export default function Home() {
   const [mobileOpen,setMobileOpen]=useState(false);
@@ -109,10 +111,14 @@ export default function Home() {
                       className="trusted-brands-sequence flex shrink-0 items-center gap-gutter-md pr-gutter-md"
                     >
                       {trustedBrands.map((brand) => (
-                        <span key={brand} role="listitem" className="font-display text-title-lg uppercase tracking-tight text-on-navy whitespace-nowrap">
-                          {brand}
-                        </span>
-                      ))}
+  <img
+    key={brand.name}
+    src={brand.image}
+    alt={brand.name}
+    role="listitem"
+    className="h-10 w-auto max-w-[140px] object-contain shrink-0"
+  />
+))}
                     </div>
                   ))}
                 </div>
